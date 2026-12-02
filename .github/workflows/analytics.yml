@@ -1,4 +1,5 @@
 name: Analytics & learning
+# schedule registered: 2026-12-02
 on:
   schedule:
     - cron: "30 3 * * *"   # 09:00 IST daily (weekly report on Mondays)
