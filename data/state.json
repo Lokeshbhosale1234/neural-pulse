@@ -1,0 +1,345 @@
+{
+  "telegram_offset": 0,
+  "videos": [
+    {
+      "id": "604077fe",
+      "created_at": "2026-12-02T06:48:58+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Microsoft CEO Nadella admits junior hiring has slowed because of AI, says it will return",
+        "category": "jobs_careers",
+        "angle": "Entry-level hiring is slowing as AI changes team workflows, and Nadella says it will come back once teams work out how to use juniors alongside AI. Freshers should build skills that AI doesn't replace: shipping real projects, reviewing and debugging code, and using AI tools well. Pair this with the Times of India piece on freshers struggling to get hired outside Bengaluru, and tell students to look beyond one city.",
+        "why_now": "Nadella's comments are being reported today. They land during a wave of layoffs and a debate over the 'vanishing junior' career ladder.",
+        "search_queries": [
+          "Satya Nadella junior hiring slowdown AI comments",
+          "Nadella junior hiring will return teams figure out",
+          "fresher hiring India 2026 Bengaluru bias Times of India"
+        ],
+        "source_titles": [
+          "Microsoft CEO Nadella links AI to temporary junior hiring slowdown - TechGig",
+          "Microsoft CEO Satya Nadella admits junior hiring has slowed, says it will return once teams work out how - The Times of India",
+          "The 10x architect and the vanishing junior: How AI is breaking the software career ladder - Fast Company",
+          "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin - The Times of India"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2M1Y2Y2WUg5SDBqSWNlUnk5cFFmblkwaUp4eC1DaGo2N19rclF4RXdPUTVqZnhsVWkyem1TUFY1MkxERHg2dGxXMVJxUDZ1RXN6U1lOTzAydW9xeG5BME9zekE5M2lDM1M1aEZpYUZieDg2MllWRnZ1dGluZlc0N3VtYTZVaG9YM3dZSThrSTVkaERyeTdYOC10RW5IZ2UxaUhoZWw2aldVNExQdjYtOTNqTGc?oc=5",
+          "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUzRVZXBRaHpZSXltOG0xUHZFS3hFU2dCZ0VTZGk1MGNCTnRLT3BzZV9hNEZEbFJFbXRlNXk1bDNKV1VESXV3SlpsTTdKS0gyWkdub2tNenhnZG5FSGhYNXZvbDJ4ck5WXzh4bW1YcmdUcUV2UEdmMUFGRFp3b05IS2lwTGIydlB1WlhQMnNJZWNOeFZFVGY4LUF4bEZTcXdoU1p1V1ZqSks3c1dsZE5xaU81NnExc1ZzblBnTE9nTTJMWHAyMlE2enUyYTkxaWtySjJZQXFzNzdZTmpCMEpFUnpoWlprNGJsc3N0MGN1SzZ4UXhHUXRBaVdKUWt2YlVGaTZScGpadXlPQjg5TkdTZzdDZG5fbENfZGfSAZ8CQVVfeXFMUG9GNXVCVjh1RUs0cXlWa2NGT1JYdV9JT2Y3Q2lDLUoxZDI3blMzWlVzaXdkaUV1SFJSMDVlTGNoQ1cwQ19MNld1LUlQaTZRSDg2ZExmM2ljWFY4SFpWVU0yZkV5MzBQa2czRlRZaEtxNDlJT25QSURINVBJTzVBcmI5Rld1cnpKOE1iVzZIbUVRdGRGNktUZ3NhT19ETjlsYWNDdzhvVEJXQkE4TWtJSkFxSm5fSjBhV3l2dDg3dUJCdVNyc2RiODdiV05BbHg3OVZmTXBzQUwxblFqbnI2Sm41b2MtUW9RMU5YMkNucGx1Rmt1TW9ZdXdJSlNIMXdkR1JqRkFobnEtSFZjLVdpa29ydHVxaFFRcjNRMVhIdHc?oc=5",
+          "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQUdvbHFlYXhzSGlVRjdmcE1QQ2czZTlteDVWd1dvVGs4MnVnMWIwSEJGc2VUb2hORjlRbXJ2VGFYaEhFMGlQNkt5OFdwWkhwdDhPdU51eUtDcU0wOWRlekctdlZjdVBLZWVZZExEcWtJZzRKNDJpX3RVQTBBaEw2OTNFbXM2RGl4djFWdUJ3enBvcUVTMkpHWERCc0t6c1RtS1NoSERJNV9uMGVQZjhRT2k4aXAtM0ltd0hzWjRkNjBlZUw0UGFTbTdMcVZrVHQtX19pdm84YUFhZlpEUTQ4?oc=5",
+          "https://news.google.com/rss/articles/CBMilAJBVV95cUxPM3NKdTVubGRaclplZHV4LUp1RG9vWWlQb1pjVHkteXV0dW5QYWVtT19vMFVTNWpmTVdOY29PXy1YOENKV29kbGtpVXE4eFpDUFZIUGZSWUdBQkU0TXNha1JTSDBSazhwOEhjOG1saDFpY2JUMVQtT3NqaENEZkp3di0wMVBYbnE0b0tCRUVwdGpLTDJPVENsbU1WM2YtUFV5R09vQzJGYTJqZ1dvTHZiTnlKbENKVllMbHhiLWVseDYxa1FRTzcxa2RQMkdCVnk0YjdJZlhfQ1AweWdIcXV3X0lJVWw1eHJrN2V4V3FCRjBQV0NVbW5ELWFXVWxMamdfMEk5T2thSS1HUDlxVkotSUp3RE3SAZoCQVVfeXFMUG5MUWFKQ2RKZTFaZkF5VkZoS3hvcVRWWWQ4Yktna2VGWmlSWEF2d0kyQXVMT3lCWUQ0MDdXeXpCQnVMZzBEckFDbnktX1Fjbkc2T29Vc2RhZUVrcDA0QW9FdG5mRG8tRF9DZzUwazZGQzhZQUJSaF9MU2tZM1lPMmRwejlqZ1lISzE2SHNQamI5My01VHJqMWxZOS1tWWVYdnQ5WWY5eC1sR3F5TGdmX080ZmVILWVOWVVoYllQZVgtYi1KR3MtNHVSUmg0QlZubl9rWjJLT3BPMFpfbWxVb1c0cnVHWmppNmFvMC03WmlSeGppNWRLOHJxeEU4a2hnSHdzc3hxbkVvck0wb3FtZzR5ellFY1J4YW13?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Nadella Admits AI Slowed Junior Hiring: What Freshers Do",
+        "hook_type": "question",
+        "script": "Why is junior hiring slowing at Microsoft? CEO Satya Nadella admits it has, as teams rework how they build with AI. He says early-career hiring comes after that reorganisation, and it's too early for long-term conclusions. Now the India picture. According to foundit, only 28% of engineering jobs target 0 to 3 years of experience. But about 45% of active candidates are entry-level. Bengaluru has 19% of openings. The rest is spread across other cities. So look beyond one city. Ship a real project. Practise reviewing and debugging code. Learn AI tools properly. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "statement",
+            "lines": [
+              "Why is junior hiring",
+              "slowing at Microsoft?"
+            ],
+            "highlight": "slowing",
+            "sub": "CEO Satya Nadella admits it has",
+            "at": "Why is junior"
+          },
+          {
+            "type": "compare",
+            "good": {
+              "text": "REORG FIRST",
+              "at": "rework how"
+            },
+            "bad": {
+              "text": "JUNIORS LATER",
+              "at": "early-career hiring"
+            },
+            "footer": {
+              "text": "\"Too early\" for long-term calls",
+              "at": "too early"
+            }
+          },
+          {
+            "type": "bars",
+            "title": "Engineering jobs vs candidates",
+            "bars": [
+              {
+                "label": "JOBS FOR 0-3 YRS",
+                "value": 28,
+                "display": "28%",
+                "at": "28%"
+              },
+              {
+                "label": "CANDIDATES AT ENTRY",
+                "value": 45,
+                "display": "45%",
+                "at": "45%"
+              }
+            ],
+            "source": "Source: foundit via Business Today"
+          },
+          {
+            "type": "ratio",
+            "title": "Engineering openings",
+            "subtitle": "Bengaluru's share: 19%",
+            "total": 10,
+            "highlight": 2,
+            "icon": "block",
+            "labels": [
+              "OTHER",
+              "BENGALURU"
+            ],
+            "at": "Bengaluru has",
+            "caption": [
+              "Bengaluru: ~19%",
+              "Rest spread across cities"
+            ],
+            "source": "Source: foundit"
+          },
+          {
+            "type": "checklist",
+            "title": "Build what AI can't replace",
+            "hero": "PROVE YOU CAN SHIP",
+            "items": [
+              {
+                "text": "1 real project, live",
+                "at": "Ship a real"
+              },
+              {
+                "text": "review & debug code",
+                "at": "reviewing and debugging"
+              },
+              {
+                "text": "use AI tools well",
+                "at": "Learn AI tools"
+              }
+            ],
+            "footer": {
+              "text": "Apply beyond one city",
+              "at": "look beyond"
+            }
+          },
+          {
+            "type": "cta",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Microsoft CEO Satya Nadella has admitted junior hiring has slowed as teams reorganise around AI, saying early-career hiring comes after that. We break down foundit's numbers on entry-level engineering jobs in India and what freshers can do now: ship real projects, get good at reviewing and debugging code, use AI tools well, and look beyond one city.",
+        "hashtags": [
+          "#tech",
+          "#AI",
+          "#freshers",
+          "#jobsinindia",
+          "#Microsoft",
+          "#developers"
+        ],
+        "caption": "Junior hiring is slowing, but skills that AI can't replace still get you hired. Ship, debug, use AI well, and look beyond one city. #tech #AI #freshers #jobsinindia",
+        "sources": [
+          {
+            "title": "The Next Web: Satya Nadella says Claude Code caught Microsoft off guard (Pragmatic Engineer interview)",
+            "url": "https://thenextweb.com/news/satya-nadella-claude-code-ide-pragmatic-engineer"
+          },
+          {
+            "title": "Business Today: Engineering hiring skips freshers as jobs shift beyond IT (foundit report)",
+            "url": "https://www.businesstoday.in/jobs/story/engineering-hiring-skips-freshers-as-jobs-shift-beyond-it-555575-2026-09-15"
+          }
+        ],
+        "fact_check": [
+          "Nadella admits junior hiring has slowed; early-career hiring comes after teams reorganise and build new ways of working; too early for long-term conclusions -> The Next Web, 16 Nov 2026 (paraphrase, not a direct quote). Search recaps of the same interview say he called the slowdown temporary, but he gave no timeline.",
+          "Only 28% of engineering jobs target 0-3 years of experience; about 45% of active engineering candidates are entry-level -> Business Today on the foundit report, 15 Sep 2026",
+          "Bengaluru has 19% of engineering openings (about 1.27 lakh jobs); Delhi-NCR 13%, Hyderabad 12%, Pune 10%, Chennai 9%, Mumbai 8% -> Business Today on the foundit report",
+          "NOT USED: the Times of India piece on freshers outside Bengaluru. I couldn't find it, so the 'look beyond one city' advice rests on the foundit city spread. The skills advice (projects, review/debugging, AI tools) is our own opinion, not a sourced fact."
+        ]
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 12,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "878fd6d8",
+      "created_at": "2026-12-02T06:49:36+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "IBM ends US visa sponsorship for consultants and offers India roles instead",
+        "category": "india_tech",
+        "angle": "US visa curbs and H-1B scrutiny are pushing firms to move work to India. That could mean more roles in India, but a question remains about whether pay will match US levels. Tell students what this means for choosing between chasing a US job and building a career in India, and which skills global capability centres hire for.",
+        "why_now": "The IBM visa freeze is being covered by several outlets this week. It follows the wider shift of tech work to India as H-1B sponsorship comes under scrutiny.",
+        "search_queries": [
+          "IBM ends US visa sponsorship consultants India roles",
+          "IBM H-1B freeze India jobs pay",
+          "US visa curbs tech firms shift work to India H-1B"
+        ],
+        "source_titles": [
+          "IBM ends US visa sponsorship for consultants, offers India roles - TechGig",
+          "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay? - Business Standard",
+          "Trump's US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin - The Times of India"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJXcGhaNTZWQTg3OTlKM1NJTVZZMXdXOS0xbFlTeXRfVnVKcU4yd1RkZTFTaWx4NkZydHR1elhOeDRMLXoxUTJ3SzBmbVFPbUtUYWllQjUtbm8yTVZLTmlKdnlIQXBJTXBOM09QWEpzNDNheVBMR1E1N0pDejNzcm13TlQ0bDNybkFfaF9VdVFwaW9tUmY0cnB0amYtVFE3dWtJY0t3alVuZkpSbVhWQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWJvMWd5SXV3cm5BZkZkSzYxODVqZXVMdlk5Q2FkU3ZVeklfLTE0Q25NdEZTX3dtUUw3Yk5uOGdYWW9yVnB1dkpWci1IS2t3NUliRk1ORDROaWlCc0RQRzZ6TjdNYTBpQi0yV0lCVDFCd1NpTGZKWXZrYjRRTTBVd0ZmcFVmeWZzVGxSbmNibW5rOXZYdi1odHBzbzlzbGdJbEVwSWlHTXZ6VVVCcTgtMmJ4VW5xRDlqVE8xWjVmdFZ0R01SV1BfLUJDYVNVRkJROEHSAdcBQVVfeXFMT3JORWVYY3ZJNk4zVmJvR3E3S2dSQzlmMVRtMkhjV1NYbVZTVnZ1YndhS3RQS3JydUJoYmtfRnRQOHFlMWRIYk5XWWFzcEktam9Rd01rQ29vNTFEdHlZZkYyNHBDREduSjhtT2RXT2tDeUE2SWRkbHU1TE1mcHpoMVNkd2cxNWRsX2Itb08xZW1ZVm5ISnFsQUJtLTVzYlBRQ25vaEdSYVRrcGJVc1BCVWFseGh2UGtPYkgzdXFqdmZFMUlVNDJ6WHNsNTUwQnNNZ1VFTGVjSk0?oc=5"
+        ]
+      },
+      "script": {
+        "title": "IBM Ends US Visa Sponsorship: What It Means for Indian Devs",
+        "hook_type": "question",
+        "script": "Is IBM sending its US consultants to India? Not exactly. According to Reuters, IBM Consulting will stop sponsoring US work visas and green cards for most roles. That division has over 150,000 people. Sponsored staff can keep working outside the US, or leave by year-end. Meanwhile, India already hosts about 1,700 global capability centres, more than half the world's total. Analysts expect AI, cybersecurity and analytics work to move there. But nobody has shown India pay will match US pay. My take: don't bet everything on a visa lottery. Build AI, cloud and security skills that GCCs hire for. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "statement",
+            "lines": [
+              "Is IBM sending US",
+              "consultants to India?"
+            ],
+            "highlight": "to India?",
+            "sub": "Not exactly.",
+            "at": "Not exactly"
+          },
+          {
+            "type": "stat",
+            "kicker": "IBM CONSULTING",
+            "value_text": "150,000+",
+            "count_to": 150000,
+            "label": "people in the division ending most visa sponsorship",
+            "start": "According to Reuters"
+          },
+          {
+            "type": "compare",
+            "start": "Sponsored staff can",
+            "good": {
+              "text": "WORK OUTSIDE US",
+              "at": "outside the US"
+            },
+            "bad": {
+              "text": "OR LEAVE BY YEAR-END",
+              "at": "year-end"
+            }
+          },
+          {
+            "type": "stat",
+            "start": "Meanwhile, India already",
+            "kicker": "GLOBAL CAPABILITY CENTRES",
+            "value_text": "~1,700",
+            "count_to": 1700,
+            "label": "GCCs in India, over half the world's",
+            "callout": {
+              "lines": [
+                "AI, security,",
+                "analytics work moving in"
+              ],
+              "at": "Analysts expect"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "But nobody has",
+            "lines": [
+              "India pay = US pay?",
+              "Not proven yet."
+            ],
+            "highlight": "Not proven yet.",
+            "at": "nobody has shown"
+          },
+          {
+            "type": "checklist",
+            "start": "My take: don't",
+            "title": "Skills GCCs hire for",
+            "hero": "AI + CLOUD + SECURITY",
+            "items": [
+              {
+                "text": "AI / ML",
+                "at": "AI"
+              },
+              {
+                "text": "cloud",
+                "at": "cloud"
+              },
+              {
+                "text": "security",
+                "at": "security"
+              }
+            ],
+            "footer": {
+              "text": "skip the visa lottery",
+              "at": "visa lottery"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "IBM Consulting is ending US visa and green card sponsorship for most roles, while India's global capability centres keep growing. Here's what it may mean for students choosing between a US job and an India career, and which skills to build.",
+        "hashtags": [
+          "#tech",
+          "#IBM",
+          "#H1B",
+          "#IndiaTech",
+          "#GCC",
+          "#careers"
+        ],
+        "caption": "IBM is ending US visa sponsorship for most consulting roles. Should you chase a US job or build in India? 👇 #tech #IBM #H1B #IndiaTech #GCC",
+        "sources": [
+          {
+            "title": "Al Jazeera: IBM's biggest division ends most US foreign worker sponsorships",
+            "url": "https://www.aljazeera.com/economy/2026/11/10/ibms-biggest-division-ends-most-us-foreign-worker-sponsorships"
+          },
+          {
+            "title": "IBTimes UK: IBM tells sponsored consulting staff to leave the US or quit by year-end",
+            "url": "https://www.ibtimes.co.uk/ibm-end-h1b-green-card-sponsorship-consulting-1831749"
+          },
+          {
+            "title": "Reuters via Business Today: US firms eye shift to India after H-1B move",
+            "url": "https://www.businesstoday.in/india/story/us-firms-rethink-strategy-eye-shift-to-india-after-trumps-h-1b-visa-move-report-496312-2025-09-30"
+          }
+        ],
+        "fact_check": [
+          "IBM Consulting ends US visa and green card sponsorship for most roles, per an IBM spokesperson to Reuters -> Al Jazeera, 10 Nov 2026",
+          "IBM Consulting has more than 150,000 people -> Al Jazeera",
+          "Sponsored staff can work for IBM outside the US or leave by year-end -> IBTimes UK, citing a Bloomberg-reported internal document",
+          "India has about 1,700 GCCs, more than half the global total -> Reuters coverage, Sept 2025 (Business Today and others). This is a 2025 figure, so it may be slightly out of date.",
+          "AI, cybersecurity and analytics work expected to shift to India GCCs -> same Reuters coverage. This is analyst expectation, not confirmed movement.",
+          "No verified data on India pay versus US pay, so none is claimed",
+          "Not verified: IBM has not said it is moving these roles to India. The script says 'Not exactly' and attributes the India shift to analysts."
+        ]
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 14,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    }
+  ],
+  "requests": []
+}
