@@ -1,0 +1,73 @@
+"""Thin wrapper around the Composio SDK.
+
+Secrets used:
+  COMPOSIO_API_KEY      - from https://dashboard.composio.dev (Settings -> API keys)
+  COMPOSIO_USER_ID      - the Composio user id that owns your YouTube/Instagram connections
+                          (run `python -m jobs.check_setup` to list them)
+  COMPOSIO_YOUTUBE_ACCOUNT_ID / COMPOSIO_INSTAGRAM_ACCOUNT_ID - optional, pin specific
+                          connected accounts (ca_...) if you have more than one.
+"""
+import time
+from functools import lru_cache
+
+from .config import OUT, env
+
+
+class ComposioError(RuntimeError):
+    pass
+
+
+@lru_cache(maxsize=1)
+def client():
+    from composio import Composio
+
+    return Composio(
+        api_key=env("COMPOSIO_API_KEY"),
+        dangerously_allow_auto_upload_download_files=True,
+        file_upload_dirs=[str(OUT)],
+    )
+
+
+def _account_for(slug: str) -> str | None:
+    if slug.startswith("YOUTUBE_"):
+        return env("COMPOSIO_YOUTUBE_ACCOUNT_ID", required=False) or None
+    if slug.startswith("INSTAGRAM_"):
+        return env("COMPOSIO_INSTAGRAM_ACCOUNT_ID", required=False) or None
+    return None
+
+
+def run(slug: str, arguments: dict, *, instant: bool = False, retries: int = 2) -> dict:
+    """Execute a Composio tool and return its `data` dict. Raises ComposioError on failure."""
+    kwargs = {"user_id": env("COMPOSIO_USER_ID", required=False) or "default",
+              "dangerously_skip_version_check": True}
+    if instant:
+        kwargs["connected_account_id"] = "instant_account"
+    elif _account_for(slug):
+        kwargs["connected_account_id"] = _account_for(slug)
+
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            res = client().tools.execute(slug, arguments, **kwargs)
+        except Exception as e:  # network / SDK errors
+            last = str(e)
+        else:
+            if res.get("successful"):
+                return res.get("data") or {}
+            last = res.get("error") or "unknown error"
+            # don't retry obvious caller errors
+            if any(s in str(last) for s in ("400", "invalid", "Invalid", "required")):
+                break
+        time.sleep(3 * (attempt + 1))
+    raise ComposioError(f"{slug} failed: {last}")
+
+
+def dig(d, *keys, default=None):
+    """Safely walk nested dicts/lists: dig(x, 'data', 0, 'id')."""
+    cur = d
+    for k in keys:
+        try:
+            cur = cur[k]
+        except (KeyError, IndexError, TypeError):
+            return default
+    return cur

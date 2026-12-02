@@ -1,0 +1,28 @@
+{
+  "title": "Record 1.3 lakh tech jobs in India, so why can't freshers get hired?",
+  "hook_type": "question",
+  "script": "India just hit a record 1.3 lakh tech job openings. So why can't freshers get hired? According to staffing firm Xpheno, active tech openings crossed 1.3 lakh in November, up from 93,000 in June. But look closer. In October, out of 1.23 lakh openings, only about 15,000 were entry-level. That's roughly 1 in 8. Another report, tracking LinkedIn and Naukri, found 12 senior openings for every junior one. So companies are hiring. Just not people they have to train. The fix isn't more certificates, it's proof. One real project, deployed, solving an actual problem, beats five course badges. Follow for tech news that actually matters for your career.",
+  "scenes": [
+    {"type": "stat", "start": "India just hit", "kicker": "RECORD HIGH", "value_text": "1.3 LAKH", "count_to": 130000,
+     "label": "tech job openings in India", "callout": {"lines": ["So why can't", "freshers get hired?"], "at": "So why"}},
+    {"type": "bars", "start": "According to staffing", "title": "Active tech job openings",
+     "bars": [{"label": "JUNE", "value": 93000, "display": "93,000", "at": "93,000"},
+              {"label": "NOVEMBER", "value": 130000, "display": "1,30,000", "at": "crossed"}],
+     "badge": {"text": "+40% in 5 months", "at": "in June"}, "source": "Source: Xpheno Active Tech Jobs Outlook"},
+    {"type": "ratio", "start": "But look closer", "title": "October 2026", "subtitle": "1.23 lakh openings",
+     "total": 8, "highlight": 1, "icon": "person", "at": "only about", "caption": ["Only ~15,000 entry-level", "roughly 1 in 8"]},
+    {"type": "ratio", "start": "Another report", "title": "For every junior opening...", "total": 13, "highlight": 1,
+     "icon": "block", "labels": ["SR", "JR"], "at": "junior one", "caption": ["12 SENIOR : 1 JUNIOR"],
+     "source": "Source: LinkedIn + Naukri postings analysis"},
+    {"type": "compare", "start": "So companies are", "good": {"text": "Hiring", "at": "hiring"},
+     "bad": {"text": "Training", "at": "Just not"}, "footer": {"text": "Certificates won't fix this.", "at": "The fix"}},
+    {"type": "checklist", "start": "One real project", "title": "What actually gets you hired", "hero": "1 REAL PROJECT",
+     "items": [{"text": "deployed & live", "at": "deployed"}, {"text": "solves a real problem", "at": "solving"}],
+     "footer": {"text": "beats 5 course badges", "at": "beats"}},
+    {"type": "cta", "start": "Follow for tech", "text": "FOLLOW", "lines": ["Tech news that matters", "for your career"]}
+  ],
+  "description": "India's tech job openings hit a record, but entry-level roles are a small slice. Here's what that means for freshers.",
+  "hashtags": ["#tech", "#techjobs", "#freshers", "#india", "#shorts"],
+  "caption": "Record tech openings, but only 1 in 8 is entry-level. Here's the fix. #techjobs #freshers #india",
+  "sources": [{"title": "Deccan Herald: India's tech hiring hits record high", "url": "https://www.deccanherald.com/business/indias-tech-hiring-hits-record-high-of-13-lakh-in-november-report-4200197"}]
+}

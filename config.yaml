@@ -1,0 +1,62 @@
+# Neural Pulse — channel configuration
+channel:
+  name: "Neural Pulse"
+  tagline: "Tech news that matters for your career"
+  audience: "college students and early-career developers in India"
+  language: "English (Indian audience; use lakh/crore where natural)"
+  youtube_category_id: "28"        # Science & Technology
+  disclosure: "Narration uses an AI text-to-speech voice. Facts are sourced and human-reviewed before posting."
+
+# Topic categories the learner chooses between
+categories:
+  - jobs_careers      # hiring, layoffs, salaries, placements
+  - ai_tools          # new models, AI products, how they affect devs
+  - big_tech          # Google/Microsoft/Apple/Meta/OpenAI/Anthropic news
+  - coding_skills     # languages, frameworks, what to learn
+  - india_tech        # Indian startups, govt tech policy, UPI, ISRO etc.
+  - gadgets           # phones, chips, laptops relevant to students
+
+# What to search for when finding trends
+trend_queries:
+  - "tech jobs India"
+  - "AI news"
+  - "software engineer hiring"
+  - "new AI model launch"
+  - "Indian startup funding"
+  - "programming language trends"
+  - "tech layoffs"
+
+drafting:
+  candidates_per_run: 2          # scripts sent to Telegram per draft run
+  avoid_repeat_days: 14          # skip topics similar to recent ones
+
+llm:
+  provider: "claude_code"        # "claude_code" (your Claude subscription) or "anthropic_api" (pay-as-you-go)
+  claude_code_model: "sonnet"
+  claude_code_max_turns: 20
+  claude_code_timeout: 900       # seconds
+  model: "claude-sonnet-5-5"     # used only when provider = anthropic_api
+  max_tokens: 6000
+  use_web_search: true           # Claude searches & verifies facts itself
+  web_search_tool: "web_search_20250305"
+
+voice:
+  provider: "edge"               # "edge" (free, Indian English) or "elevenlabs" (via Composio)
+  edge_voice: "en-IN-PrabhatNeural"   # alternatives: en-IN-NeerjaNeural (female)
+  edge_rate: "+8%"
+  elevenlabs_voice_id: "pNInz6obpgDQGcFmaJgB"
+
+render:
+  fps: 30
+  width: 1080
+  height: 1920
+
+publishing:
+  platforms: ["youtube", "instagram"]
+  youtube_privacy: "public"
+  # posting slots in IST (24h). The learner picks between these.
+  slots_ist: ["12:30", "18:30", "21:00"]
+
+learner:
+  exploration: 0.2               # share of choices that deliberately try something new
+  score_after_hours: 72          # when a video's performance is considered settled

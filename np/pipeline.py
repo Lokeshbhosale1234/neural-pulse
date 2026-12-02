@@ -1,0 +1,123 @@
+"""Shared steps used by the jobs."""
+import traceback
+from pathlib import Path
+
+from . import learner, script as scriptmod, store, telegram as tg
+from .config import CFG, IST, OUT, now_iso, now_utc, parse_iso
+from .render.video import Renderer
+from .tts import align, synthesize
+
+BUTTONS = lambda vid: [[("✅ Approve", f"approve:{vid}"), ("\U0001F501 Rewrite", f"rewrite:{vid}"),
+                        ("❌ Reject", f"reject:{vid}")]]
+
+
+def make_draft(state: dict, ldata: dict, topic: dict, *, edit_note: str | None = None,
+               previous: dict | None = None) -> dict:
+    choices = {
+        "hook_type": learner.choose(ldata, "hook_type"),
+        "length": learner.choose(ldata, "length"),
+        "slot": learner.choose(ldata, "slot"),
+        "category": topic.get("category") if topic.get("category") in CFG["categories"] else learner.choose(ldata, "category"),
+    }
+    if previous:  # keep the same experiment arms when rewriting
+        choices = {**choices, **{k: v for k, v in previous["choices"].items() if k in choices}}
+    sc = scriptmod.write(topic, choices, learner.examples(state), edit_note=edit_note,
+                         previous=previous["script"] if previous else None)
+    video = store.new_video(topic, sc, choices)
+    state["videos"].append(video)
+    return video
+
+
+def storyboard(video: dict) -> Path:
+    """Quick visual preview using estimated timings (real timings come from the voiceover at render time)."""
+    words = align(video["script"]["script"], [])
+    r = Renderer(video["script"], words)
+    ends = r.tl.starts[1:] + [r.dur]
+    times = [max(s + 0.8, e - 0.3) for s, e in zip(r.tl.starts, ends)]  # each scene fully revealed
+    d = OUT / video["id"]
+    d.mkdir(parents=True, exist_ok=True)
+    return r.preview(times[:8], d / "storyboard.jpg")
+
+
+def send_for_approval(video: dict) -> None:
+    s, c = video["script"], video["choices"]
+    words = len(s["script"].split())
+    src = "\n".join(f"• <a href=\"{tg.esc(x.get('url'))}\">{tg.esc(x.get('title', 'source'))}</a>"
+                    for x in s.get("sources", [])[:4]) or "• (none listed)"
+    text = (f"\U0001F3AC <b>New draft</b> <code>{video['id']}</code>\n"
+            f"<b>{tg.esc(s['title'])}</b>\n"
+            f"<i>{tg.esc(c['category'])} · hook: {tg.esc(c['hook_type'])} · {words} words (~{round(words / 2.6)}s)</i>\n\n"
+            f"{tg.esc(s['script'])}\n\n<b>Sources</b>\n{src}\n\n"
+            f"Reply to this message with changes (e.g. “make the hook stronger”) to get a rewrite.")
+    try:
+        tg.send_photo(storyboard(video), caption=f"Storyboard for <code>{video['id']}</code>")
+    except Exception as e:
+        print(f"[pipeline] storyboard failed: {e}")
+    video["telegram_message_id"] = tg.send(text, BUTTONS(video["id"]))
+
+
+def schedule(state: dict, video: dict) -> str:
+    taken = [v["publish_after"] for v in state["videos"] if v["status"] == "approved" and v.get("publish_after")]
+    when = learner.next_slot(video["choices"].get("slot", CFG["publishing"]["slots_ist"][0]), taken)
+    video["publish_after"] = when
+    video["choices"]["slot"] = when[11:16]  # learn from the slot actually used
+    video["status"] = "approved"
+    return when
+
+
+def produce(video: dict) -> Path:
+    d = OUT / video["id"]
+    mp3, words = synthesize(video["script"]["script"], d)
+    video["words"] = words
+    return Renderer(video["script"], words).render(mp3, d / "final.mp4")
+
+
+def publish_due(state: dict) -> None:
+    from .publish import publish  # imported lazily so drafting works without Composio configured
+
+    due = sorted([v for v in state["videos"] if v["status"] == "approved" and v.get("publish_after")
+                  and parse_iso(v["publish_after"]) <= now_utc().astimezone(IST)], key=lambda v: v["publish_after"])
+    for v in due[:2]:  # at most 2 per run to stay inside the job's time limit
+        try:
+            mp4 = produce(v)
+            res = publish(mp4, v["script"])
+            v["youtube_id"], v["instagram_id"] = res["youtube_id"], res["instagram_id"]
+            if v["youtube_id"] or v["instagram_id"]:
+                v["status"] = "published"
+                v["published_at"] = now_iso()
+            else:
+                v["status"] = "failed"
+            v["notes"] += res["errors"]
+            links = []
+            if v["youtube_id"]:
+                links.append(f"YouTube: https://youtube.com/shorts/{v['youtube_id']}")
+            if v["instagram_id"]:
+                links.append(f"Instagram: posted (media {v['instagram_id']})")
+            msg = (f"\U0001F4E4 <b>{'Published' if v['status'] == 'published' else 'FAILED to publish'}</b> "
+                   f"<code>{v['id']}</code>\n{tg.esc(v['script']['title'])}\n" + "\n".join(links))
+            if res["errors"]:
+                msg += "\n\n⚠️ " + tg.esc(" | ".join(res["errors"]))[:1500]
+            try:
+                tg.send_video(mp4, msg)
+            except Exception:
+                tg.send(msg)
+            if v["status"] == "failed":
+                tg.send(f"Retry <code>{v['id']}</code>?", [[("\U0001F501 Retry publish", f"retry:{v['id']}")]])
+        except Exception as e:
+            v["status"] = "failed"
+            v["notes"].append(f"produce/publish error: {e}")
+            traceback.print_exc()
+            tg.send(f"⚠️ Render/publish failed for <code>{v['id']}</code>: {tg.esc(str(e))[:1500]}",
+                    [[("\U0001F501 Retry publish", f"retry:{v['id']}")]])
+        store.save(state)
+
+
+def queue_text(state: dict) -> str:
+    pend = [v for v in state["videos"] if v["status"] == "pending"]
+    appr = sorted([v for v in state["videos"] if v["status"] == "approved"], key=lambda v: v["publish_after"])
+    pub = [v for v in state["videos"] if v["status"] == "published"]
+    lines = [f"<b>Paused</b>" if state.get("paused") else "<b>Running</b>",
+             f"Waiting for your review: {len(pend)}", f"Scheduled: {len(appr)}"]
+    lines += [f"  • {v['publish_after'][5:16].replace('T', ' ')} IST — {tg.esc(v['script']['title'][:60])}" for v in appr[:6]]
+    lines.append(f"Published so far: {len(pub)}")
+    return "\n".join(lines)
