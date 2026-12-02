@@ -1,0 +1,35 @@
+name: Connect accounts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: neural-pulse
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # only if llm.provider = anthropic_api
+      COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+      COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
+      COMPOSIO_YOUTUBE_ACCOUNT_ID: ${{ secrets.COMPOSIO_YOUTUBE_ACCOUNT_ID }}
+      COMPOSIO_INSTAGRAM_ACCOUNT_ID: ${{ secrets.COMPOSIO_INSTAGRAM_ACCOUNT_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install ffmpeg + fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Run
+        run: python -m jobs.connect
