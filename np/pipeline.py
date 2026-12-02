@@ -103,6 +103,8 @@ def publish_due(state: dict) -> None:
                 tg.send(msg)
             if v["status"] == "failed":
                 tg.send(f"Retry <code>{v['id']}</code>?", [[("\U0001F501 Retry publish", f"retry:{v['id']}")]])
+            elif not v["youtube_id"] and "youtube" in CFG["publishing"]["platforms"]:
+                youtube_manual(v)
         except Exception as e:
             v["status"] = "failed"
             v["notes"].append(f"produce/publish error: {e}")
@@ -110,6 +112,20 @@ def publish_due(state: dict) -> None:
             tg.send(f"⚠️ Render/publish failed for <code>{v['id']}</code>: {tg.esc(str(e))[:1500]}",
                     [[("\U0001F501 Retry publish", f"retry:{v['id']}")]])
         store.save(state)
+
+
+def youtube_manual(v: dict) -> None:
+    """Fallback when the automatic YouTube upload fails (e.g. API quota): send copy-ready text for a manual post.
+    The video itself was already sent to Telegram just above, so it can be saved and uploaded from the phone."""
+    s = v["script"]
+    v["youtube_manual"] = True
+    sources = "\n".join(f"- {x.get('title', '')}: {x.get('url', '')}" for x in s.get("sources", [])[:4])
+    desc = (f"{s.get('description', '')}\n\nSources:\n{sources}\n\n{CFG['channel']['disclosure']}\n\n"
+            + " ".join(s.get("hashtags", [])) + " #Shorts")
+    tg.send("\U0001F4F2 <b>Post this one to YouTube yourself</b> (the automatic upload didn't go through).\n"
+            "Save the video above → YouTube app → ➕ → Short → pick the video, then paste:")
+    tg.send(f"<b>Title</b>\n<code>{tg.esc(s['title'][:95])}</code>")
+    tg.send(f"<b>Description</b>\n<code>{tg.esc(desc[:3800])}</code>")
 
 
 def queue_text(state: dict) -> str:
