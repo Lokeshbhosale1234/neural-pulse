@@ -23,7 +23,8 @@ def main() -> None:
         if items:
             lines.append(f"✅ {label.split(' (')[0]} is already connected ({items[0].id})")
             continue
-        req = c.toolkits.authorize(user_id=user_id, toolkit=slug)
+        auth_config_id = c.toolkits._get_auth_config_id(toolkit=slug)  # finds or creates Composio-managed auth
+        req = c.connected_accounts.link(user_id, auth_config_id)        # Connect Link (replaces the old initiate)
         lines.append(f"\U0001F517 <b>Connect {tg.esc(label)}</b>\n{tg.esc(req.redirect_url)}")
     msg = "<b>Composio connections</b> (links expire in about 10 minutes)\n\n" + "\n\n".join(lines)
     msg += "\n\nWhen both show as connected, run <b>Check setup</b> again."
