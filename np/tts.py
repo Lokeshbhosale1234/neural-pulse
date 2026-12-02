@@ -102,9 +102,13 @@ def align(script: str, heard: list[tuple[str, float, float]]) -> list[tuple[str,
 def synthesize(text: str, out_dir: Path) -> tuple[Path, list[tuple[str, float, float]]]:
     out_dir.mkdir(parents=True, exist_ok=True)
     mp3 = out_dir / "voice.mp3"
+    heard = None
     if CFG["voice"]["provider"] == "elevenlabs":
-        heard = _elevenlabs(text, mp3)
-    else:
+        try:
+            heard = _elevenlabs(text, mp3)
+        except Exception as e:  # e.g. ElevenLabs not enabled/paid -> never block a post, use the free voice
+            print(f"[tts] ElevenLabs failed ({e}); falling back to the free voice")
+    if heard is None:
         heard, last = None, None
         for attempt in range(4):  # the free service occasionally drops connections; retry, then fall back
             try:
