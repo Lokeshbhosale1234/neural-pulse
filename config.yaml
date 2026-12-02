@@ -41,10 +41,11 @@ llm:
   web_search_tool: "web_search_20250305"
 
 voice:
-  provider: "edge"               # "edge" (free, Indian English) or "elevenlabs" (via Composio)
+  provider: "elevenlabs"         # "elevenlabs" (expressive, via Composio, ~Rs 5/video) or "edge" (free, Indian English)
   edge_voice: "en-IN-PrabhatNeural"   # alternatives: en-IN-NeerjaNeural (female)
   edge_rate: "+8%"
-  elevenlabs_voice_id: "pNInz6obpgDQGcFmaJgB"
+  elevenlabs_voice_id: "TX3LPaxmHKxFdv7VOQHJ"   # "Voice A", picked by Lokesh on 2 Dec
+  elevenlabs_settings: {stability: 0.35, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true}
 
 render:
   fps: 30

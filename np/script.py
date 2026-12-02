@@ -70,7 +70,10 @@ reliable source (official sites, major publications, original reports). If a num
 Never invent quotes or statistics. Date-sensitive facts must be current.
 
 STYLE
-- {lo}-{hi} words of narration. Spoken, punchy, short sentences. No filler ("in today's video", "guys").
+- {lo}-{hi} words of narration. Talk like a smart friend explaining it over chai, not a news anchor:
+  conversational openers ("Okay, so...", "Here's the thing.", "Wait, it gets better."), "you" a lot,
+  short punchy lines, the occasional rhetorical question, and natural pauses written as "..." .
+  Energy and curiosity, never hype. No filler ("in today's video", "guys", "smash that like").
 - Hook type to use: {choices['hook_type']} — {HOOK_TYPES[choices['hook_type']]}
 - Structure: hook (first sentence) -> 2-4 facts with numbers -> an original takeaway/opinion that helps the viewer
   (this is what makes the content ours, not a repost) -> end with: "Follow for tech news that actually matters for your career."

@@ -42,7 +42,8 @@ def _elevenlabs(text: str, mp3: Path) -> list[tuple[str, float, float]]:
     data = run("ELEVENLABS_TEXT_TO_SPEECH", {
         "voice_id": CFG["voice"]["elevenlabs_voice_id"], "model_id": "eleven_multilingual_v2",
         "output_format": "mp3_44100_128", "text": text,
-        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0, "use_speaker_boost": True},
+        "voice_settings": CFG["voice"].get("elevenlabs_settings") or
+                          {"stability": 0.45, "similarity_boost": 0.8, "style": 0, "use_speaker_boost": True},
     }, instant=True)
     f = data.get("file") or {}
     url = f.get("s3url") if isinstance(f, dict) else None
