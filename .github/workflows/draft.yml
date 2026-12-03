@@ -1,5 +1,5 @@
 name: Draft videos
-# schedule registered: 2026-12-02
+# schedule registered by Lokesh
 on:
   schedule:
     - cron: "30 1 * * *"   # 07:00 IST (one round of 2 drafts per day)
