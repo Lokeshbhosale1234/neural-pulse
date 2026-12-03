@@ -1,5 +1,5 @@
 name: Process approvals & publish
-# schedule registered: 2026-12-02
+# schedule registered by Lokesh
 on:
   schedule:
     - cron: "20 * * * *"   # every hour at :50 IST
