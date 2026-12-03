@@ -1,6 +1,7 @@
 """Telegram bot used as the approval inbox. Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID."""
 import html
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -10,7 +11,16 @@ from .config import env
 
 def _api(method: str, **kwargs):
     url = f"https://api.telegram.org/bot{env('TELEGRAM_BOT_TOKEN')}/{method}"
-    r = requests.post(url, timeout=120, **kwargs)
+    for attempt in range(4):  # Telegram occasionally drops connections; retry before failing the run
+        try:
+            for f in (kwargs.get("files") or {}).values():
+                f.seek(0)  # rewind uploads on retry
+            r = requests.post(url, timeout=120, **kwargs)
+            break
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 3:
+                raise
+            time.sleep(5 * (attempt + 1))
     data = r.json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram {method} failed: {data}")
