@@ -165,8 +165,20 @@
       "youtube_id": "qAujCHHgVu8",
       "instagram_id": "18121964102082005",
       "published_at": "2026-12-02T17:29:10+00:00",
-      "metrics": {},
-      "metrics_history": [],
+      "metrics": {
+        "yt_views": 15,
+        "yt_likes": 0,
+        "yt_comments": 0,
+        "updated_at": "2026-12-03T12:09:15+00:00"
+      },
+      "metrics_history": [
+        {
+          "yt_views": 15,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "updated_at": "2026-12-03T12:09:15+00:00"
+        }
+      ],
       "score": null,
       "scored": false,
       "notes": [],
@@ -851,8 +863,20 @@
       "youtube_id": "hC4A6VQCuTk",
       "instagram_id": "18076572401780198",
       "published_at": "2026-12-02T17:30:52+00:00",
-      "metrics": {},
-      "metrics_history": [],
+      "metrics": {
+        "yt_views": 16,
+        "yt_likes": 0,
+        "yt_comments": 0,
+        "updated_at": "2026-12-03T12:09:34+00:00"
+      },
+      "metrics_history": [
+        {
+          "yt_views": 16,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "updated_at": "2026-12-03T12:09:34+00:00"
+        }
+      ],
       "score": null,
       "scored": false,
       "notes": [],

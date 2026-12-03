@@ -1,0 +1,90 @@
+{
+  "hook_type": {
+    "question": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "shock_stat": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "contrarian": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "mistake": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "news_flash": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    }
+  },
+  "length": {
+    "short": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "medium": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    }
+  },
+  "slot": {
+    "12:30": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "18:30": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "21:00": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    }
+  },
+  "category": {
+    "jobs_careers": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "ai_tools": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "big_tech": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "coding_skills": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "india_tech": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    },
+    "gadgets": {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "n": 0
+    }
+  }
+}
