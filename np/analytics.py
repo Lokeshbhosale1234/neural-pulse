@@ -47,27 +47,22 @@ def youtube_comments(video_id: str, limit: int = 30) -> list[str]:
 
 
 def instagram_stats(media_id: str) -> tuple[dict, list[str]]:
-    data = run("INSTAGRAM_GET_IG_MEDIA", {
-        "ig_media_id": media_id,
-        "fields": "id,like_count,comments_count,view_count,saved_count,shares_count,comments{text}",
-    })
+    """Likes/comments come from the media node; views/saves/shares only exist as insights."""
+    data = run("INSTAGRAM_GET_IG_MEDIA", {"ig_media_id": media_id,
+                                          "fields": "id,like_count,comments_count,comments{text}"})
     d = data.get("data", data) if isinstance(data, dict) else {}
-    m = {"ig_views": _int(d.get("view_count")), "ig_likes": _int(d.get("like_count")),
-         "ig_comments": _int(d.get("comments_count")), "ig_saves": _int(d.get("saved_count")),
-         "ig_shares": _int(d.get("shares_count"))}
-    if not m["ig_views"]:
-        try:
-            ins = run("INSTAGRAM_GET_IG_MEDIA_INSIGHTS", {"ig_media_id": media_id,
-                                                          "metric": ["views", "reach", "saved", "shares"]})
-            for row in (ins.get("data") or find_key(ins, "data") or []):
-                if isinstance(row, dict):
-                    val = _int(((row.get("values") or [{}])[0]).get("value"))
-                    name = row.get("name")
-                    if name == "views": m["ig_views"] = val
-                    elif name == "saved": m["ig_saves"] = val
-                    elif name == "shares": m["ig_shares"] = val
-        except Exception:
-            pass
+    m = {"ig_views": 0, "ig_likes": _int(d.get("like_count")), "ig_comments": _int(d.get("comments_count")),
+         "ig_saves": 0, "ig_shares": 0}
+    try:
+        ins = run("INSTAGRAM_GET_IG_MEDIA_INSIGHTS", {"ig_media_id": media_id,
+                                                      "metric": ["views", "reach", "saved", "shares"]})
+        rows = ins.get("data") if isinstance(ins.get("data"), list) else (find_key(ins, "data") or [])
+        names = {"views": "ig_views", "reach": "ig_reach", "saved": "ig_saves", "shares": "ig_shares"}
+        for row in rows if isinstance(rows, list) else []:
+            if isinstance(row, dict) and row.get("name") in names:
+                m[names[row["name"]]] = _int(((row.get("values") or [{}])[0]).get("value"))
+    except Exception as e:
+        print(f"[analytics] Instagram insights failed for {media_id}: {e}")
     comments = [c.get("text", "") for c in ((d.get("comments") or {}).get("data") or []) if isinstance(c, dict)]
     return m, comments
 

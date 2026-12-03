@@ -58,7 +58,6 @@ def instagram(video: Path, script: dict) -> str:
     caption = script.get("caption") or script["title"]
     if "#" not in caption:
         caption += "\n\n" + " ".join(script.get("hashtags", []))
-    caption = caption.replace("#", "%23")  # the Composio tool expects URL-encoded hashtags
     uid = ig_user_id()
     container = run("INSTAGRAM_POST_IG_USER_MEDIA", {
         "ig_user_id": uid, "media_type": "REELS", "video_file": str(video),
