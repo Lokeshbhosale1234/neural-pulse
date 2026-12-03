@@ -1403,6 +1403,343 @@
           54.444
         ]
       ]
+    },
+    {
+      "id": "d7ae8493",
+      "created_at": "2026-12-03T05:03:03+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Amazon launches Ergo: a 1.1 trillion parameter open-weight AI model built for coding and agents",
+        "category": "ai_tools",
+        "angle": "A big US open-weight coding model is now available to developers. Students can try it for free projects and learn agent workflows. They should build portfolio projects with open-weight models rather than depend on one paid tool. Skills in agents and AI-assisted dev workflows are becoming hiring signals.",
+        "why_now": "Announced at Amazon's annual conference this week, along with a faster chip. Reuters, CNBC, Mashable and TechGig all covered it.",
+        "search_queries": [
+          "Amazon Ergo open-weight model 1.1 trillion parameters",
+          "Amazon Ergo license availability benchmarks coding",
+          "Amazon annual conference Ergo new chip announcement"
+        ],
+        "source_titles": [
+          "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters",
+          "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters - Mashable",
+          "Amazon announces Ergo open-weight AI model for software development workflows - TechGig",
+          "Amazon releases open-weight AI model as potential China crackdown looms - CNBC"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RTNnc1ppcklOUlpEU3dSS1hBXw?oc=5",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTdTeTdnZllpUTR3cjctZkx5X0FUVlNKaFluVDZWcXhJdkJGa2QzRWtFTFFmMGxueHZTeG9ZSkdITjhiSUdINVRCTWdhUGJwYmk0Q2Q5cGZ3OGhBYUREcUtGc21nb0J4WUlLSGlQQ080VExrcERkc3BHNlIyWjREU1F0RUpmaUxWM3FaQThxNmdtcmVwTkU5YVFFc2Z5LXd1eC1BMU1kNVBqc3dxOHZQUEh3djJDZ9IBuwFBVV95cUxPYmo2eXE4dU0wTWZ3NzkzTmVXSjY0bkF1WC02bl9GTUNQMnF1aFRsRWxjZkdFOVhBb05WMGF0eEk5NXNUYS15TldIRmxvb3ZCcGEwOUlaZnJKeFdLaEd5YmVXU2Nwc1Z5OTVmQlh0bG1SZzl2OEFqN1Q1aHB5cDktakItbE8yTXB0Zlp4UE5aLXk3U21zVnZBNnV0WEM2c2V1TkV3NXg3TGdHQmwxME92YlI1UTJTYUpoVGc0?oc=5",
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Amazon Ergo: 1.1 Trillion Parameter Open-Weight Coding Model",
+        "hook_type": "shock_stat",
+        "script": "1.1 trillion parameters... and you can download it for free. Okay, so Amazon just released Ergo, its first open-weight model, built for coding and long-running agents. TechCrunch reports it's on Bedrock and downloadable. Only about 55 billion parameters fire per token. Amazon says it beats every US open-weight model on seven coding benchmarks... but Kimi K3.1 Pro still wins some. Here's the thing. Skip your laptop. Build an agent project on a hosted API for your portfolio. Open weights mean you're never locked into one paid tool. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "1.1 trillion parameters",
+            "kicker": "AMAZON ERGO",
+            "value_text": "1.1 TRILLION",
+            "label": "parameters, open weights",
+            "callout": {
+              "lines": [
+                "Free to download.",
+                "Built for coding."
+              ],
+              "at": "download it"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "Okay, so Amazon",
+            "lines": [
+              "Amazon's first",
+              "open-weight model"
+            ],
+            "highlight": "open-weight model",
+            "sub": "Built for coding & agents",
+            "at": "first open-weight"
+          },
+          {
+            "type": "ratio",
+            "start": "Only about 55",
+            "title": "Active per token",
+            "subtitle": "~55B of 1.1T parameters",
+            "total": 20,
+            "highlight": 1,
+            "icon": "block",
+            "at": "Only about 55",
+            "caption": [
+              "Only ~5% of the model",
+              "fires per token"
+            ],
+            "source": "Source: The Next Web"
+          },
+          {
+            "type": "compare",
+            "start": "Amazon says it",
+            "good": {
+              "text": "BEATS US OPEN MODELS",
+              "at": "beats every"
+            },
+            "bad": {
+              "text": "KIMI K3.1 PRO WINS SOME",
+              "at": "Kimi K3.1 Pro"
+            },
+            "footer": {
+              "text": "Amazon's own benchmark claims",
+              "at": "seven coding"
+            }
+          },
+          {
+            "type": "checklist",
+            "start": "Here's the thing",
+            "title": "Your move",
+            "hero": "1 AGENT PROJECT",
+            "items": [
+              {
+                "text": "use a hosted API",
+                "at": "Skip your laptop"
+              },
+              {
+                "text": "put it in your portfolio",
+                "at": "your portfolio"
+              },
+              {
+                "text": "no single-tool lock-in",
+                "at": "never locked"
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Amazon released Ergo at AWS re:Invent on December 1, 2026: a 1.1 trillion parameter open-weight model aimed at coding and long-running agents. Here's what it means for students and early-career developers, and how to use open-weight models to build portfolio projects.",
+        "hashtags": [
+          "#tech",
+          "#AI",
+          "#Amazon",
+          "#coding",
+          "#AIagents",
+          "#developers"
+        ],
+        "caption": "Amazon just open-sourced... well, open-weighted a 1.1 trillion parameter coding model. Build agent projects with it instead of depending on one paid tool. #tech #AI #Amazon #AIagents #coding #developers",
+        "sources": [
+          {
+            "title": "TechCrunch: Amazon releases its first open-weight model, Ergo",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          },
+          {
+            "title": "The Next Web: Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
+            "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium"
+          },
+          {
+            "title": "Business Standard: Amazon Ergo enters open-weight AI race",
+            "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html"
+          }
+        ],
+        "fact_check": [
+          "1.1 trillion parameters, open-weight, built for coding and long-horizon agents -> TechCrunch (Dec 1, 2026) and The Next Web",
+          "First open-weight model from Amazon -> TechCrunch headline",
+          "Available on Amazon Bedrock and downloadable to run yourself (SGLang/vLLM) -> TechCrunch",
+          "About 55 billion active parameters per token -> The Next Web (about 5% of 1.1T is my own arithmetic)",
+          "Free to download and use, including commercially (a separate deal is only needed for large model-as-a-service businesses) -> The Next Web",
+          "Amazon says it beats every US open-weight model on all seven coding benchmarks it reports; Kimi K3.1 Pro beats it on DeepSWE and Terminal-Bench 4.0 -> The Next Web (these are Amazon's own claims, so the script attributes them to Amazon)",
+          "Hosted API suggestion: Bedrock serves it, with pricing of $1 per million input tokens and $3 per million output tokens -> The Next Web. Only TechCrunch is cited in the script, and the price isn't stated in the narration. TechCrunch notes self-hosting may be hard at first, so the script says to skip your laptop. That is my own advice.",
+          "Opinion (portfolio projects, avoiding lock-in, hiring signals) -> channel takeaway, not a factual claim"
+        ]
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 31,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "671183d3",
+      "created_at": "2026-12-03T05:03:44+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "India to add 800 new tech centres and 1 million jobs by 2030, but freshers say hiring is Bengaluru-heavy",
+        "category": "india_tech",
+        "angle": "Everest Group projects 800 new GCCs and 1M jobs by 2030. GCCs are raising AI hiring by 14% while overall tech hiring slows. Freshers should aim for GCC roles, build AI and cloud skills, and look at cities beyond Bengaluru, such as Hyderabad, Pune and Chennai. Check which cities the new centres are going to.",
+        "why_now": "The Reuters report on the Everest Group projection is fresh. It sits next to TechGig's data on GCC AI hiring and a Times of India piece on the fresher hiring gap.",
+        "search_queries": [
+          "Everest Group India 800 GCC 1 million jobs 2030 Reuters",
+          "GCC AI hiring up 14 per cent TechGig",
+          "India tech jobs freshers Bengaluru bias hiring Times of India"
+        ],
+        "source_titles": [
+          "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says - Reuters",
+          "GCCs increase AI hiring by 14 per cent as overall tech recruitment slows - TechGig",
+          "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin - The Times of India"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmhoV3VwLXR0YThOaEM1UGZBQzJCVi1MdVNUR0xGcTNXb01td1oycHN2a0FrQ1VJR3prT2Q2Uy1pTDRyd2lEYTNQMy1WV3gzWFJIbWZLUXNvNzlHZHJHUGRyLWVKODA5d200ZUYzb0o1QXRUZXNYaEdzSFJfMHQ3OW9fbGp0MTdlWG5mWGhZNVJkekJPVmlFSzEwY081LUZFSmMtcmg1cktsZEV0M1Q2am9SaDdFSnM?oc=5",
+          "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRG82b0ZqajNsNk1CYmFfNm55djVtaWtfeXc4SXNrb0RCaDNjbVp4MlJKRU04R25NWlV4amx4V1BjbDVYd1lPb0JGVGR4S0tKa1hRZEpUVE0xX25YQXl5NmlZT2xrN3lSdDZyeWUtVURHZHZ1SWZZa1hBaW4tbFFDVjBXeEFXb096dTFHWm5kNEdpNjdmeG1Fb01qcFFrMlhQRjlDbi1DOXlHdG1UbEVWc0YwdFBUWUFrbVk4dg?oc=5",
+          "https://news.google.com/rss/articles/CBMilAJBVV95cUxPM3NKdTVubGRaclplZHV4LUp1RG9vWWlQb1pjVHkteXV0dW5QYWVtT19vMFVTNWpmTVdOY29PXy1YOENKV29kbGtpVXE4eFpDUFZIUGZSWUdBQkU0TXNha1JTSDBSazhwOEhjOG1saDFpY2JUMVQtT3NqaENEZkp3di0wMVBYbnE0b0tCRUVwdGpLTDJPVENsbU1WM2YtUFV5R09vQzJGYTJqZ1dvTHZiTnlKbENKVllMbHhiLWVseDYxa1FRTzcxa2RQMkdCVnk0YjdJZlhfQ1AweWdIcXV3X0lJVWw1eHJrN2V4V3FCRjBQV0NVbW5ELWFXVWxMamdfMEk5T2thSS1HUDlxVkotSUp3RE3SAZoCQVVfeXFMUG5MUWFKQ2RKZTFaZkF5VkZoS3hvcVRWWWQ4Yktna2VGWmlSWEF2d0kyQXVMT3lCWUQ0MDdXeXpCQnVMZzBEckFDbnktX1Fjbkc2T29Vc2RhZUVrcDA0QW9FdG5mRG8tRF9DZzUwazZGQzhZQUJSaF9MU2tZM1lPMmRwejlqZ1lISzE2SHNQamI5My01VHJqMWxZOS1tWWVYdnQ5WWY5eC1sR3F5TGdmX080ZmVILWVOWVVoYllQZVgtYi1KR3MtNHVSUmg0QlZubl9rWjJLT3BPMFpfbWxVb1c0cnVHWmppNmFvMC03WmlSeGppNWRLOHJxeEU4a2hnSHdzc3hxbkVvck0wb3FtZzR5ellFY1J4YW13?oc=5"
+        ]
+      },
+      "script": {
+        "title": "India's 800 New GCCs: Where Are The 1 Million Tech Jobs?",
+        "hook_type": "question",
+        "script": "So where are India's next 1 million tech jobs actually coming from? Okay, so according to Everest Group, India will add about 800 new global capability centres, GCCs, by 2030. That's roughly 1 million jobs. Here's the catch... only about 4 lakh come from the new centres. The other 6 lakh come from existing ones growing. Wait, it gets better. Quess data shows GCC demand for AI and data roles rose about 14% in a quarter, even as overall GCC tech hiring dipped. So the demand is real... but it's picky. Here's my take. Aim for GCC roles, not just service companies. Build AI and cloud skills you can prove with projects. And look beyond Bengaluru... Hyderabad, Pune, Chennai. Before you apply, check which cities the new centres are going to. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "So where are",
+            "kicker": "BY 2030",
+            "value_text": "1 MILLION",
+            "count_to": 1000000,
+            "label": "new GCC jobs in India",
+            "callout": {
+              "lines": [
+                "So where are the jobs",
+                "actually coming from?"
+              ],
+              "at": "So where"
+            }
+          },
+          {
+            "type": "stat",
+            "start": "Okay, so according",
+            "kicker": "EVEREST GROUP",
+            "value_text": "800",
+            "count_to": 800,
+            "label": "new GCCs by 2030"
+          },
+          {
+            "type": "bars",
+            "start": "Here's the catch",
+            "title": "Where the 1M jobs come from",
+            "bars": [
+              {
+                "label": "NEW CENTRES",
+                "value": 4,
+                "display": "4 LAKH",
+                "at": "4 lakh"
+              },
+              {
+                "label": "EXISTING ONES",
+                "value": 6,
+                "display": "6 LAKH",
+                "at": "6 lakh"
+              }
+            ],
+            "source": "Source: Everest Group"
+          },
+          {
+            "type": "stat",
+            "start": "Wait, it gets",
+            "kicker": "AI & DATA HIRING",
+            "value_text": "+14%",
+            "count_to": 14,
+            "label": "in one quarter at GCCs",
+            "callout": {
+              "lines": [
+                "Overall GCC tech hiring",
+                "still dipped"
+              ],
+              "at": "overall GCC tech hiring"
+            }
+          },
+          {
+            "type": "checklist",
+            "start": "Here's my take",
+            "title": "Your game plan",
+            "hero": "GCC ROLES",
+            "items": [
+              {
+                "text": "AI + cloud projects",
+                "at": "AI and cloud"
+              },
+              {
+                "text": "Hyderabad, Pune, Chennai",
+                "at": "Hyderabad"
+              }
+            ],
+            "footer": {
+              "text": "Check where new centres go",
+              "at": "check which cities"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Everest Group projects India will add about 800 new global capability centres (GCCs) and 1 million jobs by 2030. Here's what it means for freshers, and why AI and cloud skills plus a wider city search matter.",
+        "hashtags": [
+          "#tech",
+          "#GCC",
+          "#jobs",
+          "#freshers",
+          "#AI",
+          "#India"
+        ],
+        "caption": "800 new GCCs and 1 million jobs by 2030, but are you looking in the right cities? 👀 #tech #GCC #freshers #AI #India",
+        "sources": [
+          {
+            "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group (Business Standard/Reuters)",
+            "url": "https://www.business-standard.com/industry/news/india-to-add-800-gccs-1-million-jobs-by-2030-says-everest-group-126120200502_1.html"
+          },
+          {
+            "title": "GCCs increase hiring of techies with AI, data, cybersecurity skills: Quess Corp (YourStory)",
+            "url": "https://yourstory.com/enterprise-story/2026/11/gccs-increase-hiring-of-techies-with-ai-data-cybersecurity-skills"
+          },
+          {
+            "title": "The 30% Inflection Point: AI, Data and Cybersecurity Reshape India's GCC Demand (CXOToday)",
+            "url": "https://cxotoday.com/corner-office/the-30-inflection-point-ai-data-and-cybersecurity-reshape-indias-global-capability-centre-demand/"
+          }
+        ],
+        "fact_check": [
+          "800 new GCCs and ~1 million jobs by 2030 -> Everest Group, reported by Reuters on 2 Dec 2026 and by Business Standard (found in search results, full page not readable)",
+          "About 4 lakh jobs from new centres and 6 lakh from existing ones -> Reuters/Everest Group summary from search results; not confirmed on the full page",
+          "AI/data/analytics demand at GCCs up ~14% quarter on quarter while overall GCC tech hiring declined -> Quess Corp Q2 FY27 report, via CXOToday and YourStory search snippets; full article not readable",
+          "Bengaluru-heavy hiring is not given a number in the script. Bengaluru's lead in GCC hiring appeared in search results only, and the freshers' complaint itself was not directly verified",
+          "Hyderabad, Pune and Chennai are recommended as an editorial opinion, not a sourced claim. The creator should check the Everest report for the cities the new centres are going to"
+        ]
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 33,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
