@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 154004390,
+  "telegram_offset": 154004403,
   "videos": [
     {
       "id": "604077fe",
@@ -1407,7 +1407,7 @@
     {
       "id": "d7ae8493",
       "created_at": "2026-12-03T05:03:03+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Amazon launches Ergo: a 1.1 trillion parameter open-weight AI model built for coding and agents",
         "category": "ai_tools",
@@ -1564,7 +1564,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 31,
-      "publish_after": null,
+      "publish_after": "2026-12-03T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -1577,7 +1577,7 @@
     {
       "id": "671183d3",
       "created_at": "2026-12-03T05:03:44+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "India to add 800 new tech centres and 1 million jobs by 2030, but freshers say hiring is Bengaluru-heavy",
         "category": "india_tech",
@@ -1731,7 +1731,7 @@
         "category": "india_tech"
       },
       "telegram_message_id": 33,
-      "publish_after": null,
+      "publish_after": "2026-12-03T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
