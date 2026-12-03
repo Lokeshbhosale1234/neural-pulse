@@ -2,7 +2,7 @@ name: Process approvals & publish
 # schedule registered by Lokesh
 on:
   schedule:
-    - cron: "20 * * * *"   # every hour at :50 IST
+     - cron: "*/10 * * * *"   # every 10 minutes
   workflow_dispatch:
 permissions:
   contents: write
