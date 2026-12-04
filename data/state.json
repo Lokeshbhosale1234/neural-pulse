@@ -2994,6 +2994,369 @@
           53.571
         ]
       ]
+    },
+    {
+      "id": "a878ca7b",
+      "created_at": "2026-12-04T01:32:07+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Over 1.5 lakh tech layoffs in 2026: what Amazon's latest AI-driven cuts mean for freshers",
+        "category": "jobs_careers",
+        "angle": "Layoffs are shifting toward roles AI can cover, including HR and generalist work. Freshers should build skills that AI tools can't easily replace, like system design, cloud and AI tooling, and domain depth. They should also aim at GCCs and product companies, not only mass recruiters. Include a quick 3-step checklist for the next 90 days.",
+        "why_now": "Amazon announced another round of cuts this week, including HR, and trackers like TOI and Yahoo are updating the 2026 totals. WSJ reports overall cuts are down 41% year on year, so the numbers need careful framing.",
+        "search_queries": [
+          "Amazon job cuts December 2026 AI reshaping teams",
+          "tech layoffs 2026 total tracker Amazon Oracle Meta Microsoft",
+          "Challenger layoffs November 2026 AI-related job cuts"
+        ],
+        "source_titles": [
+          "Over 1.5 lakh tech employees laid off in 2026: Amazon, Oracle, Meta, Microsoft and other companies that a - The Times of India",
+          "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push - NDTV",
+          "Amazon hit by another round of job cuts, including HR - HR Executive",
+          "AI-related job cuts resurge in November - CFO Dive",
+          "New Layoff Data Show Job Cuts Down 41% So Far This Year - WSJ"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOZTZzQTRySFZPMmhJVHQ4UXVqNmV3MFJ3cmEwem9YaEZqcnF3c1pRVm84QUJSS3l4VmxkWE9PaWVHZkFTbVFCY0VMQ2pZbjAxaW9Qd2laNW9HUUZFRGhXTElpTU5hckJVVk5OU2lzakNvMFRRcEVNWXFuaTBSZHRHTVZ2NnRwQm5EZTFzYVRiQnR2ZXhDUHpoZnQybEJaR0hfTERxVlhoMlExZWUzSk90ODRySFlNTEdIV29MZE5mYkRydEFtc09sdTdrUDhzd0pmZnAtTFlxS3pQN3pwRlUzTlcwQkFFejVCR2VENXlDT3VBUFdJNHRucGRhcmVhTmlURVZBWVNoRUtweFBpbGJnTm54RW8tMUJpeWc0bFpXMmVuQzlyNDgxNlo2LXoxLVB3cEo5c1k2ODhlbnhyb3dPX1dhZFZmYzhz0gHOAkFVX3lxTE5ETXBTa0JqUVlMbkhIWlVXSnU3WTIza1F6YkJMR0loMGJJUFRlTVRDcFRMY2NTbTB6TDlub05iMG1QcXM3YVF0cWZWWjRMMmpTWmxIN1BkY0VuQ1cwVHJsS2F6cmJjYnZjNHRUdXNfVXZTS0daVlVVYkxBajlYYXZkc2tZYUtGTjR3NGRKeHU4LVg5eko5bjI2N3EyT2Q1eGRPU0h1WVNmYXJwWTJnSnV1Qmh5SEJDLU82Y3VKWWRGWW1RQ1F1VjZUOXlNQ0hOYUdONTBHZEd4QmFOQW1FVlpURXAzU1ROVkd4ZkZhT05WMU1Qby1hNlhmcnNCMGNJNmVKVWUycUZQeXZZLUZGejZpenkwV0Mtb0phNnFBUEVIcFhXdVJwN211c1NDeHI2NUpjbXhndmZNcTZ0cXRxVmh4YWVYS3lOQkI2eGlMTUE?oc=5",
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWGdDdTdyT0dKY2NtVERUY3R2YThYbkpzTlVGWlg5NUZfT0RORlE3ZWlkSmNzcEgxeHFicmZqZmE5WDB0MFRtUkZDd3ctN0VHSFNiek43SjlmTU5jTXhnR3JYQkIweHBoS1pUSGJnRmppbzJBNEtqVWtDX3pCSUxYY0Fud1liZkpaQ0ZZZVd5WXpIZlRENmczd0tjbXFQdFp1Qm5UVmZ0SDdVaE91RmFMODlta0UzRk1keUtmSmsxNXdqWlBVNWc5T1ZhZjlvYXRuUzYw0gHbAUFVX3lxTE1XNUlCMm9iNGJ6MDVKMmNiWHgzLWNxTEhDOUx6anZmQlBWdW5vbFVTV0RSSThIU1hIazRiaEFpVUV6UjdHTXBycjFaT0VmYkhpaGhmcUVJXzdMNXRnOHNHNWl4T2g4QldpV1Z0VGJvOVZRZWdtT3ZXYzNObURTZFc1UVNERVAyazR0QVpLYmNQc3EzUWw3U1FRUjg5ZVZuMUVuZ0tSLU41TnRrdE9FeXRqOUhHeUhOeURCZ1hhY0FFZFlNeGNsdElPZk5NbThQZzJrMk84cTVXblB5cw?oc=5",
+          "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGhhZERkeDQxN3NEX0NKdjk0Z2Nra3p2b2NNa3JYVlFEakdNUWI3YXhtV0hjandsSlhDRGk1bGhxZi01ckY5UHFnLVljcTkxVWI1cmVOeU5lazFHTThiM0g2WktsNFlPUlV1LTBQWERuVDFfZHEyX0NNYmVRSi04dWgxQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFhQUcyOVBqaVIxNHdrMHdlMmd2enlRZkQxZ24wNHhfbUY0V0NYYWpQcHMxQ3BqMGxWZ3ZvVlFlUVdpanZxS25mSFBKbnl4R2tGWmt1T2oxM0FzczVPQ2lfM0dBZWFHcGp1T2NnRlBxUUljQXRmbmhKNnlHTnhhVnREWjU5akt1?oc=5"
+        ]
+      },
+      "script": {
+        "title": "1.5 Lakh Tech Layoffs in 2026: What Amazon's Cuts Mean for Freshers",
+        "hook_type": "news_flash",
+        "script": "Breaking: tech layoffs in 2026 have crossed 1.5 lakh, going by Layoffs.fyi tallies. Amazon alone cut 16,000 corporate jobs in January... and in India, reports say 500-plus roles, mostly tech and HR. Here's the thing. Amazon says AI isn't the main reason. But US employers told Challenger they blamed AI for about 1.2 lakh cuts through October. So routine, generalist work is getting squeezed first. Your 90-day plan? One, build a project with real system design. Two, get hands-on with cloud and AI tools. Three, apply to GCCs and product companies, not just mass recruiters. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "Breaking: tech layoffs",
+            "kicker": "TECH LAYOFFS 2026",
+            "value_text": "1.5 LAKH+",
+            "count_to": 150000,
+            "label": "tech jobs cut worldwide",
+            "callout": {
+              "lines": [
+                "Source: Layoffs.fyi",
+                "tallies"
+              ],
+              "at": "Layoffs.fyi tallies"
+            }
+          },
+          {
+            "type": "bars",
+            "start": "Amazon alone cut",
+            "title": "Amazon cuts, 2026",
+            "bars": [
+              {
+                "label": "GLOBAL (JAN)",
+                "value": 16000,
+                "display": "16,000",
+                "at": "16,000"
+              },
+              {
+                "label": "INDIA (REPORTED)",
+                "value": 500,
+                "display": "500+",
+                "at": "500-plus"
+              }
+            ],
+            "badge": {
+              "text": "Tech + HR hit in India",
+              "at": "tech and HR"
+            },
+            "source": "Source: NPR, Inc42"
+          },
+          {
+            "type": "stat",
+            "start": "Here's the thing.",
+            "kicker": "AI-CITED US CUTS",
+            "value_text": "1.2 LAKH",
+            "count_to": 121401,
+            "label": "through October 2026 (Challenger)",
+            "callout": {
+              "lines": [
+                "Amazon says AI isn't",
+                "the main reason"
+              ],
+              "at": "Amazon says"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "So routine, generalist",
+            "lines": [
+              "Routine work",
+              "goes first."
+            ],
+            "highlight": "goes first.",
+            "sub": "HR, generalist, repeatable tasks",
+            "at": "routine, generalist"
+          },
+          {
+            "type": "checklist",
+            "start": "Your 90-day plan?",
+            "title": "Next 90 days",
+            "hero": "3 STEPS",
+            "items": [
+              {
+                "text": "Build a system design project",
+                "at": "One"
+              },
+              {
+                "text": "Learn cloud + AI tools",
+                "at": "Two"
+              },
+              {
+                "text": "Target GCCs & product cos",
+                "at": "Three"
+              }
+            ],
+            "footer": {
+              "text": "Not just mass recruiters",
+              "at": "mass recruiters"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Tech layoffs in 2026 have crossed roughly 1.5 lakh by Layoffs.fyi-based tallies, with Amazon cutting 16,000 corporate roles in January. Here's what it means for freshers in India and a simple 90-day plan. Figures vary by tracker and are approximate.",
+        "hashtags": [
+          "#techlayoffs",
+          "#Amazon",
+          "#freshers",
+          "#AI",
+          "#GCC",
+          "#IndiaTech"
+        ],
+        "caption": "1.5 lakh+ tech layoffs in 2026. Here's your 90-day plan as a fresher. #techlayoffs #freshers #AI #GCC #IndiaTech",
+        "sources": [
+          {
+            "title": "NPR: Amazon slashes another 16,000 jobs",
+            "url": "https://www.npr.org/2026/01/28/nx-s1-5685140/amazon-slashes-another-16-000-jobs"
+          },
+          {
+            "title": "Khanlist: Tech layoffs in 2026 cross 1.5 lakh",
+            "url": "https://khanlist.com/story/tech-layoffs-in-2026-cross-15-lakh-from-amazon-to-microsoft-c70a387c"
+          },
+          {
+            "title": "Inc42: AI, Layoffs And The Shifting Tech Job Landscape",
+            "url": "https://inc42.com/?p=551937"
+          },
+          {
+            "title": "HCA Mag: AI blamed for 121,401 job cuts (Challenger data)",
+            "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129"
+          }
+        ],
+        "fact_check": [
+          "1.5 lakh+ tech layoffs in 2026 -> Layoffs.fyi count of 1,50,717 across 375 companies, as reported by Khanlist. Trackers differ (TrueUp, Challenger give higher figures), so it is stated as 'going by Layoffs.fyi tallies'. I could not open Layoffs.fyi itself.",
+          "Amazon cut 16,000 corporate jobs in January 2026 -> NPR, NBC News, Al Jazeera.",
+          "Amazon India 500+ roles, mostly tech and HR -> Inc42, a single source. Treat it as 'reports say'.",
+          "Amazon says AI isn't the main reason -> search summary of Amazon statements and Jassy comments. Jassy also said AI would bring efficiency gains. I did not verify the primary quote.",
+          "About 1.2 lakh AI-cited US cuts through October 2026 -> Challenger, Gray & Christmas data (121,401), via HCA Mag. The November report was not found yet.",
+          "Routine and generalist roles squeezed first -> editorial takeaway, supported by the Inc42 pattern of HR/operations cuts.",
+          "GCC and product-company advice -> editorial opinion. GCC layoff estimates vary widely (5,000 to 30,000) but net hiring is reportedly still positive."
+        ]
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 39,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "8521ad23",
+      "created_at": "2026-12-04T01:32:49+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "WEF: AI to disrupt 28% of jobs in India by 2032, but the world adds 217 million jobs. Which careers win?",
+        "category": "jobs_careers",
+        "angle": "Break down which roles grow and which shrink according to the WEF report, and give students a concrete skill-to-role map: what to learn in the next 6 months to land on the growing side. Stress that disruption is not the same as elimination.",
+        "why_now": "The WEF report was published this week and Moneycontrol and TechGig are covering it. It ties directly to the AI-and-jobs anxiety students have right now.",
+        "search_queries": [
+          "WEF report AI disrupt 28% jobs India 2032",
+          "WEF 217 million jobs 2032 growing and declining roles",
+          "World Economic Forum Future of Jobs India fastest growing careers"
+        ],
+        "source_titles": [
+          "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out? - Moneycontrol.com",
+          "Global economy to add 217 million jobs by 2032, WEF report finds - TechGig"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3BaSEdYSWg1OEhybWN5RE1CcjJISEV4VlJfd19vWFZraHMxcmlYNWg4UV90VWZuS0FMU2QxeEZzOFl5Uk1iRHpQbDlvY3JtQTlFUEVRQzhsdXQyeGM2MnpJUXk1RDFRWEtWcXViS1Z2cDdUdDByQzRGWlBWR2tGcmxqZTlaUk45WjQyZnNrMnlXNDdxM29pYThfWWJiV0VjVDQ3UDZMNG1IUnBRemx2aDZlc2lJVVExVjN2em5vdEF3ZmM2dzlKYUozel9WczN5aWdhWGhVVFVJVm9pcVdZVjlMN0FJNlNMYzlpWHp1WdIB9AFBVV95cUxPU0k3TzZvUEtGR25BZFNpXzc3MnM3ajZzYUZ4WWNDUzVHOXl2MjF6bUU3Mml6OUxjZFMtOWUzQ2I4YzBvSnh2WVdjU1M4V1ItSEJvRUhtUFFxdlVFOFVHOW9oWXhjeWdtS3ZYWXA2M1N4dFhSaHNfRy12OU1yR1hiUGFKVi16TWFLRjVlQ2VVb05EcjhZV2d0RTNoQ182TXVEQlFYMHJBc3FJWXpZN2QzZU5hcXZFWm9BbUVkbkVWOVZNcWxNR3haYkhKaEtKcDNUUWExRGxNTXc5dlBsQi03V3k4QmNVWXpiY25iSWNPRGQ5bUJW?oc=5",
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU1FTV0JVOGwtMnctc0tqendkeUFLd3Z0QjMyekxIYndCX25JQWV3VUtfX19CY2MtZGR5MUVNV0piYVkzZlV1NDlvbjNYZUhhdlV5VHF1TlBEelV4NGdZanJjOXdzQk5aTUNCcmdidEhMbjFVeU9aOG9jTmlTblhrbzFHMXBFWHN1aEYySXFhQUpvbHJEU1lDYWl5emFaQlhLdl93WGYyNExjcTY2d09DdNIBtgFBVV95cUxPY19KSDQ2a3R2aFpUOGlsd3JyeThMR091WGtoY2w0bE5oZjBrc1JTVlRBaUllbmZMcFF4SElISWozT0x2aVNkOWttbkdiMXR6QzBMQk9ud3R3U2tjVDduUmJkaFJBNWxfTDVIZy1qT042OWRadTFIM2ZVaFhiYS1EckJiQ3ZydEdUVkh6eWtmZHR1UHd5bVlfNjFwbVprZ2VqY0s5QXNxQ0Z1dWI2eE5oc1A2UGU2QQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "WEF: AI to disrupt 28% of India's jobs by 2032 — Which careers win?",
+        "hook_type": "news_flash",
+        "script": "Breaking: the World Economic Forum just dropped its Future of Jobs Report, and India's number is big. Indian employers expect 28% of jobs to be disrupted within five years... versus 23% globally. But wait. The world still adds 217 million jobs by 2032, while 128 million go. AI and ML specialists grow 38%. Data entry and admin shrink... and web developers drop 22%. Here's the thing: disruption is not elimination. So for the next 6 months, learn AI tools properly, build one live project, and add security or automation. That's the growing side. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "Breaking: the World",
+            "kicker": "WEF JOBS REPORT",
+            "value_text": "28%",
+            "count_to": 28,
+            "label": "of India's jobs to be disrupted",
+            "callout": {
+              "lines": [
+                "World average:",
+                "23%"
+              ],
+              "at": "versus 23%"
+            }
+          },
+          {
+            "type": "bars",
+            "start": "But wait. The",
+            "title": "Global jobs by 2032",
+            "bars": [
+              {
+                "label": "CREATED",
+                "value": 217,
+                "display": "217M",
+                "at": "217 million"
+              },
+              {
+                "label": "LOST",
+                "value": 128,
+                "display": "128M",
+                "at": "128 million"
+              }
+            ],
+            "badge": {
+              "text": "Net +89 million",
+              "at": "go"
+            },
+            "source": "Source: WEF Future of Jobs Report"
+          },
+          {
+            "type": "compare",
+            "start": "AI and ML specialists",
+            "good": {
+              "text": "AI/ML +38%",
+              "at": "grow 38%"
+            },
+            "bad": {
+              "text": "WEB DEV -22%",
+              "at": "drop 22%"
+            },
+            "footer": {
+              "text": "Data entry & admin shrink",
+              "at": "Data entry"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "Here's the thing: disruption",
+            "lines": [
+              "Disruption is",
+              "not elimination."
+            ],
+            "highlight": "not elimination.",
+            "at": "Here's the thing"
+          },
+          {
+            "type": "checklist",
+            "start": "So for the next",
+            "title": "Your next 6 months",
+            "hero": "GROW SIDE SKILLS",
+            "items": [
+              {
+                "text": "AI tools, properly",
+                "at": "AI tools"
+              },
+              {
+                "text": "1 live project",
+                "at": "live project"
+              },
+              {
+                "text": "Security or automation",
+                "at": "security or automation"
+              }
+            ],
+            "footer": {
+              "text": "Move to the growing side",
+              "at": "growing side"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech news",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "The WEF's new Future of Jobs Report says Indian employers expect 28% of jobs to be disrupted within five years, while the world adds 217 million jobs by 2032. Here's which roles grow, which shrink, and what to learn in 6 months.",
+        "hashtags": [
+          "#AI",
+          "#Jobs",
+          "#India",
+          "#Careers",
+          "#WEF",
+          "#Students"
+        ],
+        "caption": "28% of India's jobs face disruption, but 217M jobs get created worldwide. Learn AI tools, build one live project, add security or automation. #AI #Jobs #India #Careers #WEF",
+        "sources": [
+          {
+            "title": "ThePrint: AI's net effect on jobs will be close to zero (WEF Future of Jobs Report 2027)",
+            "url": "https://theprint.in/tech/ais-net-effect-on-jobs-will-be-close-to-zero-but-few-options-for-displaced-workers-wef-report/3116897/"
+          },
+          {
+            "title": "The Tribune: Data entry clerks, admin staff most at risk as AI reshapes jobs",
+            "url": "https://www.tribuneindia.com/news/business/data-entry-clerks-admin-staff-most-at-risk-as-ai-reshapes-jobs-report"
+          }
+        ],
+        "fact_check": [
+          "28% of jobs disrupted in India in five years vs 23% global -> Tribune",
+          "217M created, 128M lost, net +89M by 2032 -> ThePrint and Tribune",
+          "AI/ML specialists +38% growth -> ThePrint",
+          "Web developers -22% -> ThePrint and Tribune",
+          "Data entry, admin assistants, and HR are India's declining roles -> Tribune",
+          "Security management +44% and process automation +43% are the fastest-growing global roles (the basis for 'security or automation') -> ThePrint",
+          "AI literacy is the top skill, cited by 72% of Indian employers (the basis for 'AI tools') -> Tribune",
+          "The 6-month skill plan and the 'disruption is not elimination' framing are our own opinion, not WEF claims. WEF itself says AI's net effect is about +400,000 jobs -> ThePrint",
+          "Note: I read both articles through a summarizer. I couldn't open the WEF report page itself, so check the figures against the report before publishing."
+        ]
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 41,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
