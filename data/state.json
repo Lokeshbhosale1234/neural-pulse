@@ -3357,6 +3357,368 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1e7f6da5",
+      "created_at": "2026-12-04T02:23:08+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Microsoft's Copilot boss says the 'coding language' has changed, and what that means for freshers",
+        "category": "coding_skills",
+        "angle": "Microsoft exec Charles Lamanna says developers should read and direct AI-generated code the way people once read assembly. He recommends Claude Code. Give students 3 concrete skills to build now: reviewing AI code, writing clear specs and prompts, and testing and debugging. Add a tip to build one project with an AI agent and be ready to explain every line in interviews. Tie it to the report that employers want junior hires who can use AI agents effectively.",
+        "why_now": "Reported by the Times of India and other outlets in the last 48 hours. It fits the ongoing debate about junior hiring and AI, and it's a skills story with a practical takeaway rather than a layoff story.",
+        "search_queries": [
+          "Charles Lamanna Microsoft Copilot coding language changed Claude Code",
+          "Charles Lamanna reading code like assembly AI",
+          "hiring junior developers AI agents skills 2026"
+        ],
+        "source_titles": [
+          "Microsoft's Copilot boss Charles Lamanna says computer coding language has changed, it is now called … - The Times of India",
+          "Microsoft exec likens reading code to assembly and recommends Claude Code - Pasquale Pillitteri",
+          "Hiring junior developers? Look for candidates who can use AI agents effectively - Mezha.net"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm9kRUlFb0p0QmNSLTJDTW1sdXVucDBWUmd1YThkSVlnVkNOdk51WFpTU2NuNjMyMklxRGRDQVlmSGdZd1dxX2o4cjJUOWhJMy1RQzJOSFBGQkYwdVNEVWJlLWVRMk15V0hNN0xVVEpIRVJRaTdwNmVnZTJBV0I2ejQ5S3p2QzBWaW53ZG1ITEk?oc=5",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNajVfaWFSSGhWZWgzak0tUzAwMXF1Unl6b2NKUXRibnRUN2cwdlI0YWc2X3FxNFZhUHVFRklkS1B0d0VOaXJPMmNZNDZtSENiN2FjaTlKYnVYUW92RTBYSFFrZUVBcVRCTzdVckNpUGZ6cUhRSXF2cWFWSEVpN2oyNWJ6ZmhLS0tnTUJr?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Microsoft's Copilot Boss: Coding Has Changed. 3 Skills for Freshers",
+        "hook_type": "mistake",
+        "script": "Okay, so you're still grinding syntax for hours? That might be your mistake. Microsoft's Copilot boss, Charles Lamanna, says reading and writing individual lines of code is going the way of assembly. According to Windows Latest, he says we'll now write in \"natural language\"... and he suggests trying Claude Code, Copilot or Codex. But architecture and systems thinking? Still \"more important than ever.\" So build 3 skills. One... reviewing AI code. Two... writing clear specs. Three... testing and debugging. Then build 1 project with an AI agent, and be ready to explain every line in interviews. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "statement",
+            "start": "Okay, so you're",
+            "lines": [
+              "Still grinding",
+              "syntax for hours?"
+            ],
+            "highlight": "syntax for hours?",
+            "sub": "That might be your mistake",
+            "at": "That might"
+          },
+          {
+            "type": "statement",
+            "start": "Microsoft's Copilot boss,",
+            "lines": [
+              "Reading & writing code",
+              "is going the way of",
+              "assembly"
+            ],
+            "highlight": "assembly",
+            "sub": "Charles Lamanna, Microsoft EVP of Copilot",
+            "at": "assembly"
+          },
+          {
+            "type": "compare",
+            "start": "According to Windows",
+            "bad": {
+              "text": "SYNTAX",
+              "at": "Windows Latest"
+            },
+            "good": {
+              "text": "NATURAL LANGUAGE",
+              "at": "natural language"
+            },
+            "footer": {
+              "text": "Try Claude Code, Copilot, Codex",
+              "at": "Claude Code"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "But architecture and",
+            "lines": [
+              "Architecture & systems",
+              "thinking still matter"
+            ],
+            "highlight": "still matter",
+            "sub": "\"More important than ever\"",
+            "at": "more important"
+          },
+          {
+            "type": "checklist",
+            "start": "So build 3",
+            "title": "3 skills to build now",
+            "hero": "DIRECT THE AI",
+            "items": [
+              {
+                "text": "Review AI code",
+                "at": "reviewing AI code"
+              },
+              {
+                "text": "Write clear specs",
+                "at": "clear specs"
+              },
+              {
+                "text": "Test & debug",
+                "at": "testing and debugging"
+              }
+            ]
+          },
+          {
+            "type": "checklist",
+            "start": "Then build 1",
+            "title": "Interview-ready tip",
+            "hero": "1 PROJECT WITH AN AI AGENT",
+            "items": [
+              {
+                "text": "Explain every line",
+                "at": "explain every line"
+              }
+            ],
+            "footer": {
+              "text": "Own the code you ship",
+              "at": "interviews"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Microsoft's Copilot chief Charles Lamanna says reading and writing individual lines of code is going the way of assembly, and that people will write in natural language instead. Here are 3 skills freshers in India should build now, plus one project tip for interviews.",
+        "hashtags": [
+          "#tech",
+          "#coding",
+          "#AI",
+          "#ClaudeCode",
+          "#freshers",
+          "#careers"
+        ],
+        "caption": "Microsoft's Copilot boss says coding is changing. Here's what freshers should build now: review AI code, write clear specs, test and debug. #tech #coding #AI #freshers #careers",
+        "sources": [
+          {
+            "title": "Windows Latest: Microsoft's EVP of Copilot on reading and writing code going the way of assembly",
+            "url": "https://www.windowslatest.com/2026/12/01/that-era-is-behind-us-a-top-microsoft-exec-admits-reading-and-writing-code-is-going-the-way-of-assembly-youll-just-describe-apps-in-plain-english-and-he-even-recommends-claude-code/"
+          }
+        ],
+        "fact_check": [
+          "Lamanna: reading and writing individual lines of code is 'behind us', compared to assembly -> Windows Latest, Dec 1 2026 (interview Nov 13)",
+          "'We're going to write in a new programming language called natural language' -> Windows Latest",
+          "He advised trying 'GitHub Copilot or Claude Code or Codex' -> Windows Latest",
+          "Architecture and systems thinking 'more important than ever' -> Windows Latest (article paraphrase, so the narration quotes only the short phrase)",
+          "Lamanna's title, EVP of Copilot -> Windows Latest",
+          "NOT used: the claim that employers want junior hires who can use AI agents. I found no single reliable headline report measuring it, and the Windows Latest article doesn't attribute it to Lamanna. The three skills and the project tip are our own advice, not his.",
+          "Note: Lamanna said reading and writing lines of code is fading, in the same way assembly did. He didn't say developers should read AI code the way people once read assembly. The script follows his actual words."
+        ]
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 45,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "3b292cd7",
+      "created_at": "2026-12-04T02:23:45+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0: what it means for young founders and startup jobs",
+        "category": "india_tech",
+        "angle": "Explain in simple terms how a Fund of Funds works. It puts money into VC funds, which then back startups. Cover what the Rs 10,000 crore could mean for early-stage startups, for startup hiring, and for student founders outside the metros. Add a takeaway: startups are a real fresher job route, so check whether a company has funding and runway before you accept an offer. Note that Hyderabad Angels' Rs 100 crore fund and Inflexor's AIIB-backed fund show money flowing into the ecosystem.",
+        "why_now": "The Cabinet approval was reported by DD News in the last 48 hours. It's concrete, official news with a clear number, and it gives a positive counterpoint to the layoff coverage.",
+        "search_queries": [
+          "Cabinet approves Startup India Fund of Funds 2.0 Rs 10,000 crore",
+          "Startup India Fund of Funds 2.0 details SIDBI eligibility",
+          "Fund of Funds for Startups 2.0 what changes for startups"
+        ],
+        "source_titles": [
+          "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0 to boost venture capital ecosystem - DD News",
+          "Hyderabad Angels Targets 12-13 Startups With ₹100 Crore VC Fund, Eyes IPO-Led Exits - https://ascendants.in/",
+          "Inflexor Ventures secures AIIB backing for latest India fund - DealStreetAsia"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenBSWjZQUFNxNy01emxCYXJBVkVWZ2JCbm5QN3NKZ3IxZGtwb2dHaVlJYUFLVFZnV1N2Rlc3bFdlUk1iRkdGZDE0bFd5WkhJQlpKVE16VUhKU1hYeVJOYnlHb1dnWk1YNVRWd1NBZlFTaC1DRy02UVlIUXNHS2RfM2FMVzVzQnk0Tnd0el9jQk5paFRrWThjcjZqX0ZtYWtVYkFRZnF5eGZwcDhUR3IxZmkwcUZWenh0ZmJmanBuRW84QQ?oc=5",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxQclJHWkktaldZZkE1Y08xWUZsTHRyUHY0Ymg0WURkdFE0WGdoS0pzYWdjRVBRRU84aTB2TE1YN2ExSUNvTV9jLXFhQXIwT05zc0pqbm1GUkRFMVdrczltWlEzTFdsekotOTNQTGtRMWdWWTlFU3VKUTZ0TGJ4cXVHZ19hU0dsY1UzUUZsOTJYb001Qk9FTWdhS0tHV0s?oc=5",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmFXSUR0NE5rNTBWNmE4RjczV2UtbmtseE9MM2lhWVNWejhIRjh0YWp2eklXSjd5OUZsWXo5QVFmU25nWFMwbEYyN2FwTVB0blJxUVNRRElza1VsaFdpamRvLXJwV2c0NmRUZHJrMjlWWkx0M3J4RG54OFIxN0dGb0V3Wno5dzJL?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Startup India Fund of Funds 2.0: Rs 10,000 Cr and Your Startup Job",
+        "hook_type": "shock_stat",
+        "script": "Rs 10,000 crore turned into over Rs 25,500 crore invested in startups. That's what the first Startup India Fund of Funds managed... and now there's a second one. Okay, so how does it work? The government doesn't back startups directly. It puts money into VC funds... and those funds back the startups. That's a fund of funds. According to PIB, the new Rs 10,000 crore targets deep tech, manufacturing and early-stage startups, and it nudges funds to look beyond the big metros. Last time, 145 funds backed 1,370+ startups. Money is also moving elsewhere. Hyderabad Angel Fund launched a Rs 100 crore fund, and AIIB lists support for an Inflexor fund. So here's the thing... startups are a real fresher job route. But before you accept an offer, ask two questions: how much have they raised, and how many months of runway do they have? Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "Rs 10,000 crore turned",
+            "kicker": "FIRST FUND OF FUNDS",
+            "value_text": "Rs 25,500 CR",
+            "count_to": 25500,
+            "label": "invested in startups from Rs 10,000 cr",
+            "callout": {
+              "lines": [
+                "Now there's a",
+                "second one"
+              ],
+              "at": "second one"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "Okay, so how",
+            "lines": [
+              "Govt doesn't back",
+              "startups directly."
+            ],
+            "highlight": "startups directly.",
+            "sub": "It backs VC funds first",
+            "at": "VC funds"
+          },
+          {
+            "type": "checklist",
+            "start": "According to PIB",
+            "title": "FoF 2.0 targets",
+            "hero": "Rs 10,000 CRORE",
+            "items": [
+              {
+                "text": "deep tech",
+                "at": "deep tech"
+              },
+              {
+                "text": "manufacturing",
+                "at": "manufacturing"
+              },
+              {
+                "text": "early-stage, beyond metros",
+                "at": "beyond the big metros"
+              }
+            ],
+            "footer": {
+              "text": "Source: PIB",
+              "at": "PIB"
+            }
+          },
+          {
+            "type": "ratio",
+            "start": "Last time, 145",
+            "title": "FoF 1.0",
+            "subtitle": "145 funds backed 1,370+ startups",
+            "total": 10,
+            "highlight": 1,
+            "icon": "block",
+            "labels": [
+              "FUND",
+              "STARTUPS"
+            ],
+            "at": "1,370",
+            "caption": [
+              "145 funds",
+              "1,370+ startups"
+            ],
+            "source": "Source: Business Today"
+          },
+          {
+            "type": "statement",
+            "start": "Money is also",
+            "lines": [
+              "Hyderabad Angel: Rs 100 cr",
+              "Inflexor: AIIB-backed"
+            ],
+            "highlight": "Rs 100 cr",
+            "sub": "Money is flowing in",
+            "at": "Hyderabad Angel"
+          },
+          {
+            "type": "compare",
+            "start": "So here's the",
+            "good": {
+              "text": "HAS RUNWAY",
+              "at": "how many months"
+            },
+            "bad": {
+              "text": "NO FUNDING",
+              "at": "how much have they raised"
+            },
+            "footer": {
+              "text": "Ask before you accept",
+              "at": "before you accept"
+            }
+          },
+          {
+            "type": "cta",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "The Cabinet approved a Rs 10,000 crore Startup India Fund of Funds 2.0. Here is how a fund of funds works, what it may mean for early-stage startups and non-metro founders, and what to check before taking a startup job offer.",
+        "hashtags": [
+          "#startups",
+          "#India",
+          "#FundOfFunds",
+          "#StartupIndia",
+          "#careers",
+          "#tech"
+        ],
+        "caption": "Rs 10,000 crore for startups: how a fund of funds works, and what to ask before taking a startup offer. #startups #StartupIndia #careers #tech",
+        "sources": [
+          {
+            "title": "PIB via PMIndia: Cabinet approves Startup India Fund of Funds 2.0",
+            "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem"
+          },
+          {
+            "title": "Business Today: Explained, Startup India Fund of Funds 2.0",
+            "url": "https://www.businesstoday.in/latest/policy/story/explained-what-is-the-new-rs10000-crore-startup-india-fund-of-funds-20-and-why-it-matters-516168-2026-02-14"
+          },
+          {
+            "title": "Inc42: Decoding DPIIT's FoF 2.0 guidelines",
+            "url": "https://inc42.com/buzz/decoding-dpiits-%E2%82%B910000-cr-startup-india-fund-of-funds-2-0-guidelines/"
+          },
+          {
+            "title": "Business Standard: Hyderabad Angel Fund launches Rs 100 crore fund",
+            "url": "https://www.business-standard.com/companies/start-ups/hyderabad-angel-fund-launches-100-crore-vc-initiative-for-indian-startups-125111301390_1.html"
+          },
+          {
+            "title": "AIIB project summary: Inflexor Technology Discovery Fund III",
+            "url": "https://www.aiib.org/en/projects/details/2026/_download/Multicountry/PSI-Inflexor-Fund-III-Clean-May-22-vF.pdf"
+          }
+        ],
+        "fact_check": [
+          "Rs 10,000 crore FoF 2.0 approved by Cabinet (Feb 2026) -> PIB, Entrackr, Business Today",
+          "FoF 1.0: 145 AIFs, over Rs 25,500 crore invested in 1,370+ startups -> PIB statement, Business Today",
+          "Govt invests via SEBI-registered AIFs, not directly -> PIB, Business Today",
+          "Focus on deep tech, manufacturing, early-stage startups; consideration for funds backing non-metro startups -> DPIIT guidelines per Inc42, Entrackr",
+          "Hyderabad Angel Fund Rs 100 crore fund (Nov 2025) -> Business Standard, YourStory",
+          "Inflexor fund AIIB support -> AIIB project summary for Inflexor Technology Discovery Fund III (financing approval June 2026; AIIB amount not stated in script)",
+          "Job and runway advice is our own opinion; Business Today gives no job figures, so no hiring numbers are claimed"
+        ]
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 47,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
