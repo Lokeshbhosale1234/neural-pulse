@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 154004403,
+  "telegram_offset": 154004410,
   "videos": [
     {
       "id": "604077fe",
@@ -2998,7 +2998,7 @@
     {
       "id": "a878ca7b",
       "created_at": "2026-12-04T01:32:07+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Over 1.5 lakh tech layoffs in 2026: what Amazon's latest AI-driven cuts mean for freshers",
         "category": "jobs_careers",
@@ -3172,7 +3172,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 39,
-      "publish_after": null,
+      "publish_after": "2026-12-04T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -3185,7 +3185,7 @@
     {
       "id": "8521ad23",
       "created_at": "2026-12-04T01:32:49+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "WEF: AI to disrupt 28% of jobs in India by 2032, but the world adds 217 million jobs. Which careers win?",
         "category": "jobs_careers",
@@ -3348,7 +3348,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 41,
-      "publish_after": null,
+      "publish_after": "2026-12-04T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
