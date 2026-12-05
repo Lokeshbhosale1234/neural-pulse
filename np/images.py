@@ -5,6 +5,9 @@ preview and the final render match. If image generation fails, a soft colour gra
 """
 import hashlib
 import time
+
+_last_call = [0.0]
+GAP = 50  # free tier: 1 image every 45 s per IP
 import urllib.parse
 from pathlib import Path
 
@@ -37,10 +40,15 @@ def fetch(prompt: str, out: Path, k: int = 0) -> Path:
         return out
     full = f"{prompt}, {STYLE}"
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
-           f"?width=1080&height=1920&nologo=true&model=flux&seed={_seed(prompt)}")
+           f"?width=768&height=1344&nologo=true&model=flux&seed={_seed(prompt)}")
     for attempt in range(4):
+        wait = _last_call[0] + GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last_call[0] = time.time()
         try:
             r = requests.get(url, timeout=180)
+            _last_call[0] = time.time()
             if r.ok and r.headers.get("content-type", "").startswith("image") and len(r.content) > 10_000:
                 out.write_bytes(r.content)
                 Image.open(out).verify()
@@ -48,7 +56,6 @@ def fetch(prompt: str, out: Path, k: int = 0) -> Path:
             print(f"[images] attempt {attempt + 1}: HTTP {r.status_code} {r.text[:120] if not r.ok else ''}")
         except Exception as e:
             print(f"[images] attempt {attempt + 1} failed: {e}")
-        time.sleep(8 * (attempt + 1))
     print(f"[images] using gradient for: {prompt[:80]}")
     _gradient(k).save(out, quality=90)
     return out
