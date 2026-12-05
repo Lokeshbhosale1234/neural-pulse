@@ -38,11 +38,17 @@ def fetch(prompt: str, out: Path, k: int = 0) -> Path:
     """Download an image for `prompt` into `out` (cached). Falls back to a gradient."""
     if out.exists() and out.stat().st_size > 10_000:
         return out
-    full = f"{prompt}, {STYLE}"
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
-           f"?width=768&height=1344&nologo=true&model=flux&seed={_seed(prompt)}")
-    for attempt in range(4):
-        wait = _last_call[0] + GAP - time.time()
+    import os
+    full = f"{prompt[:220]}, {STYLE}"
+    key = os.environ.get("POLLINATIONS_KEY", "")
+    if key:  # optional paid key: faster, no queue
+        url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(full) +
+               f"?model=flux&width=768&height=1344&nologo=true&seed={_seed(prompt)}&key={key}")
+    else:
+        url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
+               f"?width=768&height=1344&nologo=true&model=flux&seed={_seed(prompt)}")
+    for attempt in range(7):
+        wait = _last_call[0] + (5 if key else GAP) - time.time()
         if wait > 0:
             time.sleep(wait)
         _last_call[0] = time.time()
