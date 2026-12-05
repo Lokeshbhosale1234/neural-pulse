@@ -5591,11 +5591,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "21:00",
+        "slot": "18:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 53,
-      "publish_after": "2026-12-05T21:00+05:30",
+      "publish_after": "2026-12-05T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -5774,11 +5774,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "short",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "coding_skills"
       },
       "telegram_message_id": 55,
-      "publish_after": "2026-12-05T18:30+05:30",
+      "publish_after": "2026-12-05T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
