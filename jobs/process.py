@@ -88,7 +88,13 @@ def handle_message(state, ldata, msg):
 def main() -> None:
     state, ldata = store.load(), learner.load()
     me = str(tg.chat_id())
-    ups = tg.updates(state.get("telegram_offset", 0))
+    off = state.get("telegram_offset", 0)
+    peek = tg.updates(0)  # offset 0 never confirms anything, so this is a safe look at what's waiting
+    if peek and off and max(u["update_id"] for u in peek) < off:
+        print(f"Telegram offset {off} is ahead of waiting updates {[u['update_id'] for u in peek]}; resetting.")
+        off = 0
+    ups = tg.updates(off)
+    print(f"offset={off} waiting={[u['update_id'] for u in peek]} got={[u['update_id'] for u in ups]}")
     for u in ups:
         state["telegram_offset"] = u["update_id"] + 1
         try:
