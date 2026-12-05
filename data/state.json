@@ -6252,6 +6252,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "0ffefba1",
+      "created_at": "2026-12-05T10:23:57+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI-related job cuts surge again in November: which entry-level tech roles are most at risk and what to learn",
+        "category": "jobs_careers",
+        "angle": "Don't just panic about layoffs. Show freshers which roles are being cut (support, QA, routine coding) and which skills to build instead (AI agent workflows, system design, security/GRC). Give 3 concrete steps for the next 30 days.",
+        "why_now": "The CFO Dive report on November AI-related cuts is fresh. It adds to the 2026 layoff tracker coverage and to IIT placement season, when students are deciding what to learn.",
+        "search_queries": [
+          "AI-related job cuts November 2026 Challenger report",
+          "tech layoffs India 2026 Business Today 18,000 jobs",
+          "entry-level tech roles most affected by AI layoffs 2026"
+        ],
+        "source_titles": [
+          "AI-related job cuts resurge in November - CFO Dive",
+          "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk - Business Today",
+          "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on - The Economic Times"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFhQUcyOVBqaVIxNHdrMHdlMmd2enlRZkQxZ24wNHhfbUY0V0NYYWpQcHMxQ3BqMGxWZ3ZvVlFlUVdpanZxS25mSFBKbnl4R2tGWmt1T2oxM0FzczVPQ2lfM0dBZWFHcGp1T2NnRlBxUUljQXRmbmhKNnlHTnhhVnREWjU5akt1?oc=5",
+          "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdEJfVGphaXZ0Y1VuZHE3RDBEWG5aVHVEOGtBMWRVUjVjQVp0aWFjVVlBNTZnb0dlNHdWY0ZNeEw3RFZGdzNGZGFQOENsVUhBNE1xVVd3ZnBRRWd4RTdkZ3dERTZueTBoaUdPVlppazRlQ2xPSFF0YllEUzRPVDhjd2pzejYzZ3Y0R3hUWXo2b2xxak9ldVdRZFpSNllXT1NjSkNwbW5tYWMxSVMwazZOVDUxeEMwRVNNWVBWNUNPZWp3enZPRG8zMmpFQ1FuRlpoTzJXbnJscmU2UzVOVHltajZPbEgwQlNaSzh5R0dR0gHzAUFVX3lxTE1nVUk2UEJHeW01VFhmWDFfWXE3bnZkd0FBQnEwanJiTzhubVp0dXVIeG5qakM4clJrZV9Tcmp4d1Ytc3pmMnJoQjc3Mmg1Qm1YQXhpQWVoTXNWbHBKLTMtWHBudXdTeHM0b3l6eVIySkpFVm5CNm10MlRFTks0NDczVVY3clFyVWxTS2dLRndZdnotN19JaUh2X0NaNEdWRGx1dXRDME1nV2YzWVQ3ME81d18xXzhGZlh5WFd4VDU1aEp5U3pPLXNDb2dIM1NqRjR3MExuV3pBY0NWUko5TDRLbkh0dndHNDN6YjFzR1lIX0lPQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMipgJBVV95cUxNeGZ6QVJtVm41NjNaVnhtdV9XdEN6WVNxOXFBOEg4Yk53RV9sRzNjUTVqel9BQWpQSHQ5ZkFGTktMTWxwNmRvdmpWSHhtS19mOTN4aUNQcmtqR3VaanZQdmptcG4xV3FQUllBU19IMlFLZ0RiWThUMUNuV1E2Ujk0ZXdVNWNfSzROcE1Pb0pFLUNnRG5oTTYtN0gxR1lYT1Z1RndvVl8xYkZLcEJNdTduLVVoQXI0TUhISzNXczN0SUZjZmk1VFZxeU9pTGtpVmhBaVVjci1fRDI0VEZnSzZDaThTZHU3cVdld3FQa25ZRnhnWnpxUUtzcVpuaV9SYkN3VjZiRDM4dFZQYmxLRUNGc25wb0ttSnROdXh5SFpTZXlMQVJrNlHSAasCQVVfeXFMTWNuXzhRSXlCazBQdFdEUVozcEhJY2szUFIzY0R2MXBpTmQzTmd1NEJhcEJUbmNQajluMG5POHRUYnNGTEhzOE9tMG1VRzJyMDhQVmhWQUxVSUo4V2NwYXBrUFp3dWRCd0huZHNOeURncnpkbFUzOWwtQ21fLUdNcTUxaEJ6WnNPNjQxX3FoR1JsaGZ0YTVpSjA3QzFoeXJpVzA2Z3UtaHpCQUJLOVM5UFl2ZGlnTWZCMEFpbkdFMnlvVU5UTlRuYWtXbGNCeF9yeEJXSDIyVHd4bUNoaHRPZHIwOXVwLW1YTHpNSERCZ2hKQzRaTnNNNXU1dVU5VU4yMHRDUWpKWVJpdUdWMkl5cVlaa2pYTVl5VHl2blhPU1hpMGpUc2k1allBV0U?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI Got Blamed For 21,000 Job Cuts. Do This Now.",
+        "hook_type": "contrarian",
+        "script": "Top three things freshers must do before AI eats their job. November was ugly. US employers announced seventy-five thousand job cuts. AI got blamed for twenty-one thousand of them. Support, testing, routine coding. The boring shit goes first. Number three: build one AI agent workflow. Something that triages bugs on its own. Not another to-do app. Number two: learn system design. AI writes code. Someone still decides the architecture, and it's not you copy-pasting. And number one: security and GRC. Companies fear lawsuits more than bugs. Compliance never gets replaced, only audited. Follow Neural Pulse, before your manager replaces you with a chatbot named Kevin.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "TO DO IN 30 DAYS BEFORE AI",
+          "big": "EATS YOUR JOB"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a wrinkled shirt at a messy desk, staring at a giant glowing robot hand reaching for his laptop, office at night, flat comic style"
+          },
+          {
+            "start": "November was ugly.",
+            "label": "",
+            "image_prompt": "Cartoon office with a huge red chart arrow going up, boxes of belongings being carried out by sad cartoon employees, a smug robot holding a clipboard"
+          },
+          {
+            "start": "Number three: build",
+            "label": "#3",
+            "image_prompt": "Cartoon fresher at a laptop with a cute little robot assistant sorting bug icons into neat boxes, coffee cups everywhere, bright comic style"
+          },
+          {
+            "start": "Number two: learn",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer drawing a giant architecture diagram of boxes and arrows on a whiteboard while a robot types code in the background, confused intern watching"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon auditor with a giant magnifying glass and a stamp, a padlock and shield on a desk, nervous executives sweating around, comic style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon manager shaking hands with a smiling chatbot character at a desk, the tired engineer packing a box in the background and shrugging"
+          }
+        ],
+        "shock_words": [
+          "ugly",
+          "shit",
+          "twenty-one",
+          "replaces",
+          "eats",
+          "audited"
+        ],
+        "hot_words": [
+          "seventy-five",
+          "twenty-one",
+          "agent",
+          "system",
+          "design",
+          "security",
+          "GRC",
+          "Kevin"
+        ],
+        "description": "Challenger reported 75,321 announced US job cuts in November 2026, with AI cited for 20,992 of them. Here are three things freshers can do in 30 days: build an AI agent workflow, learn system design, and get into security/GRC.",
+        "hashtags": [
+          "#shorts",
+          "#techjobs",
+          "#layoffs",
+          "#freshers",
+          "#AI",
+          "#coding"
+        ],
+        "caption": "AI got blamed for about 21,000 US job cuts in November. Don't panic, build skills. 🧠⚡ #techjobs #freshers #layoffs #AI #coding",
+        "sources": [
+          {
+            "title": "Challenger Report: November 2026 Job Cut Plans Rise 71%",
+            "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+          },
+          {
+            "title": "Challenger Report November 2026 (PDF)",
+            "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+          },
+          {
+            "title": "AI Blamed for 28% of US November Layoffs, Up 160% YTD",
+            "url": "https://emergent.sh/news/ai-blamed-28-us-november-layoffs-up-160-ytd"
+          }
+        ],
+        "fact_check": [
+          "US employers announced 75,321 job cuts in November 2026, up 71% from October -> Challenger November 2026 report",
+          "AI cited for 20,992 November cuts, about 28% of the month -> Challenger report / emergent.sh summary",
+          "Support, testing and routine coding being hit first is a general industry trend (entry-level software and customer service most exposed) and not a Challenger finding; it is hedged in the script as opinion -> Stanford/SignalFire coverage via tech.co and TechCrunch (secondary sources, not verified at the original)",
+          "The three skills (agent workflows, system design, security/GRC) are advice and opinion, not facts",
+          "Not used because unverified: the '18,000 India jobs' figure, which is only a CIEL HR forecast, not a confirmed Business Today count"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 67,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
