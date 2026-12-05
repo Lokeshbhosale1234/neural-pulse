@@ -116,3 +116,93 @@ def validate(s: dict, choices: dict) -> dict:
                        "lines": ["Tech news that matters", "for your career"]})
     s["scenes"] = scenes
     return s
+
+
+# ---------------------------------------------------------------- cartoon-host ("pickle") style
+PICKLE_STYLE = """VOICE & PERSONALITY
+You are a tired, sarcastic, funny Indian software engineer (a cartoon character) ranting to the viewer like a
+friend who has seen too much corporate nonsense. Short punchy sentences. Deadpan jokes. Swear casually the way
+popular adult comedy-explainer Shorts do: "ass", "damn", "hell", "shit", "bullshit", "pissed" are fine anywhere
+after the first sentence; at most ONE "fuck"/"fucked"/"fucking" per video, never in the first 5 seconds.
+Never use slurs, never insult groups of people, never swear AT the viewer in a hateful way.
+
+FORMAT
+- Prefer a countdown: "Top 5 ..." or "Top 3 ..." items, each item starting with "Number five:", "Number four:" ...
+  "And number one:". If the topic doesn't fit a list, do a story rant in 4-6 beats instead (no numbers).
+- First sentence = the hook and the title of the list, e.g. "Top five signs your company is about to fire your ass."
+- Every item: one line of fact/situation + one sarcastic punchline.
+- End with: "Follow {name}, before <a short joke tied to the topic>."
+- {lo}-{hi} words total. Write numbers the way they are spoken ("five", "two lakh").
+- Facts must be TRUE and verified with web search. Jokes are opinion; facts are not.
+"""
+
+PICKLE_SPEC = """Also return a visual plan:
+- "card": the title card shown for the first 3 seconds: {"top": "TOP 5 SIGNS", "mid": "YOUR COMPANY IS ABOUT TO", "big": "FIRE YOU"} (short, ALL CAPS ok)
+- "beats": 4-7 beats in order. beat 1 starts at the first word. Each beat:
+   {"start": "EXACT first 2-4 words of the narration where this beat begins (copied verbatim)",
+    "label": "#5" for countdown items (or "" for none),
+    "image_prompt": "a vivid, funny, concrete scene for the background, described for an image generator: who/what/where,
+                     cartoon style, NO text or logos or real people's names in the image"}
+   The last beat starts at "Follow".
+- "shock_words": 4-8 single words from the narration where the host should look shocked (punchlines, swear words, big reveals)
+- "hot_words": 4-10 single words to highlight in yellow captions
+"""
+
+
+def write_pickle(topic: dict, choices: dict, examples: list[dict], edit_note: str | None = None,
+                 previous: dict | None = None) -> dict:
+    lo, hi = LENGTHS[choices["length"]]
+    revision = ""
+    if previous:
+        revision = f"\nThis is a REVISION. Previous script:\n{previous.get('script')}\n" \
+                   f"Reviewer's instruction: {edit_note or 'Write a clearly different, funnier version.'}\n"
+    prompt = f"""Write one YouTube Short / Instagram Reel for "{CFG['channel']['name']}".
+Audience: {CFG['channel']['audience']}. Language: English.
+
+TOPIC: {topic['headline']}
+ANGLE / takeaway: {topic.get('angle', '')}
+Leads: {json.dumps(topic.get('source_links', []))}
+Suggested searches: {json.dumps(topic.get('search_queries', []))}
+
+FIRST use web search to verify every fact you will use. Never invent quotes, numbers or events.
+
+{PICKLE_STYLE.format(name=CFG['channel']['name'], lo=lo, hi=hi)}
+WHAT HAS WORKED ON THIS CHANNEL:
+{_examples(examples)}
+{revision}
+{PICKLE_SPEC}
+Return ONLY JSON:
+{{"title": "<= 60 chars, curiosity-driven, no colon-style news headline", "hook_type": "{choices['hook_type']}",
+ "script": "full narration", "card": {{...}}, "beats": [...], "shock_words": [...], "hot_words": [...],
+ "description": "2-3 sentence YouTube description", "hashtags": ["#shorts", "...max 6"],
+ "caption": "Instagram caption, 1-2 lines + hashtags",
+ "sources": [{{"title": "...", "url": "https://..."}}], "fact_check": ["fact -> source"]}}"""
+    data = llm.ask_json("You write viral, funny, factually accurate tech/career Shorts. You verify facts with web search.",
+                        prompt, web_search=True)
+    return validate_pickle(data, choices)
+
+
+def validate_pickle(s: dict, choices: dict) -> dict:
+    for k in ("title", "script", "beats"):
+        if not s.get(k):
+            raise ValueError(f"script missing '{k}'")
+    s["script"] = re.sub(r"\s+", " ", s["script"]).strip()
+    s["hook_type"] = choices["hook_type"]
+    s["style"] = "pickle"
+    beats = [b for b in s["beats"] if isinstance(b, dict) and b.get("image_prompt")]
+    if not beats:
+        raise ValueError("no usable beats")
+    first = " ".join(s["script"].split()[:3])
+    beats[0]["start"] = first
+    for b in beats:
+        b["label"] = str(b.get("label") or "").strip()
+    s["beats"] = beats[:8]
+    s.setdefault("card", {})
+    s["shock_words"] = [str(w) for w in s.get("shock_words", [])][:10]
+    s["hot_words"] = [str(w) for w in s.get("hot_words", [])][:12]
+    s.setdefault("hashtags", ["#shorts", "#tech", "#corporatelife"])
+    s.setdefault("description", s["title"])
+    s.setdefault("caption", s["title"])
+    s.setdefault("sources", [])
+    s.setdefault("scenes", [])
+    return s

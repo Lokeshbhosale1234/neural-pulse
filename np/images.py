@@ -1,0 +1,54 @@
+"""Scene background images for the cartoon ("pickle") style.
+
+Free text-to-image via Pollinations (no key needed). Same prompt + seed gives the same picture, so the draft
+preview and the final render match. If image generation fails, a soft colour gradient is used so a post is never blocked.
+"""
+import hashlib
+import time
+import urllib.parse
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageFilter
+
+STYLE = ("Pixar-style 3D animated cartoon render, bright saturated colours, soft studio lighting, "
+         "vertical 9:16 composition, no text, no letters, no words, no logos, no watermark")
+PALETTES = [((255, 140, 90), (120, 60, 200)), ((60, 180, 255), (30, 60, 160)), ((255, 205, 80), (230, 90, 60)),
+            ((90, 220, 170), (30, 110, 150)), ((250, 120, 170), (100, 60, 190))]
+
+
+def _seed(prompt: str) -> int:
+    return int(hashlib.md5(prompt.encode()).hexdigest()[:8], 16)
+
+
+def _gradient(k: int, size=(1080, 1920)) -> Image.Image:
+    a, b = PALETTES[k % len(PALETTES)]
+    im = Image.new("RGB", size)
+    d = ImageDraw.Draw(im)
+    for y in range(size[1]):
+        f = y / size[1]
+        d.line([(0, y), (size[0], y)], fill=tuple(int(a[i] * (1 - f) + b[i] * f) for i in range(3)))
+    return im.filter(ImageFilter.GaussianBlur(2))
+
+
+def fetch(prompt: str, out: Path, k: int = 0) -> Path:
+    """Download an image for `prompt` into `out` (cached). Falls back to a gradient."""
+    if out.exists() and out.stat().st_size > 10_000:
+        return out
+    full = f"{prompt}, {STYLE}"
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
+           f"?width=1080&height=1920&nologo=true&model=flux&seed={_seed(prompt)}")
+    for attempt in range(4):
+        try:
+            r = requests.get(url, timeout=180)
+            if r.ok and r.headers.get("content-type", "").startswith("image") and len(r.content) > 10_000:
+                out.write_bytes(r.content)
+                Image.open(out).verify()
+                return out
+            print(f"[images] attempt {attempt + 1}: HTTP {r.status_code} {r.text[:120] if not r.ok else ''}")
+        except Exception as e:
+            print(f"[images] attempt {attempt + 1} failed: {e}")
+        time.sleep(8 * (attempt + 1))
+    print(f"[images] using gradient for: {prompt[:80]}")
+    _gradient(k).save(out, quality=90)
+    return out

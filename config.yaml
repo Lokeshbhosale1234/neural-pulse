@@ -40,12 +40,14 @@ llm:
   use_web_search: true           # Claude searches & verifies facts itself
   web_search_tool: "web_search_20250305"
 
+style: "pickle"                  # "pickle" = cartoon engineer host (5 Dec); "graphics" = old motion-graphics style
+
 voice:
-  provider: "edge"               # "edge" (free) or "elevenlabs" (needs your own ElevenLabs account connected)
-  edge_voice: "en-US-AndrewMultilingualNeural"   # picked by Lokesh 2 Dec; alt: en-US-BrianMultilingualNeural, en-IN-PrabhatNeural
+  provider: "elevenlabs_direct"               # "edge" (free) or "elevenlabs" (needs your own ElevenLabs account connected)
+  edge_voice: "en-US-BrianMultilingualNeural"   # picked by Lokesh 2 Dec; alt: en-US-BrianMultilingualNeural, en-IN-PrabhatNeural
   edge_rate: "+5%"
-  elevenlabs_voice_id: "TX3LPaxmHKxFdv7VOQHJ"   # "Voice A", picked by Lokesh on 2 Dec
-  elevenlabs_settings: {stability: 0.35, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true}
+  elevenlabs_voice_id: "nPczCjzI2devNBz1zQrb"   # Brian, picked by Lokesh on 5 Dec
+  elevenlabs_settings: {stability: 0.3, similarity_boost: 0.8, style: 0.5, use_speaker_boost: true}
 
 render:
   fps: 30

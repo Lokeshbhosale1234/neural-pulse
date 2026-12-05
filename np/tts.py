@@ -56,6 +56,41 @@ def _elevenlabs(text: str, mp3: Path) -> list[tuple[str, float, float]]:
     return _whisper_words(mp3)
 
 
+def _elevenlabs_direct(text: str, mp3: Path) -> list[tuple[str, float, float]]:
+    """Your own ElevenLabs account (secret ELEVENLABS_API_KEY). Returns word timings from the API itself."""
+    import base64
+    import os
+
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        raise RuntimeError("ELEVENLABS_API_KEY not set")
+    vc = CFG["voice"]
+    r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vc['elevenlabs_voice_id']}/with-timestamps",
+                      headers={"xi-api-key": key, "Content-Type": "application/json"}, timeout=180,
+                      json={"text": text, "model_id": vc.get("elevenlabs_model", "eleven_multilingual_v2"),
+                            "voice_settings": vc.get("elevenlabs_settings")})
+    if not r.ok:
+        raise RuntimeError(f"ElevenLabs HTTP {r.status_code}: {r.text[:300]}")
+    data = r.json()
+    mp3.write_bytes(base64.b64decode(data["audio_base64"]))
+    al = data.get("alignment") or data.get("normalized_alignment") or {}
+    chars, st, en = al.get("characters", []), al.get("character_start_times_seconds", []), al.get("character_end_times_seconds", [])
+    words, cur, s0, e0 = [], "", None, 0.0
+    for c, s, e in zip(chars, st, en):
+        if c.isspace():
+            if cur:
+                words.append((cur, s0, e0))
+            cur, s0 = "", None
+        else:
+            if s0 is None:
+                s0 = s
+            cur += c
+            e0 = e
+    if cur:
+        words.append((cur, s0, e0))
+    return words
+
+
 def _whisper_words(mp3: Path) -> list[tuple[str, float, float]]:
     import numpy as np
     from faster_whisper import WhisperModel
@@ -99,11 +134,18 @@ def align(script: str, heard: list[tuple[str, float, float]]) -> list[tuple[str,
     return [(tok, round(s, 3), round(e, 3)) for tok, (s, e) in zip(tokens, times)]
 
 
-def synthesize(text: str, out_dir: Path) -> tuple[Path, list[tuple[str, float, float]]]:
+def synthesize(text: str, out_dir: Path, provider: str | None = None) -> tuple[Path, list[tuple[str, float, float]]]:
     out_dir.mkdir(parents=True, exist_ok=True)
     mp3 = out_dir / "voice.mp3"
     heard = None
-    if CFG["voice"]["provider"] == "elevenlabs":
+    provider = provider or CFG["voice"]["provider"]
+    if provider == "elevenlabs_direct":
+        try:
+            heard = _elevenlabs_direct(text, mp3)
+            print("[tts] ElevenLabs voice used")
+        except Exception as e:  # out of free credits / key missing -> never block a post, use the free voice
+            print(f"[tts] ElevenLabs failed ({e}); falling back to the free voice")
+    if heard is None and provider == "elevenlabs":
         try:
             heard = _elevenlabs(text, mp3)
         except Exception as e:  # e.g. ElevenLabs not enabled/paid -> never block a post, use the free voice

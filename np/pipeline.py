@@ -21,7 +21,8 @@ def make_draft(state: dict, ldata: dict, topic: dict, *, edit_note: str | None =
     }
     if previous:  # keep the same experiment arms when rewriting
         choices = {**choices, **{k: v for k, v in previous["choices"].items() if k in choices}}
-    sc = scriptmod.write(topic, choices, learner.examples(state), edit_note=edit_note,
+    writer = scriptmod.write_pickle if CFG.get("style") == "pickle" else scriptmod.write
+    sc = writer(topic, choices, learner.examples(state), edit_note=edit_note,
                          previous=previous["script"] if previous else None)
     video = store.new_video(topic, sc, choices)
     state["videos"].append(video)
@@ -39,8 +40,32 @@ def storyboard(video: dict) -> Path:
     return r.preview(times[:8], d / "storyboard.jpg")
 
 
+def preview_video(video: dict) -> Path:
+    """Full draft video in the cartoon style, voiced with the free voice (saves ElevenLabs credits for posts)."""
+    from .render.pickle import PickleRenderer
+    d = OUT / video["id"] / "preview"
+    mp3, words = synthesize(video["script"]["script"], d, provider="edge")
+    return PickleRenderer(video["script"], words, work_dir=OUT / video["id"]).render(mp3, d / "preview.mp4")
+
+
 def send_for_approval(video: dict) -> None:
     s, c = video["script"], video["choices"]
+    if s.get("style") == "pickle":
+        try:
+            tg.send_video(preview_video(video), caption=f"\U0001F3AC Draft <code>{video['id']}</code> (preview voice; "
+                                                       f"the posted video uses Brian)")
+        except Exception as e:
+            traceback.print_exc()
+            tg.send(f"⚠️ Preview render failed for <code>{video['id']}</code>: {tg.esc(str(e))[:500]}")
+        words = len(s["script"].split())
+        src = "\n".join(f"• <a href=\"{tg.esc(x.get('url'))}\">{tg.esc(x.get('title', 'source'))}</a>"
+                        for x in s.get("sources", [])[:4]) or "• (none listed)"
+        text = (f"\U0001F3AC <b>New draft</b> <code>{video['id']}</code>\n<b>{tg.esc(s['title'])}</b>\n"
+                f"<i>{tg.esc(c['category'])} · {words} words (~{round(words / 2.6)}s)</i>\n\n"
+                f"{tg.esc(s['script'])}\n\n<b>Sources</b>\n{src}\n\n"
+                f"Reply to this message with changes to get a rewrite.")
+        video["telegram_message_id"] = tg.send(text, BUTTONS(video["id"]))
+        return
     words = len(s["script"].split())
     src = "\n".join(f"• <a href=\"{tg.esc(x.get('url'))}\">{tg.esc(x.get('title', 'source'))}</a>"
                     for x in s.get("sources", [])[:4]) or "• (none listed)"
@@ -69,6 +94,9 @@ def produce(video: dict) -> Path:
     d = OUT / video["id"]
     mp3, words = synthesize(video["script"]["script"], d)
     video["words"] = words
+    if video["script"].get("style") == "pickle":
+        from .render.pickle import PickleRenderer
+        return PickleRenderer(video["script"], words, work_dir=d).render(mp3, d / "final.mp4")
     return Renderer(video["script"], words).render(mp3, d / "final.mp4")
 
 
