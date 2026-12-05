@@ -88,6 +88,10 @@ def handle_message(state, ldata, msg):
 def main() -> None:
     state, ldata = store.load(), learner.load()
     me = str(tg.chat_id())
+    try:
+        print("bot:", tg._api("getMe").get("username"), "webhook:", tg._api("getWebhookInfo"))
+    except Exception as e:
+        print("telegram diag failed:", e)
     off = state.get("telegram_offset", 0)
     peek = tg.updates(0)  # offset 0 never confirms anything, so this is a safe look at what's waiting
     if peek and off and max(u["update_id"] for u in peek) < off:
