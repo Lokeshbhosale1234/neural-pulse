@@ -5787,6 +5787,332 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "6200b126",
+      "created_at": "2026-12-05T09:36:10+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Zoho stops paying students to learn coding and then hiring them: what it means for freshers",
+        "category": "jobs_careers",
+        "angle": "One of India's best-known earn-while-you-learn routes into tech has been paused. Show students how to build a portfolio, get internships and prove skills on their own, and why a degree plus projects now matters more than waiting for a company-funded training programme.",
+        "why_now": "The story is trending on YouTube this week and fits the wider pattern of fewer fresher tech roles. It hasn't been covered on our channel yet.",
+        "search_queries": [
+          "Zoho stops paying students to learn coding Zoho Schools of Learning",
+          "Zoho Schools of Learning program discontinued hiring freshers",
+          "Zoho fresher hiring 2026"
+        ],
+        "source_titles": [
+          "Zoho Paid Students to Learn Coding, Then Hired Them. Now It Has Stopped"
+        ],
+        "source_links": [
+          "https://youtube.com/watch?v=wB6QWzKdDlA"
+        ]
+      },
+      "script": {
+        "title": "Zoho Schools Stops Software Training: What Freshers Should Do",
+        "hook_type": "mistake",
+        "script": "Mistake number one: waiting for a company to train you and hand you a job. Zoho Schools has stopped taking new students for software development. Founder Sridhar Vembu says job prospects are poor. According to PTI, the programme gets about 20,000 applications a year and selects around 220. About 2,500 Zoho employees, roughly 12% of the workforce, joined this way. Stipends stay for current students... but new ones will train in chip design and robotics instead. Don't wait for a programme. Finish your degree, build 2-3 live projects, and apply for internships yourself. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "statement",
+            "start": "Mistake number one",
+            "lines": [
+              "Waiting for a company",
+              "to train and hire you"
+            ],
+            "highlight": "train and hire you",
+            "sub": "That route just got narrower",
+            "at": "Mistake number one"
+          },
+          {
+            "type": "compare",
+            "start": "Zoho Schools has",
+            "good": {
+              "text": "CHIP DESIGN",
+              "at": "chip design"
+            },
+            "bad": {
+              "text": "SOFTWARE DEV",
+              "at": "software development"
+            },
+            "footer": {
+              "text": "No new software intake",
+              "at": "Sridhar Vembu"
+            }
+          },
+          {
+            "type": "ratio",
+            "start": "According to PTI",
+            "title": "Zoho Schools each year",
+            "subtitle": "~20,000 apply, ~220 selected",
+            "total": 10,
+            "highlight": 1,
+            "icon": "person",
+            "at": "20,000 applications",
+            "caption": [
+              "~220 selected from",
+              "~20,000 applicants"
+            ],
+            "source": "Source: PTI"
+          },
+          {
+            "type": "stat",
+            "start": "About 2,500 Zoho",
+            "kicker": "ZOHO SCHOOLS GRADS",
+            "value_text": "12%",
+            "label": "of Zoho's workforce",
+            "callout": {
+              "lines": [
+                "Stipends stay for",
+                "current students"
+              ],
+              "at": "Stipends stay"
+            }
+          },
+          {
+            "type": "checklist",
+            "start": "Don't wait for",
+            "title": "Build your own proof",
+            "hero": "DEGREE + PROJECTS",
+            "items": [
+              {
+                "text": "2-3 live projects",
+                "at": "2-3 live projects"
+              },
+              {
+                "text": "apply for internships",
+                "at": "internships yourself"
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Zoho Schools, founder Sridhar Vembu said, has stopped enrolling new students for software development training, citing poor job prospects. Current students keep their stipends. Here is what freshers should do: finish the degree, build live projects and chase internships.",
+        "hashtags": [
+          "#tech",
+          "#zoho",
+          "#freshers",
+          "#careers",
+          "#coding",
+          "#india"
+        ],
+        "caption": "Zoho Schools has stopped new software-development intake. Don't wait for a programme: degree + live projects + internships. #zoho #freshers #tech #careers",
+        "sources": [
+          {
+            "title": "People Matters: Zoho Schools stops training new students in software development (PTI)",
+            "url": "https://peoplematters.in/news/employee-skilling/zoho-schools-stops-training-new-students-in-software-development-due-to-poor-job-prospects-vembu-53708"
+          },
+          {
+            "title": "Magica: Zoho Schools stops software admissions, retains stipends",
+            "url": "https://magica.com/news/zoho-schools-halts-software-admissions-retains-stipends"
+          }
+        ],
+        "fact_check": [
+          "Zoho Schools not taking new software-development students; Vembu says job prospects poor; new focus on medical instruments, chip design, robotics -> People Matters (PTI), 3 Dec 2026",
+          "~20,000 applications/year, ~220 selected -> People Matters (PTI)",
+          "~2,500 employees, ~12% of workforce joined via the programme -> People Matters (PTI)",
+          "Stipend not cancelled for current students; other disciplines also get stipends -> People Matters quoting Vembu on X",
+          "Note: the premise 'Zoho stopped paying students' is inaccurate; stipends continue. What stopped is new software-development intake, so the title and script say that. The video lead could not be read, so it was not used."
+        ]
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 61,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "ac95b07c",
+      "created_at": "2026-12-05T09:36:51+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Hiring junior devs in 2026? Employers want freshers who can use AI agents well",
+        "category": "coding_skills",
+        "angle": "Give freshers a concrete checklist: build and ship one project with an AI coding agent, review and test the generated code, write clear specs, and show the workflow on GitHub. Also cover the rise of Forward Deployed Engineers as a role to aim for. That makes it more than a news recap.",
+        "why_now": "The Register's piece on hiring juniors who can use AI agents and Nasscom's report on Forward Deployed Engineers as an Indian export role both appeared this week. Placement season is also underway, with IIT reports of fewer pure software roles.",
+        "search_queries": [
+          "The Register hire junior developers who can use AI agents effectively",
+          "Nasscom Forward Deployed Engineers India's next big tech export role",
+          "skills freshers need AI coding agents hiring 2026 India"
+        ],
+        "source_titles": [
+          "If you're hiring junior devs, find ones who can use AI agents effectively - The Register",
+          "Forward Deployed Engineers: India's Next Big Tech Export Role - Nasscom"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEk0VUhGN3VpQVlHa2IyQ2tnem1DN3NmcVdZNWR3UXVhaTkzQVJQekwyRWtpX19iSkVFcF90NURHeDQ1ajFheUhZU2FPUmNrRnVSQmVmN2hsNEdkYVFPSmsxX0NYR29peGNBZ21rOElpOGF6NkhaVWIxTnhqakJZd3IzN19Qb0Y3WE1jS3lRMnQ5czRXSk1hd2ROTTlheHQ0bk1PRVVpQ0xURkNzWVpxX0Y3NTVpMk9mZ0VTOURNV3owWEk?oc=5",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUtuZnptcktKY19xNzBkdWJtb2dDaVhQekFGTDh1OU5JRkxkU2FnU0hkTGZucDgtcFFjTVhZdjJkdzdnUVhnVkdRNUR3dXAxdDMyVl9NYzYtV28taF9DZzJmSDlwcTFWbnU3Z0JsbktmMms0azNTcUdmSTBmQWY2WGNjWHZOTGhTTVo5LWtCRWh5WFZzWWVZbmxSZ0h5MUQ5MUQxTTZFOXBTUE05YUFZZHkwYkNtVkdqcjd3a1d5bUxVdXlM?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Freshers: Stop Building To-Do Apps. Learn AI Agents + FDE Roles",
+        "hook_type": "mistake",
+        "script": "You're still building another to-do app for your resume? That's the mistake. Okay, so... according to IBTimes India, Forward Deployed Engineer job postings in India hit nearly 19 times last year's level in June 2026. By August, still over 6 times. Careful though... those are vacancies, not hires. An FDE sits between product teams and customers, fixing real problems. So here's your checklist. Ship one project with an AI coding agent. Review and test every line it writes. Write a clear spec first... and show that workflow on GitHub. That proves you can run agents, not just prompt them. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "statement",
+            "start": "You're still building",
+            "lines": [
+              "Another to-do app",
+              "on your resume?"
+            ],
+            "highlight": "to-do app",
+            "sub": "That's the mistake.",
+            "at": "That's the mistake"
+          },
+          {
+            "type": "bars",
+            "start": "Okay, so... according",
+            "title": "FDE job postings in India vs last year",
+            "bars": [
+              {
+                "label": "JUNE 2026",
+                "value": 19,
+                "display": "~19x",
+                "at": "19 times"
+              },
+              {
+                "label": "JULY",
+                "value": 16,
+                "display": "~16x",
+                "at": "July"
+              },
+              {
+                "label": "AUGUST",
+                "value": 6,
+                "display": "6x+",
+                "at": "over 6 times"
+              }
+            ],
+            "badge": {
+              "text": "Cooling, but still high",
+              "at": "By August"
+            },
+            "source": "Source: IBTimes India"
+          },
+          {
+            "type": "compare",
+            "start": "Careful though... those",
+            "good": {
+              "text": "JOB POSTINGS",
+              "at": "vacancies"
+            },
+            "bad": {
+              "text": "ACTUAL HIRES",
+              "at": "not hires"
+            },
+            "footer": {
+              "text": "Vacancies ≠ hires",
+              "at": "Careful though"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "An FDE sits",
+            "lines": [
+              "FDE = engineer who",
+              "works with customers"
+            ],
+            "highlight": "customers",
+            "sub": "Between product team and client",
+            "at": "customers"
+          },
+          {
+            "type": "checklist",
+            "start": "So here's your",
+            "title": "Your fresher checklist",
+            "hero": "1 AGENT-BUILT PROJECT",
+            "items": [
+              {
+                "text": "ship it with an AI agent",
+                "at": "Ship one project"
+              },
+              {
+                "text": "review & test every line",
+                "at": "Review and test"
+              },
+              {
+                "text": "clear spec, shown on GitHub",
+                "at": "clear spec"
+              }
+            ],
+            "footer": {
+              "text": "Run agents, don't just prompt",
+              "at": "run agents"
+            }
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Forward Deployed Engineer postings in India jumped nearly 19x in June 2026, per IBTimes India, though they've cooled since. Here's a practical fresher checklist: ship one project with an AI coding agent, review and test its code, write clear specs, and show your workflow on GitHub.",
+        "hashtags": [
+          "#tech",
+          "#fresher",
+          "#AI",
+          "#coding",
+          "#careers",
+          "#India"
+        ],
+        "caption": "Stop building to-do apps. Ship one agent-built project, test it, spec it, put it on GitHub. FDE is a role to watch. #tech #fresher #AI #coding #careers",
+        "sources": [
+          {
+            "title": "AI Hiring Boom Pushes FDE Jobs Higher, but Questions Remain - IBTimes India (Oct 14, 2026)",
+            "url": "https://www.ibtimes.co.in/ai-hiring-boom-pushes-fde-jobs-higher-questions-remain-907488"
+          }
+        ],
+        "fact_check": [
+          "FDE postings in India ~19x year-on-year in June 2026 (1,807% rise) -> IBTimes India, fetched and read",
+          "~16x in July, over 6x in August; growth accelerated from March then weakened -> IBTimes India",
+          "These are vacancy figures, not hiring totals -> IBTimes India",
+          "FDEs work between product development teams and customers, solving client problems -> IBTimes India",
+          "Checklist advice (agent project, review/test, spec, GitHub) is our editorial opinion, not a sourced claim",
+          "Dropped: salary figures (sources conflict: ~₹12 lakh avg vs ₹35-45 lakh), Nasscom FDE claim (not found), and The Register article (not found)",
+          "Note: IBTimes doesn't name the publisher of the 19x data; CXOToday attributes it to Indeed, so narration cites only IBTimes"
+        ]
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 63,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
