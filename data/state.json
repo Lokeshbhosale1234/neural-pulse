@@ -6113,6 +6113,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "af3487a6",
+      "created_at": "2026-12-05T10:10:46+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Google Play Integrity now locks out alternative Android operating systems: what it means for developers and custom ROM users",
+        "category": "coding_skills",
+        "angle": "Explain in simple terms what Play Integrity is and why it matters for anyone building Android apps. If you ship an app that depends on it, devices running custom ROMs like GrapheneOS or LineageOS may stop working with it. Tell students to test their apps on non-standard devices and to understand attestation before building banking, UPI or payments apps. Practical tip: learn the Play Integrity API verdicts (device, basic and strong integrity).",
+        "why_now": "It is trending on Hacker News with 179 points and is a fresh story. It hasn't been covered on the channel, and it's directly relevant to Indian Android developers, since Android dominates the Indian market and UPI apps rely heavily on integrity checks.",
+        "search_queries": [
+          "Google Play Integrity alternative operating systems lockout",
+          "Play Integrity API GrapheneOS LineageOS blocked",
+          "Play Integrity API verdicts developer guide"
+        ],
+        "source_titles": [
+          "Google Play Integrity locks out alternative operating systems (179 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Google can brick your app on custom ROMs",
+        "hook_type": "shock_stat",
+        "script": "Top three things Play Integrity does to your app and your custom ROM. Number three: Play Integrity is a Google API where your app asks, is this phone legit? Google signs the answer. Your backend just believes it. Trust issues, outsourced. Number two: it returns three labels. Basic, device, and strong. Strong needs hardware-backed signals and a recent security patch. Basically a background check for your phone. And number one: custom ROMs. GrapheneOS says it passes basic integrity only. LineageOS says it doesn't dodge these checks, so strict apps may refuse it. Secure phone, locked out of banking. Damn. So test your app on weird devices before launch. Learn attestation before building UPI or payments apps, or your users will be pissed. Follow Neural Pulse, before Google asks if your brain is certified.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "PLAY INTEGRITY DOES TO YOUR",
+          "big": "CUSTOM ROM"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "cartoon tired Indian software engineer with dark circles at a messy desk, holding a chai, glaring at a giant green Android robot wearing a bouncer jacket outside a velvet rope"
+          },
+          {
+            "start": "Number three: Play",
+            "label": "#3",
+            "image_prompt": "cartoon Android robot stamping a glowing 'approved' seal on a smartphone while a trusting server rack nods naively, office comedy style"
+          },
+          {
+            "start": "Number two: it",
+            "label": "#2",
+            "image_prompt": "cartoon three-tier podium holding three smartphones in bronze, silver and gold, with a stern detective robot inspecting the gold one with a magnifying glass"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "cartoon phone wearing a tiny hoodie and a bandana being turned away at a bank door by a security guard robot, sad rain cloud above it"
+          },
+          {
+            "start": "So test your",
+            "label": "",
+            "image_prompt": "cartoon engineer surrounded by a messy table of weird old phones and a laptop, testing an app with a determined, exhausted face"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "cartoon tired engineer pointing at the viewer with a smirk, a robot behind holding a giant 'certified brain' stamp, colorful background"
+          }
+        ],
+        "shock_words": [
+          "Trust",
+          "hardware-backed",
+          "refuse",
+          "locked",
+          "Damn",
+          "pissed",
+          "certified"
+        ],
+        "hot_words": [
+          "Play Integrity",
+          "legit",
+          "Basic",
+          "device",
+          "strong",
+          "GrapheneOS",
+          "LineageOS",
+          "attestation",
+          "UPI"
+        ],
+        "description": "What is Google's Play Integrity API, what do its basic, device and strong verdicts mean, and why custom ROMs like GrapheneOS and LineageOS can get locked out of strict apps. If you're building banking, UPI or payments apps, test on non-standard devices and learn attestation first.",
+        "hashtags": [
+          "#shorts",
+          "#android",
+          "#playintegrity",
+          "#coding",
+          "#developers",
+          "#grapheneos"
+        ],
+        "caption": "Your app asks Google if the phone is legit. Custom ROMs may not like the answer. 😮‍💨 Test on weird devices before you ship! #android #playintegrity #developers #coding #college",
+        "sources": [
+          {
+            "title": "Integrity verdicts – Android Developers",
+            "url": "https://developer.android.com/google/play/integrity/verdicts"
+          },
+          {
+            "title": "Improved verdicts in Android 13 and later devices",
+            "url": "https://developer.android.com/google/play/integrity/improvements"
+          },
+          {
+            "title": "Overview of the Play Integrity API",
+            "url": "https://developer.android.com/google/play/integrity/overview"
+          },
+          {
+            "title": "Quirks - Device integrity (LineageOS wiki)",
+            "url": "https://wiki.lineageos.org/quirks/snet"
+          },
+          {
+            "title": "GrapheneOS attestation compatibility guide",
+            "url": "https://grapheneos.org/articles/attestation-compatibility-guide"
+          }
+        ],
+        "fact_check": [
+          "Play Integrity API returns device labels: basic, device and strong integrity -> developer.android.com/google/play/integrity/verdicts",
+          "Strong integrity requires hardware-backed signals and a recent security patch (Android 13+) -> developer.android.com/google/play/integrity/improvements",
+          "Google signs/returns verdicts that the app backend checks -> developer.android.com/google/play/integrity/overview",
+          "GrapheneOS says it passes basic integrity but intentionally does not pass the stronger device/certified checks -> grapheneos.org/articles/attestation-compatibility-guide (GrapheneOS's own account)",
+          "LineageOS says it does not intentionally circumvent integrity checks, so apps requiring them may not work -> wiki.lineageos.org/quirks/snet"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 65,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
