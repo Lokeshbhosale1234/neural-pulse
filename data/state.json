@@ -5355,6 +5355,342 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "6bd004a7",
+      "created_at": "2026-12-05T01:32:49+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "IITs report fewer tech jobs at placements as AI changes what companies hire for",
+        "category": "jobs_careers",
+        "angle": "Placement season is thinner for tech roles, so students shouldn't rely on campus hiring alone. Build AI-agent skills, ship real projects, and apply off-campus and to GCCs in parallel. Juniors who can use AI agents effectively are the ones hiring managers say they want.",
+        "why_now": "TheWire reported this in the last couple of days, during peak placement season. The Register's 'hire juniors who can use AI agents' piece came out at the same time, so we can show both sides of the market.",
+        "search_queries": [
+          "IIT placements 2026 fewer tech jobs AI hiring TheWire",
+          "hiring junior developers who can use AI agents The Register",
+          "IIT placement 2026 tech offers decline"
+        ],
+        "source_titles": [
+          "Students Flag Fewer Tech Jobs During Placements in IITs, Impact of AI on Hiring Requirements: Report - TheWire.in",
+          "If you're hiring junior devs, find ones who can use AI agents effectively - The Register",
+          "Reality of engineering students in India! #Softwarelyf #campushiring #btechlife #fresherjobs2026"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEl4dVJ1RUJuc2lTUHlsYm5vY0hOUHhmMm5DSENKeGxMeUtZem51RGtuMC14T2hxRmV0UkdqOFZYdzB4aVU4aHFWTFM3YjRoNThSdDlqZG9qblFuTks5OTZ4NWxLYXI1WlItcUx6bVlwS1JKTVlkVWo4TGh0dmFzNzBoS2V5aW9uMDFOdtIBnwFBVV95cUxQY0JYeDAyRHZxTkhxbFBKZ3JiYmhYTXdtUGk1dlNmSDBHN19XbGNMcEUyZFVrSzNNMy12emVxcmtMV3FhemREbkxqWkkxRGU5UHNqLVhyeEtDTzRKQ0NHeE9DdHk3QjFXM0dMQUlEdjlOUlhJYVYxeF9zTjVqUDN1VjBBdktPSGdYU2tVWjJnWUFobHFMdmZTaTRyV3UzRWc?oc=5",
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEk0VUhGN3VpQVlHa2IyQ2tnem1DN3NmcVdZNWR3UXVhaTkzQVJQekwyRWtpX19iSkVFcF90NURHeDQ1ajFheUhZU2FPUmNrRnVSQmVmN2hsNEdkYVFPSmsxX0NYR29peGNBZ21rOElpOGF6NkhaVWIxTnhqakJZd3IzN19Qb0Y3WE1jS3lRMnQ5czRXSk1hd2ROTTlheHQ0bk1PRVVpQ0xURkNzWVpxX0Y3NTVpMk9mZ0VTOURNV3owWEk?oc=5",
+          "https://youtube.com/watch?v=X0RpRjJai1M"
+        ]
+      },
+      "script": {
+        "title": "IIT Placements 2026: Fewer Big Tech Roles, AI Skills Now Matter",
+        "hook_type": "news_flash",
+        "script": "Breaking: IIT placement season just kicked off... and tech roles look thinner. According to Careers360, one estimate says top IITs are seeing about 30% fewer roles from big tech and major recruiters. Students say Google hasn't visited IIT Kanpur this year. So who's filling the gap? Quant trading firms and AI startups. And here's the thing... recruiters are now adding AI questions to tests and interviews, even though it's often not taught in class. So what do you do? One: don't rely on campus alone. Two: learn to build with AI agents. Three: ship one real project, deployed and live. And apply off-campus and to GCCs in parallel... not after placements end. Companies are changing what they hire for, so change what you show them. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "kicker": "IIT PLACEMENTS 2026",
+            "value_text": "~30% FEWER",
+            "count_to": 30,
+            "label": "big tech & major recruiter roles (one estimate)",
+            "callout": {
+              "lines": [
+                "Google skipped",
+                "IIT Kanpur, students say"
+              ],
+              "at": "Students say"
+            }
+          },
+          {
+            "type": "compare",
+            "good": {
+              "text": "QUANT + AI STARTUPS",
+              "at": "Quant trading firms"
+            },
+            "bad": {
+              "text": "BIG TECH",
+              "at": "big tech"
+            },
+            "footer": {
+              "text": "Who's filling the gap",
+              "at": "filling the gap"
+            }
+          },
+          {
+            "type": "statement",
+            "lines": [
+              "Recruiters now ask",
+              "AI questions"
+            ],
+            "highlight": "AI questions",
+            "sub": "Often not taught in class",
+            "at": "recruiters are now"
+          },
+          {
+            "type": "statement",
+            "lines": [
+              "Don't rely on",
+              "campus alone."
+            ],
+            "highlight": "campus alone.",
+            "at": "don't rely"
+          },
+          {
+            "type": "checklist",
+            "title": "Do this now",
+            "hero": "BUILD WITH AI AGENTS",
+            "items": [
+              {
+                "text": "1 real project, live",
+                "at": "ship one real project"
+              },
+              {
+                "text": "Apply off-campus",
+                "at": "off-campus"
+              },
+              {
+                "text": "Apply to GCCs too",
+                "at": "GCCs"
+              }
+            ],
+            "footer": {
+              "text": "In parallel, not later",
+              "at": "in parallel"
+            }
+          },
+          {
+            "type": "cta",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "IIT placement season has begun, and students report fewer tech roles from big recruiters as AI changes what companies look for. Here's what that means and how to prepare: build with AI agents, ship real projects, and apply off-campus and to GCCs alongside campus hiring.",
+        "hashtags": [
+          "#tech",
+          "#IIT",
+          "#placements",
+          "#AI",
+          "#jobs",
+          "#India"
+        ],
+        "caption": "IIT placements look thinner for tech roles, and AI skills now show up in interviews. Don't rely on campus alone. #tech #IIT #placements #AI #jobs #India",
+        "sources": [
+          {
+            "title": "Careers360: 'Tough' IIT placements 2026? Fewer Big Tech roles, tighter criteria, more startups, as AI reshapes hiring (Nov 27, 2026)",
+            "url": "https://news.careers360.com/iit-placements-2026-tough-fewer-big-tech-google-microsoft-criteria-ai-startups-b-tech-jobs-kanpur-kgp-delhi-bombay-madras-package"
+          }
+        ],
+        "fact_check": [
+          "Placement season officially begins Dec 1 -> Careers360, Nov 27, 2026",
+          "About 30% fewer roles from tech giants and major recruiters at top IITs, 'according to one estimate' (unnamed, so the script says 'one estimate') -> Careers360",
+          "Google hasn't visited IIT Kanpur this year -> Careers360, per IIT Kanpur students (script says 'students say')",
+          "Quant trading firms and AI startups filling some of the gap -> Careers360, per IIT Madras, Kharagpur and Kanpur students",
+          "Recruiters add AI questions to tests and interviews, skills often not taught in regular curricula -> Careers360, per students at several IITs",
+          "Takeaway (don't rely on campus alone, build AI-agent skills, ship projects, apply off-campus and to GCCs) -> our opinion/advice, not a sourced claim. I found no verified data on GCC hiring, so I made no GCC numbers claim.",
+          "Not used because I couldn't verify them: The Wire 2026 figures (no current article found) and any 'hiring managers say' claim about juniors who use AI agents (The Register article not found)."
+        ]
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 53,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
+    },
+    {
+      "id": "6b216d31",
+      "created_at": "2026-12-05T01:33:34+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Big Tech issues a joint warning on AI and encryption, and an AI may have rediscovered an attack the NSA knew about",
+        "category": "coding_skills",
+        "angle": "Explain in simple terms what is claimed and what isn't proven. Many HN claims about P-256 are unverified, so we separate fact from rumour. Then give a practical takeaway: learn modern crypto basics (Ed25519, Curve25519, post-quantum), check which keys you use for SSH and GPG, and consider security and cryptography as a career niche, since HSBC is moving its tech effort to cybersecurity.",
+        "why_now": "Fox, CNN, BBC and Al Jazeera all covered the joint warning this week. The HN thread has 759 points, so developers are talking about it right now.",
+        "search_queries": [
+          "tech giants joint warning AI encryption threat NSA",
+          "AI rediscovered cryptographic attack NSA 2015 Hacker News",
+          "HSBC redirects tech efforts to cybersecurity AI fears"
+        ],
+        "source_titles": [
+          "Tech giants sound alarm over AI threat to encryption: What you need to know - Al Jazeera",
+          "Tech firms issue rare joint warning over AI - why? | BBC News",
+          "Did AI rediscover a cryptographic attack NSA had known since 2015? (759 pts)",
+          "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News - Finextra Research"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTFWbEZDeVFqb25Qb2ZRZFgtTmZOX2REakp0bHI0M2t5QUlKLTlyUEMyaUhQUzF5Q1BYT0R2NTZReDlXSk1BNXI0Mm03cGtnN0prMHIteTZxQzJPUzRFbjdoVFJab1Nkbll5dXRZeFZhMjZrd3hENHp1NmtkUnBTbTNnSzNqdmFjREhXbno5MkdMUTRYLW1WX2RuV0RqbmZ4TS1jQzFhb0Z1U0XSAbABQVVfeXFMT282d0VYOVN2XzEzNTF3NzlXRGFTblN0ZFEzeE1iUHRMVlpyeGpiVTZjMnlpaDZwckhzREFTb05JdUlRVENOM2lPS1RfN1pNRlVidUo1RTVrc0FZVXpLRFNfa3NjejU0Snk0Mm9FbEdyRW9mMWtpMXBGLThKUzUyOWZrbi1nVVVQVThWampRdFdBSDh0d3RCNEwyYWhjSGUxdVlGOURvVzF5NG1UUmhWM0Q?oc=5",
+          "https://youtube.com/watch?v=xfDrgK8KzIM",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxONV9zUXp2cG9ORUw4bEVuTjR6NXhLV2NBRnNMQmxRMHRHb0N2c2hzZTlvWl9MTjhXOXpmdFhJUzdnN2VDU05takRIaDNoYm1ra2RPWm43OUFjaTNZbFRwM2pyZ2F3aEtmUEdBd1dJZlppakVQd3pwV1Y0Nkc1dEtGQllGNWUzWXQzbXBJc3lMUVByMU1XdElKbTdkRExaOG9RekROLW9nek9VN2FWYWZBbWw3bkhsQjQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI traced P-256's seed to 1997. Not a break, but learn crypto",
+        "hook_type": "shock_stat",
+        "script": "1,842. That's the candidate number where a 1997 random generator produced the seed behind P-256, a curve used across the internet. Claude traced it, according to Cyber Security News. Okay, so... is this an NSA attack rediscovered? No. It's not a break, and you can't forge signatures with it. Those Hacker News claims? Unverified. Meanwhile, over 100 companies, including Google and Microsoft, signed a letter warning that AI-powered cyberattacks are coming. HSBC has even paused non-essential tech changes to focus on cyber resilience. Here's the thing... check which keys your SSH and GPG use. Learn Ed25519 and post-quantum basics. Security could be your niche. Follow for tech news that actually matters for your career.",
+        "scenes": [
+          {
+            "type": "stat",
+            "start": "1,842. That's the",
+            "kicker": "CANDIDATE NUMBER",
+            "value_text": "1,842",
+            "count_to": 1842,
+            "label": "P-256 seed, from a 1997 generator",
+            "callout": {
+              "lines": [
+                "Traced by Claude,",
+                "per Cyber Security News"
+              ],
+              "at": "Claude traced it"
+            }
+          },
+          {
+            "type": "compare",
+            "start": "Okay, so... is",
+            "good": {
+              "text": "SEED ORIGIN TRACED",
+              "at": "Okay, so"
+            },
+            "bad": {
+              "text": "NOT AN ATTACK",
+              "at": "No"
+            },
+            "footer": {
+              "text": "Can't forge signatures with it",
+              "at": "forge signatures"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "Those Hacker News",
+            "lines": [
+              "Hacker News claims",
+              "on P-256?"
+            ],
+            "highlight": "Unverified.",
+            "sub": "Separate fact from rumour",
+            "at": "Unverified"
+          },
+          {
+            "type": "stat",
+            "start": "Meanwhile, over 100",
+            "kicker": "OPEN LETTER",
+            "value_text": "100+",
+            "label": "companies warn of AI cyberattacks",
+            "callout": {
+              "lines": [
+                "Google, Microsoft",
+                "and more signed"
+              ],
+              "at": "Google and Microsoft"
+            }
+          },
+          {
+            "type": "statement",
+            "start": "HSBC has even",
+            "lines": [
+              "HSBC pauses",
+              "non-essential tech changes"
+            ],
+            "highlight": "cyber resilience",
+            "sub": "Per media reports",
+            "at": "cyber resilience"
+          },
+          {
+            "type": "checklist",
+            "start": "Here's the thing...",
+            "title": "Your crypto to-do",
+            "hero": "CHECK YOUR KEYS",
+            "items": [
+              {
+                "text": "SSH + GPG key types",
+                "at": "SSH and GPG"
+              },
+              {
+                "text": "Ed25519 + post-quantum",
+                "at": "Ed25519"
+              },
+              {
+                "text": "Security as a career niche",
+                "at": "Security could"
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "start": "Follow for tech",
+            "text": "FOLLOW",
+            "lines": [
+              "Tech news that matters",
+              "for your career"
+            ]
+          }
+        ],
+        "description": "Claude reportedly traced the seed of the P-256 curve to a 1997 random-number generator. It is not a break or an NSA attack, and many Hacker News claims remain unverified. We separate fact from rumour and show what students and developers should learn next.",
+        "hashtags": [
+          "#tech",
+          "#cybersecurity",
+          "#cryptography",
+          "#AI",
+          "#developers",
+          "#India"
+        ],
+        "caption": "AI traced P-256's seed, but it's NOT a break. Here's what's proven, what's rumour, and what to learn. #cybersecurity #cryptography #AI #tech",
+        "sources": [
+          {
+            "title": "Cyber Security News: Claude and the P-256 seed",
+            "url": "https://cybersecuritynews.com/claude-ai-cryptography-mystery/"
+          },
+          {
+            "title": "Irish Times: Tech giants warn window to defend against AI attacks is narrowing",
+            "url": "https://www.irishtimes.com/business/2026/08/28/tech-giants-warn-that-window-to-defend-against-ai-attacks-is-narrowing/"
+          },
+          {
+            "title": "BetaNews: 100 tech companies AI cyberattack letter",
+            "url": "https://betanews.com/article/100-tech-companies-ai-cyberattack-letter/"
+          },
+          {
+            "title": "GuruFocus: HSBC directs tech workforce to bolster cyber resilience",
+            "url": "https://www.gurufocus.com/news/9239939/hsbc-directs-tech-workforce-to-bolster-cyber-resilience-amid-rising-aidriven-attacks"
+          }
+        ],
+        "fact_check": [
+          "P-256 seed was candidate 1,842 from an lrand48 run seeded in 1997 -> Cyber Security News (summarising Anthropic's Oct 16, 2026 report)",
+          "Not a break, new attack or ECDSA weakness; seeds are public so no signature forgery -> Cyber Security News",
+          "Hacker News claims unverified -> I could only find secondhand reports (Bitcoin.com) and not the thread itself",
+          "Over 100 companies including Google and Microsoft signed an open letter on AI-enabled cyberattacks (Aug 2026) -> BetaNews, Irish Times headlines and search summaries; I could not open BetaNews directly",
+          "HSBC paused non-mandatory system changes and redirected tech to cyber resilience through end of 2026 -> GuruFocus and other secondary coverage of an internal memo; not confirmed from a primary source",
+          "The 'NSA knew about this attack' framing was NOT verified: the story is about seed origin, not an attack. Cyber Security News only calls the seeds 'NSA-supplied'. The script therefore says it's not an attack",
+          "Ed25519, post-quantum and key-check advice is our own opinion, not a sourced fact"
+        ]
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 55,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
