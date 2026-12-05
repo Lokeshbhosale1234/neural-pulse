@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 154004421,
+  "telegram_offset": 154004476,
   "videos": [
     {
       "id": "604077fe",
@@ -5455,7 +5455,7 @@
     {
       "id": "6bd004a7",
       "created_at": "2026-12-05T01:32:49+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "IITs report fewer tech jobs at placements as AI changes what companies hire for",
         "category": "jobs_careers",
@@ -5591,11 +5591,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "21:00",
         "category": "jobs_careers"
       },
       "telegram_message_id": 53,
-      "publish_after": null,
+      "publish_after": "2026-12-05T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -5608,7 +5608,7 @@
     {
       "id": "6b216d31",
       "created_at": "2026-12-05T01:33:34+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Big Tech issues a joint warning on AI and encryption, and an AI may have rediscovered an attack the NSA knew about",
         "category": "coding_skills",
@@ -5774,11 +5774,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "short",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "coding_skills"
       },
       "telegram_message_id": 55,
-      "publish_after": null,
+      "publish_after": "2026-12-05T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
