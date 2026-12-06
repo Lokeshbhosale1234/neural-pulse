@@ -8561,7 +8561,7 @@
     {
       "id": "cd46dfd4",
       "created_at": "2026-12-06T10:50:23+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Ex-GitHub CEO hires a 14-year-old: are AI-native teens coming for junior dev jobs?",
         "category": "coding_skills",
@@ -8688,11 +8688,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "21:00",
+        "slot": "12:30",
         "category": "coding_skills"
       },
       "telegram_message_id": 87,
-      "publish_after": null,
+      "publish_after": "2026-12-07T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
