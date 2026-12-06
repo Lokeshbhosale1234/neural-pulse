@@ -11,6 +11,8 @@ Telegram commands you can send the bot:
 """
 import traceback
 
+from np.config import CFG
+
 from np import learner, store, telegram as tg
 from np.config import IST, now_utc
 from np.pipeline import make_draft, publish_due, queue_text, schedule, send_for_approval
@@ -111,6 +113,15 @@ def main() -> None:
         except Exception as e:
             traceback.print_exc()
             tg.send(f"⚠️ Error handling a message: {tg.esc(str(e))[:500]}")
+        store.save(state)
+    if CFG.get("auto_approve") and not state.get("paused"):
+        for v in [v for v in state["videos"] if v["status"] == "pending"]:
+            when = schedule(state, v)
+            print(f"auto-approved {v['id']} for {when}")
+            try:
+                tg.edit_buttons(v.get("telegram_message_id"), f"✅ Auto-approved. Will post at <b>{when[:16].replace('T', ' ')} IST</b>.")
+            except Exception:
+                pass
         store.save(state)
     if not state.get("paused"):
         publish_due(state)

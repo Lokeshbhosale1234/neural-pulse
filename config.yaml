@@ -40,6 +40,7 @@ llm:
   use_web_search: true           # Claude searches & verifies facts itself
   web_search_tool: "web_search_20250305"
 
+auto_approve: true               # 6 Dec: Lokesh asked to approve & publish every draft automatically (no review)
 style: "pickle"                  # "pickle" = cartoon engineer host (5 Dec); "graphics" = old motion-graphics style
 
 voice:
