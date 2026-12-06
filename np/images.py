@@ -21,7 +21,7 @@ PALETTES = [((255, 140, 90), (120, 60, 200)), ((60, 180, 255), (30, 60, 160)), (
 
 
 def _seed(prompt: str) -> int:
-    return int(hashlib.md5(prompt.encode()).hexdigest()[:8], 16)
+    return int(hashlib.md5(prompt.encode()).hexdigest()[:8], 16) % 2147483647  # service max
 
 
 def _gradient(k: int, size=(1080, 1920)) -> Image.Image:
