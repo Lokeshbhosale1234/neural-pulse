@@ -8011,7 +8011,7 @@
     {
       "id": "20eb8784",
       "created_at": "2026-12-06T09:21:33+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Narayana Murthy to IT firms: use AI to create jobs, keep hiring freshers and reskill staff",
         "category": "jobs_careers",
@@ -8132,11 +8132,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "short",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 75,
-      "publish_after": null,
+      "publish_after": "2026-12-06T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -8149,7 +8149,7 @@
     {
       "id": "f5bbf462",
       "created_at": "2026-12-06T09:53:34+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Intel confirms an unfixable Hyper-Threading flaw in several CPUs: what students and devs should know",
         "category": "gadgets",
@@ -8270,11 +8270,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "gadgets"
       },
       "telegram_message_id": 77,
-      "publish_after": null,
+      "publish_after": "2026-12-06T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
