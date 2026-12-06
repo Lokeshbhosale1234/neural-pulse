@@ -8145,6 +8145,144 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "f5bbf462",
+      "created_at": "2026-12-06T09:53:34+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Intel confirms an unfixable Hyper-Threading flaw in several CPUs: what students and devs should know",
+        "category": "gadgets",
+        "angle": "Explain in plain terms which Intel CPUs are affected, what an unfixable hardware flaw means for laptops and cloud servers, and what to do about it. Practical steps: check your laptop's CPU model, install microcode and OS updates, and consider turning off Hyper-Threading for sensitive workloads or when buying a new laptop. Also tie it to why security and low-level systems skills are in demand.",
+        "why_now": "It's trending on Hacker News (53 pts) right now and none of our recent topics cover hardware security. It adds variety after many jobs and AI-jobs stories. The affected CPU list and the details need checking before we publish.",
+        "search_queries": [
+          "Intel confirms unfixable Hyper-Threading flaw CPUs affected",
+          "Intel Hyper-Threading vulnerability microcode mitigation December 2026",
+          "which Intel processors affected Hyper-Threading flaw"
+        ],
+        "source_titles": [
+          "Intel confirms unfixable Hyper-Threading flaw in several CPUs (53 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Intel's unfixable CPU bug: should your laptop worry?",
+        "hook_type": "shock_stat",
+        "script": "Top three things to know about Intel's unfixable Hyper-Threading bug, damn it. Number three: Intel's own document lists Alder Lake, Raptor Lake, Meteor Lake and some Core Ultra two hundred U chips. That's a lot of laptops. Check your CPU model, you lazy ass. Number two: Intel marked it \"No Fix\". But it's not a hacker exploit. One thread can stall its sibling thread. No CVE. So it's a slowdown bug, not a security apocalypse, and Intel just shrugged. Number one: Intel says BIOS may mitigate it. So update your BIOS and OS, even if updates are bullshit. Disabling Hyper-Threading isn't an official fix, but test it for latency-critical work. Buying new? Lunar Lake and Arrow Lake dropped Hyper-Threading. Intel's fix was fucking deleting the feature. Also, someone has to read these crap errata documents, so learn low-level systems and security. Get pissed later, get paid now. Follow Neural Pulse, before your CPU stalls waiting for its sibling thread.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "INTEL'S UNFIXABLE BUG",
+          "big": "HYPER-THREADING"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer slumped at a desk, a laptop with a cracked glowing CPU chip floating above it, Intel-style blue sparks, office at night, cartoon style"
+          },
+          {
+            "start": "Number three: Intel's",
+            "label": "#3",
+            "image_prompt": "Cartoon lineup of laptops of different generations on a shelf, a giant magnifying glass hovering over one, a lazy student in a hostel room pointing at it, cartoon style"
+          },
+          {
+            "start": "Number two: Intel",
+            "label": "#2",
+            "image_prompt": "Cartoon CPU chip with two tiny workers sharing one desk, one worker blocking the other with a huge stuck-in-traffic sign-free queue, a shrugging manager in background, cartoon style"
+          },
+          {
+            "start": "Number one: Intel",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer clicking a giant update button on a BIOS screen while a switch labeled with a half-and-half chip is flipped off, new laptop box nearby, cartoon style"
+          },
+          {
+            "start": "Also, someone has",
+            "label": "",
+            "image_prompt": "Cartoon engineer in glasses reading a gigantic scroll of fine-print documents with a stack of cash floating beside, cheerful and sarcastic, cartoon style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon CPU chip frozen with a loading spinner, waiting awkwardly next to its identical twin chip, deadpan engineer facepalming, cartoon style"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "ass",
+          "No Fix",
+          "bullshit",
+          "fucking",
+          "crap",
+          "pissed",
+          "deleting"
+        ],
+        "hot_words": [
+          "Hyper-Threading",
+          "Alder",
+          "Raptor",
+          "Meteor",
+          "CPU",
+          "BIOS",
+          "update",
+          "Lunar",
+          "Arrow",
+          "security"
+        ],
+        "description": "Intel's November 2026 specification update lists a Hyper-Threading erratum as \"No Fix\" for Alder Lake, Raptor Lake, Meteor Lake and some Core Ultra 200U chips. It's a thread-stall bug, not a known exploit. Here's what to check and do.",
+        "hashtags": [
+          "#shorts",
+          "#intel",
+          "#tech",
+          "#developers",
+          "#cybersecurity",
+          "#engineering"
+        ],
+        "caption": "Intel's \"No Fix\" Hyper-Threading bug: check your CPU, update your BIOS, relax a little. 😮‍💨 #intel #techindia #developers",
+        "sources": [
+          {
+            "title": "Notebookcheck: Intel finds Hyper-Threading bug, no fix",
+            "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+          },
+          {
+            "title": "NeoTeo: What \"No Fix\" means",
+            "url": "https://www.neoteo.com/en/intel-hyper-threading-bug-what-no-fix-means"
+          },
+          {
+            "title": "Wisevoter: Intel Confirms Hyper-Threading Bug With No Fix",
+            "url": "https://wisevoter.com/world/2026/12/04/intel-hyper-threading-bug-no-fix"
+          },
+          {
+            "title": "TLDR Daily News: Intel Confirms Unfixable Hyper-Threading Flaw",
+            "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+          }
+        ],
+        "fact_check": [
+          "Intel spec update lists ADL095 (Alder Lake), RPL081 (Raptor Lake/Refresh), MTL085 (Meteor Lake), and some Core Ultra 200U (ARL080) -> Notebookcheck, NeoTeo, Wisevoter",
+          "Status is \"No Fix\" -> NeoTeo, Notebookcheck",
+          "Thread can be delayed by its sibling thread's long-latency instructions -> Notebookcheck",
+          "No CVE and not an Intel security advisory; disabling HT is not an official workaround -> NeoTeo (secondary reporting)",
+          "Intel says BIOS may be able to mitigate -> NeoTeo (secondary reporting)",
+          "Lunar Lake and Arrow Lake dropped Hyper-Threading -> secondary reporting, one outlet; coverage varies, so verify before posting. I couldn't read Intel's primary document, and cloud server chips weren't named, so the script makes no cloud claim."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 77,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
