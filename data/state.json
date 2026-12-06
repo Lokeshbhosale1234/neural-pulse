@@ -7735,6 +7735,134 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "be8c685c",
+      "created_at": "2026-12-06T01:32:58+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Anthropic and OpenAI issue a joint statement on cryptography advances: what it means for your security career",
+        "category": "big_tech",
+        "angle": "Two rival AI labs issuing a joint statement on cryptography is unusual. It points to a real skills gap: students who learn applied cryptography, post-quantum crypto and security engineering will have an edge. Cover what to learn, such as PQC basics, why P-256 is being questioned, and how to read crypto library docs. Do not repeat the earlier encryption-warning video. Focus on the new joint statement and the career steps.",
+        "why_now": "The joint statement hit 882 points on Hacker News today. Related stories are also trending: OpenSSH changing its default key type, 'P-256 is probably cooked', and Bitcoin falling on encryption fears. Together they show a real shift in security.",
+        "search_queries": [
+          "Joint statement Anthropic OpenAI advances in cryptography",
+          "OpenSSH default key type ECDSA NISTP384 change",
+          "post-quantum cryptography careers India 2026"
+        ],
+        "source_titles": [
+          "Joint statement from Anthropic and OpenAI on recent advances in cryptography (882 pts)",
+          "OpenSSH: \"switch default key type generated to ECDSA NISTP384\" (546 pts)",
+          "Yes, P-256 is probably cooked (214 pts)",
+          "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Rival AI labs agreed on crypto. Learn this or get left behind",
+        "hook_type": "question",
+        "script": "Top three things to learn now that rival AI labs signed one crypto statement. Anthropic and OpenAI agreed on something. Weird. They backed US guidance to move to post-quantum cryptography as soon as possible. Number three: post-quantum basics. NIST already published standards, like ML-KEM and ML-DSA. Learn them before your seniors pretend they knew. Number two: why P-256 gets questioned. Anthropic says Claude traced its curve seed to a nineteen ninety-seven timestamp. Not an attack. Just a sketchy origin story, like your resume. And number one: read crypto library docs. Misusing them is how people actually screw up. Don't roll your own, damn it. Follow Neural Pulse, before quantum computers read your WhatsApp.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "TO LEARN AFTER THE AI LABS'",
+          "big": "CRYPTO STATEMENT"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk, two rival robot mascots in suits shaking hands awkwardly behind him, giant padlock floating overhead, flat comic style, no text or logos"
+          },
+          {
+            "start": "Number three: post-quantum",
+            "label": "#3",
+            "image_prompt": "Cartoon glowing quantum computer chip smashing an old rusty padlock while a shiny new padlock waits nearby, college student taking notes in a classroom, comic style, no text or logos"
+          },
+          {
+            "start": "Number two: why",
+            "label": "#2",
+            "image_prompt": "Cartoon 1990s beige computer with a clock on its screen and a suspicious sweating curve-shaped graph wearing a fake mustache, detective robot with magnifying glass, comic style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon exhausted developer buried under a giant stack of thick manuals, holding a coffee mug, a tiny lightbulb appearing above his head, comic style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon giant quantum computer with googly eyes peeking at a smartphone chat screen, nervous Indian engineer covering the phone, comic style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "Weird",
+          "damn",
+          "sketchy",
+          "resume",
+          "screw",
+          "WhatsApp"
+        ],
+        "hot_words": [
+          "Anthropic",
+          "OpenAI",
+          "post-quantum",
+          "ML-KEM",
+          "ML-DSA",
+          "P-256",
+          "docs",
+          "quantum"
+        ],
+        "description": "On December 2, 2026, Anthropic, OpenAI and other big tech companies backed US guidance urging faster adoption of NIST post-quantum cryptography standards. Here are three things to learn if you want a security career. Facts verified from OpenAI and Anthropic posts and news reports.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#cryptography",
+          "#postquantum",
+          "#coding",
+          "#india"
+        ],
+        "caption": "Rival AI labs agreed on crypto. Maybe you should learn it too. #cybersecurity #cryptography #postquantum #devlife #india",
+        "sources": [
+          {
+            "title": "OpenAI: Joint statement on post-quantum cryptography",
+            "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+          },
+          {
+            "title": "Anthropic: ECDSA curve origins",
+            "url": "https://www.anthropic.com/news/ecdsa-curve-origins"
+          },
+          {
+            "title": "AP via NY1: Anthropic says it found a theoretical way to crack encryption",
+            "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/01/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet"
+          }
+        ],
+        "fact_check": [
+          "Anthropic and OpenAI signed a joint statement backing US post-quantum cryptography guidance, urging adoption of NIST PQC standards as soon as possible (December 2, 2026) -> OpenAI joint statement page",
+          "NIST PQC standards include ML-KEM and ML-DSA -> Anthropic/AP coverage of lattice research (secondary reporting)",
+          "Anthropic's Claude traced NIST curve seeds, including P-256, to a timestamp from 1997, and Anthropic says it is not a new attack on ECDSA -> Anthropic ECDSA curve origins post and search summary",
+          "Note: the OpenAI page doesn't mention P-256, and the joint statement's signatory list varies by outlet, so the script just names Anthropic and OpenAI"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "big_tech"
+      },
+      "telegram_message_id": 71,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
