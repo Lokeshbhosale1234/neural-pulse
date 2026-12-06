@@ -8417,6 +8417,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "f20a3bdd",
+      "created_at": "2026-12-06T10:31:13+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "IIT placements 2026-27: AI, robotics and chip roles are rising while traditional software jobs shrink",
+        "category": "jobs_careers",
+        "angle": "Hiring is shifting toward AI, robotics and semiconductor/chip roles. IIT Guwahati has started its 2027 drive with 850+ offers. Tell students which skills to build now (ML basics, embedded systems, VLSI, systems programming) and how to tell whether their college and branch are exposed. Keep the angle useful for non-IIT students too.",
+        "why_now": "The Indian Express, Economic Times and ANI all reported on the 2026-27 placement season this week. Students are making decisions on skills and electives right now.",
+        "search_queries": [
+          "IIT placements 2026-27 AI robotics chip roles Indian Express",
+          "IIT Guwahati 2027 placement drive 850 offers",
+          "semiconductor VLSI hiring India freshers 2026"
+        ],
+        "source_titles": [
+          "IIT placements 2026-27: AI, robotics and chip roles gain ground as hiring shifts - The Indian Express",
+          "AI reshapes IIT placements, cuts traditional software jobs - The Economic Times",
+          "IIT Guwahati kicks off 2027 placement drive with over 850 offers - ANI News"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWx5c0daSG1aUnBkc1hjVV9mUU9hUm1BbGV5akR4XzBHQTR3WG4xTWR3cThBdmh5dTMwVzZVTFV5VFA4UXlWbHFaVHl1QlE5SUJiWi1WN0RVR0dYUWZjSXdkZUpLNjJaZnMtcThRWV82aWVCZktMMGt4aWw3UmV1OVFMMEw5YklxbUVKbV9XSUlsR0Z2Nk5TXzd5RW1GMVlsVXVkUzdGUVhEVUdYcnJ0N2loNDg0Vlhla1Q0Q0V1RmszbXB5c25v?oc=5"
+        ]
+      },
+      "script": {
+        "title": "IIT placements just exposed which skills are dying",
+        "hook_type": "mistake",
+        "script": "Top three things IIT placements are screaming at your ass. Number three: IIT Guwahati's twenty twenty-seven drive already has eight hundred fifty plus offers. But classic software roles are shrinking. Your learn-Java-and-pray plan is bullshit. Number two: AI, quant and chip firms are showing up. Samsung Semiconductor and Qualcomm hit IIT Roorkee on day one. Learn ML basics, embedded, VLSI, systems programming. Hell, hardware is hiring. Damn. And number one: India hires about twelve thousand chip freshers a year, up from eight thousand. Check your placement list. Same mass recruiters every year? Your branch is fucked. Not IIT? Build projects anyway. Follow Neural Pulse, before your college adds another Java elective.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "IIT PLACEMENTS ARE",
+          "big": "SCREAMING"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer with dark circles pointing at a giant placement-results notice board on a college campus, students panicking in the background, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: IIT",
+            "label": "#3",
+            "image_prompt": "Cartoon campus placement hall with a huge pile of offer letters raining down, while a dusty old desktop computer with a coffee cup labeled in steam sits sadly in the corner, no text"
+          },
+          {
+            "start": "Number two: AI,",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer soldering a glowing computer chip next to a friendly robot arm and a neural network brain on a screen, workbench chaos, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon students lined up outside a chip design lab with giant silicon wafers, one student studying a placement list with a magnifying glass and a sweating forehead, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon exhausted engineer waving goodbye while a college professor in the background cheerfully writes an old programming elective on a blackboard, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "bullshit",
+          "Hell",
+          "Damn",
+          "fucked",
+          "shrinking",
+          "chip"
+        ],
+        "hot_words": [
+          "IIT",
+          "eight hundred fifty",
+          "software",
+          "AI",
+          "VLSI",
+          "embedded",
+          "twelve thousand",
+          "projects"
+        ],
+        "description": "IIT Guwahati's 2027 placement drive has crossed 850 offers, while classic software roles are softening and AI, quant and chip firms show up in force. Here's which skills to build now, and how to check if your own college and branch are exposed, even if you're not at an IIT.",
+        "hashtags": [
+          "#shorts",
+          "#IITPlacements",
+          "#VLSI",
+          "#EngineeringStudents",
+          "#TechCareers",
+          "#India"
+        ],
+        "caption": "Software jobs are softening, and chips and AI are getting louder. Build the skills before your campus catches up. #IITPlacements #VLSI #TechCareers #Engineering",
+        "sources": [
+          {
+            "title": "IIT Guwahati records 850+ offers in 2027 placement drive (Careers360)",
+            "url": "https://news.careers360.com/iit-guwahati-placement-2026-27-more-than-850-offers-135-companies-participate-200-ppos/amp"
+          },
+          {
+            "title": "IIT Guwahati 2027 placement drive records over 850 job offers from 135 companies (FindMyCollege)",
+            "url": "https://articles.findmycollege.com/news/iit-guwahati-2027-placement-drive-records-over-850-job-offers-from-135-companies-as-phase-1-continues/"
+          },
+          {
+            "title": "IIT placement season 2026-27 begins, IIT Roorkee records 363 job offers on Day 1 (Dial4College)",
+            "url": "https://dial4college.com/news/iit-placement-season-2026-27-begins-iit-roorkee-records-363-job-offers-on-day-1-ai-quant-trading-and-technology-firms-lead-hiring"
+          },
+          {
+            "title": "'Tough' IIT placements 2026? Fewer Big Tech roles (Careers360)",
+            "url": "https://news.careers360.com/iit-placements-2026-tough-fewer-big-tech-google-microsoft-criteria-ai-startups-b-tech-jobs-kanpur-kgp-delhi-bombay-madras-package/amp"
+          },
+          {
+            "title": "Niche skills drive job openings in India's design GCCs (Entrepreneur India)",
+            "url": "https://www.entrepreneur.com/en-in/news-and-trends/niche-skills-drive-48-of-job-openings-in-indias/497562"
+          }
+        ],
+        "fact_check": [
+          "IIT Guwahati 2027 drive has 850+ offers from 135 companies (as of early December 2026, Phase 1 ongoing) -> Careers360 / FindMyCollege",
+          "Classic software roles are down at top IITs, with AI, quant and chip roles drawing more attention -> Careers360 / Dial4College",
+          "Samsung Semiconductor India Research and Qualcomm were among IIT Roorkee Day 1 recruiters -> Dial4College",
+          "India's semiconductor industry hires about 12,000 freshers a year, up from about 8,000 the previous year, per VLSI Society of India president Satya Gupta -> Entrepreneur India",
+          "NOT CLAIMED: robotics hiring as a rising trend. I couldn't verify it for 2026-27, so the script leaves it out.",
+          "The skills list (ML basics, embedded, VLSI, systems programming) is advice, not a sourced fact."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 81,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
