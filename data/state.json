@@ -8557,6 +8557,150 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "cd46dfd4",
+      "created_at": "2026-12-06T10:50:23+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Ex-GitHub CEO hires a 14-year-old: are AI-native teens coming for junior dev jobs?",
+        "category": "coding_skills",
+        "angle": "Companies increasingly value people who build with AI tools and ship real projects, not just degrees or years of experience. Give viewers 3 concrete steps: build and ship one AI-assisted project, publish it on GitHub, and learn to review and debug AI-generated code. Reassure them that judgment and fundamentals still matter.",
+        "why_now": "The story is trending across several outlets this week. It feeds the ongoing worry about AI and fresher hiring, and it hasn't been covered on the channel yet.",
+        "search_queries": [
+          "Ex-GitHub CEO Thomas Dohmke hires 14-year-old",
+          "ex-GitHub chief 14-year-old hire AI natives programmers",
+          "AI native developers vs veteran programmers hiring debate"
+        ],
+        "source_titles": [
+          "Ex-GitHub Chief Hires 14-Year-Old, as AI Natives Start Gunning for Veteran Programmers' Jobs - BigGo Finance",
+          "Ex-GitHub CEO hires 14-year-old, sparking debate on AI coding talent edge - FlipItMoney"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVkpvRGo0ZWgxZkZYSGhzSTl0M29oV3hDdlZVM3ZUSy1fUUJHUW5uc3Bvd2Y0Z2tZSDdYeTJjaVB4a1FjY2lOSzgzVUUzeE5TYVYwLVYxQ0x4emIzVnZwdUR2ZEVYbFFSUUUxemlxazRjTHZOQ0E?oc=5",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1dKTnFIdGtHUXlaUnVxcTZXWkp2SkljS0dkT1R4V1QzM0dhcEtJRzFGMlhDSjRTNG1pR3d1QUNtcnBxTmozdzVCemo3cUtJaklmNl9feXNtWTdGVDE5QlB2aENEbFVlbGdIdElfMXVodFZGSTVRVld0T2ExZEZZV21UTkg2cndrcXd3NzVBWDRpS29EYTJ4NUdwS0t6Skdv?oc=5"
+        ]
+      },
+      "script": {
+        "title": "A 14-year-old got hired for building one app",
+        "hook_type": "news_flash",
+        "script": "Top three ways to not get your ass replaced by a fourteen-year-old. Ramp, a fintech company, hired a fourteen-year-old intern after finding an app he built for fun. No resume. Just a damn app. And the ex-GitHub CEO says younger people pick up AI faster. Great. Pissed yet? Number three: build and ship one AI-assisted project. Not twenty tutorials. Tutorial hell is bullshit. Number two: put it on GitHub. A clean readme beats \"hardworking team player\" crap on your resume. And number one: learn to review and debug AI code. It writes confident shit, and you're the one who gets paged. Fundamentals still matter, because you can't fix what you don't fucking understand. Relax, hell, judgment still pays. Fourteen-year-olds can't fake that yet. Follow Neural Pulse, before an intern becomes your manager.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO NOT GET REPLACED BY A",
+          "big": "14-YEAR-OLD"
+        },
+        "beats": [
+          {
+            "start": "Top three ways",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk with chai, staring in horror at a tiny 14-year-old kid in a hoodie typing happily on a glowing laptop beside him, office background"
+          },
+          {
+            "start": "Ramp, a fintech",
+            "label": "",
+            "image_prompt": "Cartoon fintech office where a teenage kid in a school uniform proudly shows a phone app to a smiling executive, resume pile ignored in a trash can"
+          },
+          {
+            "start": "Number three: build",
+            "label": "#3",
+            "image_prompt": "Cartoon developer escaping a giant swirling vortex of tutorial videos and half-finished projects, holding one single glowing finished app"
+          },
+          {
+            "start": "Number two: put",
+            "label": "#2",
+            "image_prompt": "Cartoon laptop showing a green-squares contribution grid and a tidy project page, with a boring resume stamped 'hardworking team player' burning in the corner"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon robot confidently handing a developer a smoking, buggy pile of code, developer wearing huge magnifying glasses and sweating at 3 AM"
+          },
+          {
+            "start": "Relax, hell, judgment",
+            "label": "",
+            "image_prompt": "Cartoon calm engineer sipping chai with a brain-shaped trophy, while a small kid intern fumbles with a tangled mess of cables"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon 14-year-old intern in an oversized manager chair with a tiny tie, the tired engineer bowing sarcastically in front of him"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "Pissed",
+          "bullshit",
+          "shit",
+          "fucking",
+          "hell",
+          "manager"
+        ],
+        "hot_words": [
+          "fourteen-year-old",
+          "Ramp",
+          "ship",
+          "GitHub",
+          "debug",
+          "fundamentals",
+          "judgment",
+          "intern"
+        ],
+        "description": "Ramp hired a 14-year-old intern after spotting an app he built for fun. Here are three steps to stay hireable: ship one AI-assisted project, publish it on GitHub, and learn to review and debug AI code. Fundamentals and judgment still matter.",
+        "hashtags": [
+          "#shorts",
+          "#coding",
+          "#AI",
+          "#careers",
+          "#github",
+          "#developers"
+        ],
+        "caption": "A 14-year-old got hired for building one app. Ship something real, put it on GitHub, and learn to debug AI code. 🔥 #coding #AI #developers #github #careers",
+        "sources": [
+          {
+            "title": "The New Stack: Ramp hires teen intern",
+            "url": "https://thenewstack.io/ramp-hires-teen-intern"
+          },
+          {
+            "title": "The Register: GitHub CEO: Future devs will not code, they will manage AI",
+            "url": "https://www.theregister.com/2025/08/07/github_ceo_ai_coding/"
+          },
+          {
+            "title": "ITPro: GitHub CEO Thomas Dohmke thinks there's still a place for junior developers in the age of AI",
+            "url": "https://www.itpro.com/software/development/github-ceo-thomas-dohmke-junior-developers-generative-ai"
+          },
+          {
+            "title": "Axios: Former GitHub CEO launches AI coding startup",
+            "url": "https://www.axios.com/2026/02/10/former-github-ceo-ai-coding-startup"
+          }
+        ],
+        "fact_check": [
+          "Ramp, a fintech company, hired a 14-year-old intern after discovering an app he built for fun -> The New Stack (Ramp hires teen intern), via search summary; the page itself returned 403, so I couldn't read it in full",
+          "Ramp's co-CEO Eric Glyman said the company finds engineering talent through side projects, not resumes -> The New Stack, via search summary only",
+          "Thomas Dohmke is the former GitHub CEO and has said younger people adopt AI faster -> search summaries of 2025 interviews (ITPro, Business Insider). I didn't read the originals",
+          "Dohmke says developers still need manual code review and core fundamentals like algorithms and data structures -> The Register, Aug 2025 (read in full)",
+          "WARNING: I found no source showing Dohmke himself hired a 14-year-old. The script credits the hire to Ramp and uses Dohmke only for his AI-native comments. Don't title or caption it as 'ex-GitHub CEO hires a 14-year-old' unless you can confirm that story from your leads, which I couldn't open."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 87,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
