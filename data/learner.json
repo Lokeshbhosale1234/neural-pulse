@@ -1,9 +1,9 @@
 {
   "hook_type": {
     "question": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.741,
+      "beta": 2.259,
+      "n": 2
     },
     "shock_stat": {
       "alpha": 1.0,
@@ -28,9 +28,9 @@
   },
   "length": {
     "short": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.741,
+      "beta": 2.259,
+      "n": 2
     },
     "medium": {
       "alpha": 1.0,
@@ -45,21 +45,21 @@
       "n": 0
     },
     "18:30": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.421,
+      "beta": 1.579,
+      "n": 1
     },
     "21:00": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.32,
+      "beta": 1.68,
+      "n": 1
     }
   },
   "category": {
     "jobs_careers": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.421,
+      "beta": 1.579,
+      "n": 1
     },
     "ai_tools": {
       "alpha": 1.0,
@@ -77,9 +77,9 @@
       "n": 0
     },
     "india_tech": {
-      "alpha": 1.0,
-      "beta": 1.0,
-      "n": 0
+      "alpha": 1.32,
+      "beta": 1.68,
+      "n": 1
     },
     "gadgets": {
       "alpha": 1.0,
