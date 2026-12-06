@@ -42,10 +42,10 @@ def fetch(prompt: str, out: Path, k: int = 0) -> Path:
     full = f"{prompt[:220]}, {STYLE}"
     key = os.environ.get("POLLINATIONS_KEY", "")
     if key:  # optional paid key: faster, no queue
-        url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(full) +
+        url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(full, safe='') +
                f"?model=flux&width=768&height=1344&nologo=true&seed={_seed(prompt)}&key={key}")
     else:
-        url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
+        url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full, safe='') +
                f"?width=768&height=1344&nologo=true&model=flux&seed={_seed(prompt)}")
     for attempt in range(7):
         wait = _last_call[0] + (5 if key else GAP) - time.time()
@@ -60,6 +60,8 @@ def fetch(prompt: str, out: Path, k: int = 0) -> Path:
                 Image.open(out).verify()
                 return out
             print(f"[images] attempt {attempt + 1}: HTTP {r.status_code} {r.text[:120] if not r.ok else ''}")
+            if r.status_code == 400:  # a bad request won't get better by retrying
+                break
         except Exception as e:
             print(f"[images] attempt {attempt + 1} failed: {e}")
     print(f"[images] using gradient for: {prompt[:80]}")
