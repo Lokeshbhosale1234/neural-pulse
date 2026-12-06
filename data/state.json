@@ -8701,6 +8701,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "53fcf6cb",
+      "created_at": "2026-12-06T10:59:56+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Google launches MedGemma 2: an open medical AI model with native tool calling",
+        "category": "ai_tools",
+        "angle": "It's an open model that students can download and build on for free. Explain what native tool calling means, and suggest healthtech project ideas for a portfolio. Point out that India's healthcare AI space is a growing niche for early-career developers. Note that it's a research and developer tool, not a clinical one.",
+        "why_now": "It launched this week and is open, so viewers can try it right away. It's also a more practical, build-focused story than the layoff and hiring coverage we've already run.",
+        "search_queries": [
+          "Google MedGemma 2 open model release",
+          "MedGemma 2 native tool calling features",
+          "MedGemma 2 Hugging Face license availability"
+        ],
+        "source_titles": [
+          "Google launches MedGemma 2 open model with native medical tool calling - TechGig"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjF0dFRDRE1ndEs5YmhKenhMRmxILUI4MXFmczJ1WFh0ZUJVQTRrS1BzUEh5a2JtelpNdXJMYjZnT2VfYUoxS0d6eU1IUExMN2tQcGJ6Mm5rRkxNZ3RIZTh6aWJ4UVlsQjhfRHVyZkxUSzhUUGNTTjJ5U2tfVnpnZjhnSDJDRGRHLWY3a19lS3RvX3h1TUFFZXB1TXptZGFHUGNfTmpUbnN2Q0V50gGyAUFVX3lxTE12UEJJMmo3eFFtWktVdFM0TzY3aVA0S3kwX0ZTRUttbHVKMjJtZlR3T2d6aFQ1ZElHVTB3Y2MxdVhHMmhlV2J2Rl82SzduaV9TcmpUMWhvNXZEQ1VoTWJkQ2hmN24zNVpmUnhHbmV4ZmVlQ1oyNDZFZGhKVTYxYXY0OFdWQ21FQ1RxUUc3RnJWNERNclFDd2plZHQ2WFhSV21hdnA1STROZkZNUngybERZMkE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Google just gave you a free medical AI. Don't waste it.",
+        "hook_type": "mistake",
+        "script": "Top three things about Google's new medical AI, before you build another damn to-do app. Number three: MedGemma 2 is open. Grab it on Hugging Face. Open weights, no excuses, ass. Number two: native tool calling. The model decides when it needs a calculator or patient records, then calls that function itself. Less duct tape, less bullshit. And number one: build something. Try a symptom triage bot or a lab report explainer. India's healthtech is a growing niche. Recruiters are sick of Netflix clone crap. Research tool, not a doctor. Ship it to patients and you're fucking done. Follow Neural Pulse, before your resume gets replaced by a hospital chatbot.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "ABOUT GOOGLE'S NEW MEDICAL AI",
+          "big": "MEDGEMMA 2"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer with dark circles slumped at a cluttered desk at night, a glowing laptop showing a boring checklist app, cold chai cup beside him, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: MedGemma",
+            "label": "#3",
+            "image_prompt": "Cartoon engineer happily downloading a glowing friendly robot doctor in a cardboard box off a cloud, a hugging emoji face mascot nearby, laptop on his knees, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: native",
+            "label": "#2",
+            "image_prompt": "Cartoon robot with a stethoscope reaching out with its own hands to grab a calculator and a patient folder from a shelf, while the engineer watches amazed, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer building a phone app showing a friendly symptom checker with a heart icon, Indian city skyline and a small clinic in the background, bored recruiters yawning at a pile of movie-streaming clones, cartoon style, no text or logos"
+          },
+          {
+            "start": "Research tool, not",
+            "label": "",
+            "image_prompt": "Cartoon engineer sweating nervously as an angry cartoon doctor points at a warning sign over a laptop, a tiny lawyer fuming in the corner, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon hospital chatbot robot sitting in the engineer's office chair holding his resume, while the engineer shrugs deadpan with a coffee, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "ass",
+          "bullshit",
+          "crap",
+          "fucking",
+          "open",
+          "done"
+        ],
+        "hot_words": [
+          "MedGemma",
+          "open",
+          "Hugging",
+          "tool",
+          "calling",
+          "healthtech",
+          "niche",
+          "research"
+        ],
+        "description": "Google released MedGemma 2, an open-weight medical AI model with native tool calling, available on Hugging Face and Ollama. Here's what tool calling means and healthtech project ideas for your portfolio. It's a research and developer tool, not a clinical one.",
+        "hashtags": [
+          "#shorts",
+          "#MedGemma",
+          "#AI",
+          "#HealthTech",
+          "#IndianDevelopers",
+          "#Coding"
+        ],
+        "caption": "Google's MedGemma 2 is open, so go build something that isn't a to-do app. Research tool, not a doctor. #MedGemma #AI #HealthTech #Developers #India",
+        "sources": [
+          {
+            "title": "Introducing MedGemma 2 (Google Research)",
+            "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+          },
+          {
+            "title": "Introducing MedGemma 2 (Google Blog)",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          },
+          {
+            "title": "Google introduces MedGemma 2 with native medical tool calling and offline support (Fone Arena)",
+            "url": "https://www.fonearena.com/blog/?p=498043"
+          },
+          {
+            "title": "Google MedGemma 2 Adds Tool Calling for Health AI Developers (eWeek)",
+            "url": "https://www.eweek.com/news/google-medgemma-2-medical-tool-calling/"
+          }
+        ],
+        "fact_check": [
+          "MedGemma 2 is an open model launched by Google in early December 2026 -> Google Research blog, Google Blog",
+          "It has native tool calling that combines reasoning with structured function calls, so apps can call tools such as FHIR queries or clinical calculators -> Google Research blog, eWeek",
+          "It is available on Hugging Face, Ollama, llama.cpp, MLX, Unsloth and LiteRT-LM -> Google Blog, Fone Arena",
+          "It is a developer and research tool; Google's announcement doesn't report a prospective clinical trial showing its tool-calling workflows are safe for patient care -> eWeek",
+          "The Hugging Face license terms were not stated in the sources. I said 'open weights' and not 'free' or 'open source', and viewers should check the model card -> search results",
+          "Claims about India's healthtech being a growing niche are opinion and were not verified against a source"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 89,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
