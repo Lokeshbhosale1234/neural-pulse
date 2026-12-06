@@ -8283,6 +8283,140 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1a0be3ee",
+      "created_at": "2026-12-06T10:23:38+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Silent tech layoffs in India fall sharply in 2026, TeamLease finds: what it means for your first job hunt",
+        "category": "jobs_careers",
+        "angle": "Hidden or silent layoffs (forced resignations, quiet exits) are dropping in India's IT sector, and overall layoffs in India are lower than in the US. Tell freshers what that means for job security, and what to check when you evaluate an offer: the company's attrition and layoff history, and the skills that keep you employable. Give 3 concrete steps. Frame it as cautious good news, not a guarantee.",
+        "why_now": "The TeamLease finding and the Economic Times 'fewer layoffs in India' story were both published in the last 48 hours. They give a more balanced picture against the usual layoff headlines, and our recent coverage has been mostly about layoffs and hiring slowdowns.",
+        "search_queries": [
+          "TeamLease silent layoffs India 2026 report",
+          "tech layoffs India 2026 fewer than global Economic Times",
+          "TeamLease Digital employment outlook IT hiring freshers"
+        ],
+        "source_titles": [
+          "Silent tech layoffs in India fall sharply in 2026, TeamLease finds - Industry Odisha",
+          "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on - The Economic Times"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWhjLUlhdVc5dXRscnJnSUQ4YzdhSHZ1dkFRZlg5djdHQ0puNFJ6dUxjNkdReENSUHJIU2MzcVhtYXpSaDAyQnpxd0pnWGN3TEc0NllDNm5GdDRDM2wzdFdnQTEyOEthSlU4RFpJQXJHQkI2TWpBUGtvRjhNanI1ZWR5dTdBU19aQmhIMHgxUFpTQVpfUmM4c1JaWE00UGNPLW53a2xGR2pCVEk?oc=5",
+          "https://news.google.com/rss/articles/CBMipgJBVV95cUxNeGZ6QVJtVm41NjNaVnhtdV9XdEN6WVNxOXFBOEg4Yk53RV9sRzNjUTVqel9BQWpQSHQ5ZkFGTktMTWxwNmRvdmpWSHhtS19mOTN4aUNQcmtqR3VaanZQdmptcG4xV3FQUllBU19IMlFLZ0RiWThUMUNuV1E2Ujk0ZXdVNWNfSzROcE1Pb0pFLUNnRG5oTTYtN0gxR1lYT1Z1RndvVl8xYkZLcEJNdTduLVVoQXI0TUhISzNXczN0SUZjZmk1VFZxeU9pTGtpVmhBaVVjci1fRDI0VEZnSzZDaThTZHU3cVdld3FQa25ZRnhnWnpxUUtzcVpuaV9SYkN3VjZiRDM4dFZQYmxLRUNGc25wb0ttSnROdXh5SFpTZXlMQVJrNlHSAasCQVVfeXFMTWNuXzhRSXlCazBQdFdEUVozcEhJY2szUFIzY0R2MXBpTmQzTmd1NEJhcEJUbmNQajluMG5POHRUYnNGTEhzOE9tMG1VRzJyMDhQVmhWQUxVSUo4V2NwYXBrUFp3dWRCd0huZHNOeURncnpkbFUzOWwtQ21fLUdNcTUxaEJ6WnNPNjQxX3FoR1JsaGZ0YTVpSjA3QzFoeXJpVzA2Z3UtaHpCQUJLOVM5UFl2ZGlnTWZCMEFpbkdFMnlvVU5UTlRuYWtXbGNCeF9yeEJXSDIyVHd4bUNoaHRPZHIwOXVwLW1YTHpNSERCZ2hKQzRaTnNNNXU1dVU5VU4yMHRDUWpKWVJpdUdWMkl5cVlaa2pYTVl5VHl2blhPU1hpMGpUc2k1allBV0U?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Silent layoffs just crashed in India. Should you relax?",
+        "hook_type": "question",
+        "script": "Top three things to check before accepting your first tech offer, now that silent layoffs are dropping. Good news first. TeamLease says silent layoffs in Indian tech fell from about fifty-five thousand to fifteen thousand. Still not a guarantee, so calm your ass down. Number three: layoff history. Google the company plus layoffs. About forty thousand techies still lost jobs this year, so yes, it's still bullshit. Number two: attrition. Ask how many people quit. If everyone's leaving, that office is hell with free chai. And number one: skills. Your crap college syllabus won't save you. Learn something AI can't replace, or you're fucked, damn it. Follow Neural Pulse, before HR invites you to a quick sync.",
+        "card": {
+          "top": "TOP 3 CHECKS",
+          "mid": "BEFORE YOUR FIRST OFFER",
+          "big": "SILENT LAYOFFS DROP"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer in a lanyard holding a shiny offer letter, relieved but suspicious, in a gloomy office cubicle, cartoon style, no text or logos"
+          },
+          {
+            "start": "Good news first",
+            "label": "",
+            "image_prompt": "Cartoon bar chart with a giant tall bar shrinking into a tiny bar while a cartoon engineer cautiously gives a thumbs up with one eye twitching, no text or logos"
+          },
+          {
+            "start": "Number three: layoff",
+            "label": "#3",
+            "image_prompt": "Cartoon engineer detective with a magnifying glass inspecting a company building that has a long trail of cardboard boxes and sad employees leaving, no text or logos"
+          },
+          {
+            "start": "Number two: attrition",
+            "label": "#2",
+            "image_prompt": "Cartoon office with a revolving door spinning wildly as employees run out with laptops, a lonely chai stall in the corner, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer lifting a glowing toolbox of skills while a menacing friendly robot looks over their shoulder, college textbooks on fire in the background, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon HR person with a creepy big smile holding a calendar invite on a tablet while the engineer slowly backs away in panic, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "bullshit",
+          "hell",
+          "crap",
+          "fucked",
+          "damn",
+          "fifteen"
+        ],
+        "hot_words": [
+          "silent",
+          "layoffs",
+          "TeamLease",
+          "fifteen",
+          "guarantee",
+          "attrition",
+          "skills",
+          "forty"
+        ],
+        "description": "TeamLease says silent tech layoffs in India fell sharply in 2026, from about 55,000 to about 15,000. It's cautious good news, not a guarantee. Here are three checks for your first job offer: layoff history, attrition, and skills.",
+        "hashtags": [
+          "#shorts",
+          "#techlayoffs",
+          "#indiatech",
+          "#freshers",
+          "#softwareengineer",
+          "#careeradvice"
+        ],
+        "caption": "Silent layoffs in Indian tech are down sharply, but job security is still no guarantee. Check these three things before you sign. #techlayoffs #freshers #indiatech #neuralpulse",
+        "sources": [
+          {
+            "title": "Tech Layoffs in India Fall to 40,000 in 2026 as Silent Cuts Drop Sharply: TeamLease Study",
+            "url": "https://authenticpress.news/tech-layoffs-in-india-fall-to-40000-in-2026-as-silent-cuts-drop-sharply-teamlease-study/"
+          },
+          {
+            "title": "India's silent tech layoffs drop sharply in 2026",
+            "url": "https://www.newsminimalist.com/articles/indias-silent-tech-layoffs-drop-sharply-in-2026-86d6b6e4"
+          },
+          {
+            "title": "Tech layoffs 2026: Companies fired less in India this year",
+            "url": "https://thereader.ai/news/technology/tech-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-6b13535a1a7b34ff1f437587"
+          }
+        ],
+        "fact_check": [
+          "Silent (undisclosed) tech layoffs in India fell to about 15,000 in 2026 from about 55,000 in 2025 -> TeamLease study via Authentic Press News",
+          "About 40,000 tech professionals lost jobs in the first 11 months of 2026, down from about 70,000 a year earlier -> TeamLease study via Authentic Press News",
+          "Firms are moving away from PIPs and forced resignations toward formal severance (Neeti Sharma, TeamLease Digital) -> Authentic Press News",
+          "NOT VERIFIED: a direct India vs US layoff comparison. The script leaves it out. Layoffs.fyi data in search results showed India at about 7% of global layoffs and the US at about 71%, but that is a tracker, not a TeamLease finding.",
+          "I did not find the original TeamLease report, only secondary coverage. Check the figures against the primary report before publishing."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 79,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
