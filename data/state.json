@@ -8705,7 +8705,7 @@
     {
       "id": "53fcf6cb",
       "created_at": "2026-12-06T10:59:56+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Google launches MedGemma 2: an open medical AI model with native tool calling",
         "category": "ai_tools",
@@ -8829,7 +8829,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 89,
-      "publish_after": null,
+      "publish_after": "2026-12-08T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
