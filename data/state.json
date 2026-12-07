@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 154004504,
+  "telegram_offset": 154004523,
   "videos": [
     {
       "id": "604077fe",
@@ -11377,7 +11377,7 @@
     {
       "id": "37a273c2",
       "created_at": "2026-12-07T10:19:15+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Microsoft's 60,000-employee exit offer: who is eligible and what it means for India's tech jobs",
         "category": "jobs_careers",
@@ -11501,7 +11501,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 108,
-      "publish_after": null,
+      "publish_after": "2026-12-09T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
