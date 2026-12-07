@@ -11373,6 +11373,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "37a273c2",
+      "created_at": "2026-12-07T10:19:15+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Microsoft's 60,000-employee exit offer: who is eligible and what it means for India's tech jobs",
+        "category": "jobs_careers",
+        "angle": "Explain who the offer targets, what it signals about Big Tech headcount planning, and what freshers and early-career devs in India should do: build AI-adjacent skills, stay flexible on location, and watch for openings left by exits.",
+        "why_now": "News9 and other outlets are covering the offer right now. It is a concrete, large-number story that has not been covered on the channel yet, unlike the many layoff and Narayana Murthy items already used.",
+        "search_queries": [
+          "Microsoft 60,000 employee exit offer voluntary",
+          "Microsoft voluntary separation offer India employees eligibility",
+          "Microsoft buyout offer December 2026 AI restructuring"
+        ],
+        "source_titles": [
+          "Microsoft's 60,000 Employee Exit Offer | Who Will Leave & What It Means for India? | News9"
+        ],
+        "source_links": [
+          "https://youtube.com/watch?v=XJB31GS3rpA"
+        ]
+      },
+      "script": {
+        "title": "Microsoft Wants 60,000 People To Quit. Are You Next?",
+        "hook_type": "question",
+        "script": "Top three things about Microsoft's sixty thousand person exit offer. Number three: it's voluntary. About a quarter of the company can take a package and leave. A damn polite door, with HR holding it open. Number two: eligibility. Level seventy and below, in selected teams across the US, Canada, the UK and India. Microsoft hasn't listed the teams. Total bullshit mystery box. And number one: the signal. Microsoft is pouring billions into AI data centres while trimming headcount. Not broke, just pissed about paying for both. Fucking efficient. Freshers: build AI skills, stay flexible on location, and watch the seats exits leave open. Follow Neural Pulse, before HR invites your ass to a quick chat.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "MICROSOFT'S 60,000 EXIT OFFER",
+          "big": "EXPLAINED"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer with coffee mug staring at a giant glowing office tower with a huge door marked EXIT, sixty tiny employees queuing, flat comedic cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: it's",
+            "label": "#3",
+            "image_prompt": "Cartoon HR person in a suit politely holding open a big door with a fake smile, a crowd of cartoon office workers looking confused, one quarter of the crowd highlighted, no text or logos"
+          },
+          {
+            "start": "Number two: eligibility.",
+            "label": "#2",
+            "image_prompt": "Cartoon mystery box with a question mark aura sitting on a desk, office workers on a level ladder peeking at it, world map with four countries glowing, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon giant AI data centre with money pouring in like a waterfall while a tiny stack of office chairs is carried out the back, angry cartoon accountant sweating, no text or logos"
+          },
+          {
+            "start": "Freshers: build AI",
+            "label": "",
+            "image_prompt": "Cartoon young Indian graduate with backpack and laptop climbing into an empty office chair, glowing AI brain icon above, packed suitcase beside, hopeful comedic style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon exhausted engineer pointing at the viewer while a calendar invite envelope with a sinister smile floats behind, office at dusk, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "bullshit",
+          "pissed",
+          "Fucking",
+          "ass",
+          "sixty",
+          "voluntary"
+        ],
+        "hot_words": [
+          "sixty",
+          "voluntary",
+          "quarter",
+          "seventy",
+          "India",
+          "billions",
+          "AI",
+          "location"
+        ],
+        "description": "Microsoft has opened a voluntary exit offer to about 60,000 employees in the US, Canada, the UK and India. Here's who is eligible, what it signals about Big Tech headcount, and what freshers and early-career devs in India should do next.",
+        "hashtags": [
+          "#shorts",
+          "#microsoft",
+          "#techjobs",
+          "#indiatech",
+          "#freshers",
+          "#ai"
+        ],
+        "caption": "Microsoft's 60,000-person exit offer, explained without the corporate bullshit. Freshers, save this. #microsoft #techjobs #indiatech #freshers #ai",
+        "sources": [
+          {
+            "title": "GeekWire: Microsoft makes new voluntary exit offer",
+            "url": "https://www.geekwire.com/2026/microsoft-makes-new-voluntary-exit-offer-to-more-than-a-quarter-of-its-workforce-including-some-execs/"
+          },
+          {
+            "title": "The Register: Microsoft offers parachutes to 60K employees",
+            "url": "https://theregister.com/cxo/2026/10/26/microsoft-offers-parachutes-to-60k-employees-if-they-jump-by-the-end-of-the-year/5305538"
+          },
+          {
+            "title": "YourStory: Microsoft announces voluntary exit offer for employees in India, 3 other countries",
+            "url": "https://yourstory.com/2026/10/microsoft-voluntary-exit-offer-employees-india-3-other-countries"
+          },
+          {
+            "title": "Fortune: Microsoft offers buyouts to nearly 30% of workforce",
+            "url": "https://fortune.com/2026/10/26/microsoft-offers-buyouts-to-nearly-30-of-workforce-in-ongoing-ai-shift/"
+          }
+        ],
+        "fact_check": [
+          "Offer open to about 60,000 employees, roughly a quarter of the workforce (eligibility, not expected departures) -> GeekWire, The Register, Windows Central",
+          "Eligible: level 70 and below, in participating teams in the US, Canada, the UK and India -> YourStory, People Matters, ThePrint",
+          "Microsoft hasn't published the list of participating teams -> search summary of The Register/GeekWire coverage",
+          "Voluntary: employees can decline and stay -> The Register",
+          "Tied to cost trimming while investing billions in AI data centres -> Fortune, TechSpot coverage (Microsoft has not explicitly linked it to specific AI projects, so the script says only 'pouring billions into AI data centres while trimming headcount')",
+          "Caveat: the India-specific deadline (reported as December 1 by PTI) may have already passed as of Dec 7, so the script avoids the deadline. India workforce (~23,000) is secondary reporting and is not used."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 108,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
