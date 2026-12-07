@@ -11514,7 +11514,7 @@
     {
       "id": "340ad403",
       "created_at": "2026-12-07T10:30:16+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Satya Nadella: AI's economic value matters more than model intelligence. What developers should build",
         "category": "ai_tools",
@@ -11639,11 +11639,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "ai_tools"
       },
       "telegram_message_id": 110,
-      "publish_after": null,
+      "publish_after": "2026-12-09T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
