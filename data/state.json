@@ -11510,6 +11510,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "340ad403",
+      "created_at": "2026-12-07T10:30:16+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Satya Nadella: AI's economic value matters more than model intelligence. What developers should build",
+        "category": "ai_tools",
+        "angle": "Move from benchmark-chasing to shipping useful products. Show students how to turn AI skills into portfolio projects that solve real business problems, such as workflow automation, domain-specific agents, and measurable ROI.",
+        "why_now": "Nadella's comments are fresh, and they connect with the trend of firms hiring forward-deployed engineers over PMs (Serval, Milliman). This gives a practical career takeaway beyond the news itself.",
+        "search_queries": [
+          "Satya Nadella AI economic value more than model intelligence",
+          "forward deployed engineer role India hiring 2026",
+          "Nadella AI diffusion GDP impact remarks"
+        ],
+        "source_titles": [
+          "Satya Nadella Says AI's Economic Value Matters More Than Model Intelligence - Analytics India Magazine",
+          "Serval has never hired a PM: inside its forward deployed engineering model - Dealroom"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVdwdG43WFBaZkU5YjZlN0FJdHl0Z2Z0M2w0ZWZsMGtaY2lPZUROOVIwLXFKYUh2R09IaGl1Z2RaTEYzcVhZeVA3T1BnVU1TYWh5YW9VZGJjUmtRVThyNmZiZUpOZEFqTEt0T1kwenI3RGRabVRVNFJhc2xoR1BpSGw0Q3RDd0huRUxBY0ZwYTNiUC1sQjNIVGZ3YS01SUFyX1ZSZ1JOQVk2eG8?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Nadella Says Stop Chasing Benchmarks. Build This Instead",
+        "hook_type": "news_flash",
+        "script": "Top three ways to stop chasing benchmarks like an idiot. Satya Nadella called AGI milestone claims nonsensical benchmark hacking. He says the real benchmark is world GDP growing ten percent. Your leaderboard score? Means jack shit. Number three: automate one boring workflow. At Davos, Nadella warned AI must deliver real impact, or it loses social permission to burn electricity. Your chatbot wrapper is just burning electricity for crap. Number two: build a domain-specific agent. Clinics, accountants, logistics. Learn one boring industry's pain. Another generic PDF chatbot is damn useless. Hell, I built it twice. And number one: measure the ROI. Write it in your README: saved ten hours a week, cut errors by forty percent. Recruiters read numbers, not vibes. Without numbers, your project is a fucking hobby. Pissed off yet? Good. Go ship something. Follow Neural Pulse, before your CEO calls your side project an AI strategy.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO STOP CHASING BENCHMARKS",
+          "big": "SHIP STUFF"
+        },
+        "beats": [
+          {
+            "start": "Top three ways",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer at a messy desk staring at a giant glowing leaderboard trophy that is cracking, chai cup in hand, office at night, cartoon style, no text"
+          },
+          {
+            "start": "Number three: automate",
+            "label": "#3",
+            "image_prompt": "Cartoon robot arm happily stamping a mountain of paper invoices in a small Indian shop while the shopkeeper sips chai, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: build",
+            "label": "#2",
+            "image_prompt": "Cartoon AI agent wearing a tiny doctor's coat and an accountant's calculator tie, standing in a busy Indian clinic and logistics warehouse mashup, funny, no text"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon laptop screen showing a giant green upward arrow and a clock with hours being saved, a smug student pointing at it, a recruiter nodding impressed, no text"
+          },
+          {
+            "start": "Pissed off yet?",
+            "label": "",
+            "image_prompt": "Cartoon engineer cracking knuckles with fiery determination, shipping a rocket made of laptops off a launch pad, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon CEO in a suit proudly presenting a wobbly side-project on a stage labeled with a blank board while the tired engineer facepalms, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "crap",
+          "damn",
+          "Hell",
+          "fucking",
+          "Pissed",
+          "hobby",
+          "idiot"
+        ],
+        "hot_words": [
+          "Nadella",
+          "benchmark",
+          "GDP",
+          "workflow",
+          "agent",
+          "ROI",
+          "numbers",
+          "ship"
+        ],
+        "description": "Satya Nadella has called AGI milestone claims 'nonsensical benchmark hacking' and says the real measure of AI is economic growth. Here are three ways students in India can turn AI skills into portfolio projects: workflow automation, domain-specific agents, and measurable ROI.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#SatyaNadella",
+          "#IndianDevs",
+          "#Portfolio",
+          "#NeuralPulse"
+        ],
+        "caption": "Nadella says the real AI benchmark is GDP, not leaderboards. Build something that saves real time and money. #AI #IndianDevs #Portfolio #NeuralPulse",
+        "sources": [
+          {
+            "title": "ITPro: Nadella on AI, Excel and GDP",
+            "url": "https://www.itpro.com/uk/technology/artificial-intelligence/satya-nadella-microsoft-excel-ai"
+          },
+          {
+            "title": "TechRadar: Nadella says AI is yet to have its Excel moment",
+            "url": "https://www.techradar.com/pro/satya-nadella-says-ai-is-yet-to-have-its-excel-moment"
+          },
+          {
+            "title": "PC Gamer: Nadella warns AI could lose social permission to burn electricity",
+            "url": "https://www.pcgamer.com/uk/software/ai/microsoft-ceo-warns-that-we-must-do-something-useful-with-ai-or-theyll-lose-social-permission-to-burn-electricity-on-it/"
+          },
+          {
+            "title": "The News: Microsoft CEO says AI must deliver real world impact",
+            "url": "https://www.thenews.com.pk/latest/1389139-microsoft-ceo-says-ai-must-deliver-real-world-impact-to-survive"
+          },
+          {
+            "title": "Analytics India Magazine: True AGI means 10% economic growth",
+            "url": "https://analyticsindiamag.com/ai-news-updates/true-agi-means-10-economic-growth-says-satya-nadella/"
+          }
+        ],
+        "fact_check": [
+          "Nadella called self-declared AGI milestones 'nonsensical benchmark hacking' (Dwarkesh Patel podcast, 2025) -> ITPro, TechRadar",
+          "Nadella said the real benchmark is world GDP growing at 10% -> Analytics India Magazine, Benzinga",
+          "At Davos 2026 he said AI must deliver real impact or lose social permission to burn electricity -> PC Gamer, The News",
+          "Outlets paraphrase his remarks, so exact wording may differ; the script paraphrases rather than quoting, except for 'nonsensical benchmark hacking'",
+          "The README numbers (ten hours, forty percent) are illustrative examples, not facts about any study"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 110,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
