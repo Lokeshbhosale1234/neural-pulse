@@ -10407,6 +10407,151 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ffa57cb8",
+      "created_at": "2026-12-07T01:41:40+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "NSA reportedly weighing restrictions on AI-powered cryptography work: what it means for security and dev students",
+        "category": "big_tech",
+        "angle": "Explain in plain terms why AI-assisted cryptanalysis is worrying governments. Cover the recent Bitcoin and encryption scare and the OpenAI and Anthropic joint statement. Give a takeaway for students: cryptography and security skills are in demand, and post-quantum and AI-security careers are growing. Stay factual and avoid rumour. Only state what Reuters and the joint statement confirm.",
+        "why_now": "Reuters published an exclusive and it hit 93 points on Hacker News. It comes alongside the OpenAI and Anthropic joint statement and market reactions, so it is the biggest tech story of the week outside jobs. Our earlier video covered the joint warning, so this one should focus on the NSA angle and the career takeaway, not repeat that story.",
+        "search_queries": [
+          "Reuters NSA weighing restrictions AI-powered cryptography work",
+          "OpenAI Anthropic joint statement advances in cryptography",
+          "Bitcoin AI encryption threat reassurance Bloomberg"
+        ],
+        "source_titles": [
+          "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+          "NSA weighing restrictions on AI-powered cryptography work (93 pts)",
+          "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Why the NSA is sweating over AI and encryption",
+        "hook_type": "shock_stat",
+        "script": "Top three reasons governments are sweating over AI and encryption. Number three: the NSA urged faster post-quantum upgrades after AI companies privately shared discoveries. Our locks are old as shit. Number two: Anthropic says its lattice papers have no real-world impact today. Agencies say no immediate threat. Bitcoin panicked anyway. Damn. And number one: Amazon, Google, Microsoft, OpenAI and Anthropic backed NIST's post-quantum standards together. Rivals agreeing is fucking terrifying. One report says the NSA wants limits on AI crypto work. Unconfirmed. Don't repost that crap. Cryptography and AI security skills are in demand. Learn them, or enjoy bullshit CSS bugs. Follow Neural Pulse, before AI cracks my password. Hell, it's password123.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "GOVERNMENTS ARE SWEATING OVER",
+          "big": "AI + ENCRYPTION"
+        },
+        "beats": [
+          {
+            "start": "Top three reasons",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk, sweating government officials in suits behind him staring at a giant cracked padlock on a monitor, no text"
+          },
+          {
+            "start": "Number three: the NSA",
+            "label": "#3",
+            "image_prompt": "Cartoon rusty ancient padlock with cobwebs on a vault door while a stern spy-agency agent in sunglasses points at it, no text"
+          },
+          {
+            "start": "Number two: Anthropic says",
+            "label": "#2",
+            "image_prompt": "Cartoon robot scribbling giant math lattice diagrams on a chalkboard while a golden coin character panics and runs away, no text"
+          },
+          {
+            "start": "And number one: Amazon,",
+            "label": "#1",
+            "image_prompt": "Cartoon big tech mascots in suits, rivals who usually fight, shaking hands over a shiny new quantum-proof shield, shocked faces, no text"
+          },
+          {
+            "start": "One report says the",
+            "label": "",
+            "image_prompt": "Cartoon rumour mill: a phone with a question-mark cloud, a hand hovering over a share button with a red warning light, no text"
+          },
+          {
+            "start": "Cryptography and AI security",
+            "label": "",
+            "image_prompt": "Cartoon college student in India hostel room happily learning security on a laptop, glowing shield icon above, job offers floating as paper planes, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer facing a laptop where a smug robot hacker cracks a sticky-note password, deadpan face, no text"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "Damn",
+          "fucking",
+          "crap",
+          "bullshit",
+          "Hell",
+          "terrifying"
+        ],
+        "hot_words": [
+          "NSA",
+          "post-quantum",
+          "Anthropic",
+          "Bitcoin",
+          "NIST",
+          "Unconfirmed",
+          "cryptography",
+          "demand"
+        ],
+        "description": "The NSA urged faster post-quantum upgrades after AI labs shared cryptography findings, and big tech backed NIST standards in a joint statement. Officials say there's no immediate, widespread threat, but the career signal is clear: cryptography and AI security skills matter.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#AI",
+          "#cryptography",
+          "#bitcoin",
+          "#techcareers"
+        ],
+        "caption": "The NSA, AI labs and big tech all want better encryption. Learn crypto and AI security, it's where the jobs are. #cybersecurity #AI #cryptography #shorts",
+        "sources": [
+          {
+            "title": "OpenAI: Joint statement on post-quantum cryptography",
+            "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+          },
+          {
+            "title": "Axios: NSA urges immediate shift to safer, new encryption",
+            "url": "https://axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
+          },
+          {
+            "title": "CSO Online: NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+            "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+          },
+          {
+            "title": "Cybernews: NSA asked OpenAI and Anthropic to pause encryption-risk research (reported, unconfirmed)",
+            "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
+          }
+        ],
+        "fact_check": [
+          "NSA urged faster post-quantum upgrades, saying AI companies privately shared discoveries -> Axios / CSO Online (NSA statement, Dec 2, 2026)",
+          "NSA, CISA and the White House cyber office said the advances do not pose an immediate and widespread threat -> CSO Online / Dark Reading coverage",
+          "Anthropic published lattice cryptography papers and said they have no real-world consequences for today's systems -> search coverage of Anthropic's release",
+          "Joint statement from big tech backs NIST post-quantum standards and a faster transition -> OpenAI joint statement page (signers listed: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle; script names five)",
+          "NSA asking AI labs to pause or restrict crypto work was reported by the NYT and not confirmed by the NSA or the companies -> Cybernews. I could not retrieve the Reuters article itself, so Reuters-specific details are unverified.",
+          "Bitcoin worry and reassurance: no public demonstration that AI breaks Bitcoin's cryptography -> Decrypt / CryptoSlate coverage. The script only says Bitcoin 'panicked', which is opinion."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "21:00",
+        "category": "big_tech"
+      },
+      "telegram_message_id": 97,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
