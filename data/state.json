@@ -10269,7 +10269,7 @@
     {
       "id": "44324f3f",
       "created_at": "2026-12-07T01:31:54+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "AI blamed for ~21,000 US job cuts in November, and layoffs are spreading beyond tech",
         "category": "jobs_careers",
@@ -10394,11 +10394,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 95,
-      "publish_after": null,
+      "publish_after": "2026-12-08T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -10411,7 +10411,7 @@
     {
       "id": "ffa57cb8",
       "created_at": "2026-12-07T01:41:40+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "NSA reportedly weighing restrictions on AI-powered cryptography work: what it means for security and dev students",
         "category": "big_tech",
@@ -10543,7 +10543,7 @@
         "category": "big_tech"
       },
       "telegram_message_id": 97,
-      "publish_after": null,
+      "publish_after": "2026-12-08T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
