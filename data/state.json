@@ -10265,6 +10265,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "44324f3f",
+      "created_at": "2026-12-07T01:31:54+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI blamed for ~21,000 US job cuts in November, and layoffs are spreading beyond tech",
+        "category": "jobs_careers",
+        "angle": "Reported figures say US firms cut 75,321 jobs in November and about 28% were tied to AI. Explain what that means for Indian freshers. Roles that are exposed are routine support and grunt work. Roles that are safer or growing are AI, data, and forward-deployed engineering. End with 2-3 skills to build now.",
+        "why_now": "The November layoff report came out this week. Several outlets, including Times of India, NewsNation and FlipItMoney, are covering it, and the Times of India piece is framed around Indian students.",
+        "search_queries": [
+          "Challenger November 2026 job cuts AI 20,992",
+          "US firms cut 75,321 jobs November AI-linked",
+          "AI layoffs November 2026 impact Indian students"
+        ],
+        "source_titles": [
+          "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students purs - The Times of India",
+          "US firms cut 75,321 jobs in November; 28% AI-linked layoffs surge 17-fold - FlipItMoney",
+          "AI blamed for nearly 21,000 job cuts in November - NewsNation"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJPVjR5WU5wNTgzZ2VTelRuRFl1YmMyZnlUbV8yTWtMUWRHcHF3TWpkVUV6RkpyZTJ4VHY2cnZmX0ljbHVRdTA4dEl6bTB6Xzh3YktzcHh4LXNneldrZS1WNGlmcUx2U1dleF93V1dmOHBGeFpURnAxZTZZV2ZtZE9CNHJkNmNGT3V4M2owdWZPcXYzOGYxd1RUTTUyZw?oc=5",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGxqMGdNX29DTzUtNWp2b0ZYSG5tcDJaa2RDcEs3eVhZSFh6ZWJSLVZuTXFRVlc4TXpabmRqeVQxSkNSUlk5V0hUMUdPbmRER3R6Ung4aTc1X3dGc0p1VjFXWFhzR2hBMEc4YmtyRU8zaUZfaVVMa2E0REN5d0tQQTBJLWl0MDc1bEHSAY8BQVVfeXFMT1hhOUJ0RVNtR1gzY2hXYUJlRm82SDZGWXoxc21YN25iOHlRQUJWbjFMQ2VObjdFN1A1Q0h3cEpNcGcwdDZKelROcFlxRDk1QVB0ODFmdHdKdUlaOWJRa1hHb2VKdjNQb3ZaU3IzUzd0ck9QQ05OcnlsRm13WS01eGRrWHdOVjBPaDNuOWk4ZTQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI Just Got Blamed For 21,000 Job Cuts In One Month",
+        "hook_type": "contrarian",
+        "script": "Top three reasons AI layoffs should scare your fresher ass. Number three: US firms announced seventy-five thousand job cuts in November. About twenty-eight percent, nearly twenty-one thousand, were blamed on AI. Damn. And your resume still says \"passionate learner.\" Number two: it's spreading beyond tech. Most of those AI-linked cuts came from non-tech companies. Routine support and grunt work are first in line. If your job is typing \"kindly revert,\" you're fucked. Also, the tracker counts AI if the company merely mentions it. So some bosses are blaming a chatbot for their own crap decisions. And number one: safer bets are AI, data, and forward-deployed engineering. That's a fancy name for the engineer who sits with the customer and fixes their shit. Build three skills now. Python with SQL. Projects using LLM APIs. And explaining your work like a human. Not another certificate, hell no. Follow Neural Pulse, before HR renames your job \"legacy workflow.\"",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "AI LAYOFFS SHOULD SCARE",
+          "big": "FRESHERS"
+        },
+        "beats": [
+          {
+            "start": "Top three reasons",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer with dark circles staring at a giant glowing red robot looming over a small office, cartoon style, dramatic and funny, no text or logos"
+          },
+          {
+            "start": "Number three: US firms",
+            "label": "#3",
+            "image_prompt": "Cartoon office floor where a conveyor belt drops cardboard boxes of desk belongings out the door, a cheerful robot waves from a desk, a pie chart shaped like a pizza with about a quarter slice glowing red, no text or logos"
+          },
+          {
+            "start": "Number two: it's spreading",
+            "label": "#2",
+            "image_prompt": "Cartoon call-centre and insurance-office workers with headsets watching a smiling robot take over their desks, an exhausted cartoon engineer shrugging in the corner, no text or logos"
+          },
+          {
+            "start": "Also, the tracker counts",
+            "label": "",
+            "image_prompt": "Cartoon sweating boss in a suit pointing at a innocent little chatbot while a pile of burning spreadsheets sits behind him, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one: safer",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer sitting next to a stressed client in a messy server room, fixing tangled cables with a laptop, glowing brain and database icons floating above, no text or logos"
+          },
+          {
+            "start": "Build three skills now.",
+            "label": "",
+            "image_prompt": "Cartoon college student at a laptop with three glowing floating icons: a snake, a database cylinder and a speech bubble, confident grin, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR manager with a stamp rubber-stamping a dusty old computer as obsolete while a tired engineer facepalms, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Damn",
+          "fucked",
+          "crap",
+          "shit",
+          "hell",
+          "twenty-eight"
+        ],
+        "hot_words": [
+          "seventy-five",
+          "twenty-eight",
+          "AI",
+          "non-tech",
+          "grunt",
+          "forward-deployed",
+          "Python",
+          "SQL",
+          "LLM"
+        ],
+        "description": "US employers announced 75,321 job cuts in November, and about 28% were attributed to AI, per the Challenger report. Here's what it means for Indian freshers: what's exposed, what's safer, and the three skills to build now.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#layoffs",
+          "#techjobs",
+          "#freshers",
+          "#india"
+        ],
+        "caption": "AI got blamed for about 28% of US job cuts in November. Freshers, time to build skills, not certificates. #AI #layoffs #freshers #techjobs #india",
+        "sources": [
+          {
+            "title": "US employers' job cut plans jump from 43,994 to 75,321 in November",
+            "url": "https://stockanalysis.com/news/us-job-cuts-november-2026/"
+          },
+          {
+            "title": "AI Blamed for 20,992 US Job Cuts in November, 28% of Total",
+            "url": "https://fourweekmba.com/ai-blamed-for-20992-us-job-cuts-in-november-28-of-total/"
+          },
+          {
+            "title": "CFO Dive: AI-related job cuts resurge in November layoffs",
+            "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+          }
+        ],
+        "fact_check": [
+          "US employers announced 75,321 job cuts in November -> Challenger report via stockanalysis.com / TheStreet",
+          "AI cited for 20,992 cuts, about 28% of the total -> fourweekmba.com, CFO Dive",
+          "Companies citing AI were mostly outside tech -> Challenger commentary via search summary (CFO Dive)",
+          "Challenger counts AI whenever it is mentioned by the company -> Challenger statement quoted in coverage",
+          "Which roles are exposed or safer, and the skills advice -> opinion, not a sourced fact. The first two script facts verified in two separate searches; the 'mostly outside tech' and 'counts if mentioned' lines come from search summaries, so check them against the CFO Dive article before posting."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 95,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
