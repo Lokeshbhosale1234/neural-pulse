@@ -14111,6 +14111,135 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "e94023c8",
+      "created_at": "2026-12-08T12:19:59+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
+        "category": "india_tech",
+        "angle": "Global Capability Centres (GCCs) are where entry-level hiring is growing. Students can target GCC roles at banks and financial firms. Build skills in data, cloud, cybersecurity and AI, and look beyond service companies when applying. Check the 2,700 figure and the cities involved before posting.",
+        "why_now": "The news is recent. It balances the layoff headlines with concrete hiring numbers, and it ties into the Silicon Valley demand for a different kind of India workforce.",
+        "search_queries": [
+          "US financial firms 2,700 jobs India GCC",
+          "GCC hiring India freshers 2026 banking finance",
+          "Silicon Valley different India workforce IT jobs changing"
+        ],
+        "source_titles": [
+          "US financial firms to add 2,700 jobs in India as GCC expansion picks up - HR Katha",
+          "Silicon Valley wants a different India workforce, and IT jobs are changing - India Today"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZENfYkJhT0ZBZmlWREh4MkFrOTI3UV85d01Gdm5QM2pKLWZicm9uV3RIaWpJazF4MFhKTFVmRkZDMXgwZnpsQ1I5ZVRGQVhKbWxGbWxCZi1Wa3pTTEZmVmFheHVOUlBVUlM4RjN4S1JjbW9jM1E0aGpaTXc4NXlwaUFqbkRBYlZiQ1dqXzJOeDNpWEpkTVdnanh4WE00TXF6STEyUXlZQUlnNlE?oc=5",
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0FSNkxMQU80SHp4ODN0QlNpbXlCazNWWHd0bnp2d1ZIdlFqZlNVYmVuSENiaXlaM3UzSy02eUxyT3hka25OZ3pUeUI4Q2gxMkxZTmtsYm9HTTIxZC1rU0ZxRy02UTNFZjZMZWdmZ2lnRVI4MGVlUjNPdE1jUzk5VUExWEc1RTd0NDhEV0l6UlVxUE5fazVBUUhleHZEdzN6cl9aTkc0bVhVUDJEakkwTHhVTWlGc0VwNlk3VU1ZWW1mcmhIaGRhR2p3RGxLd9IB0wFBVV95cUxQVzdrTHJ0c19oUU1nWTlDaEg2ekN5ZTVqQ3hMZnl3SFJ6OHVDRlIyUGI3OHJETzR2YTdQMkhObDhJbElzOWs3cW5kX0xtNEpaWjRfQlFsYzd5SWx2YnJJaGduaWVXdHNaaDNhb2xhandnaUlwamFlWVZqd0pwTmFxN1hNa3VzZkJ1a2lleF9KclcwTVM0ZDBFekU4MlBSUGE5a09QVjdGckozUVdpY1JiVlF2djBrT3lMOHNOSnppNVhBTlhQNHlUblRMRExKcGJfckdB?oc=5"
+        ]
+      },
+      "script": {
+        "title": "2,700 New Finance Jobs in India, But Not Where You Think",
+        "hook_type": "contrarian",
+        "script": "Top three facts about the twenty-seven hundred jobs US finance firms are adding in India. Number three: LPL Financial reportedly wants twelve hundred people in Hyderabad. A GCC, not a service company. Damn, finally. Number two: Edward Jones, one thousand, Hyderabad. US Bancorp, five hundred, Chennai. Sources are anonymous, so it's bullshit until confirmed. Not an offer letter. Don't get pissed later. Number one: LPL's roles are mid to senior, in data, tech and risk. So learn data, cloud, cyber and AI, or you're fucking invisible. Hell, that beats another certificate crap course. Follow Neural Pulse, before HR calls your unpaid internship a talent pipeline.",
+        "card": {
+          "top": "TOP 3 FACTS",
+          "mid": "2,700 US FINANCE JOBS IN INDIA",
+          "big": "NOT SERVICE FIRMS"
+        },
+        "beats": [
+          {
+            "start": "Top three facts",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer with dark circles holding a coffee mug, in front of a glowing skyline of glass office towers with a giant map of India in the background, sarcastic expression, bright flat cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: LPL",
+            "label": "#3",
+            "image_prompt": "Cartoon Hyderabad-style skyline with a shiny new glass office tower and a crowd of cheerful young graduates with laptops cheering outside while a dusty old body-shop cubicle farm sits abandoned beside it, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: Edward",
+            "label": "#2",
+            "image_prompt": "Cartoon split scene of two Indian cities, one with a big new office tower and one with a coastal office campus, a mysterious figure in a trench coat and sunglasses whispering gossip to a confused student, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number one: LPL's",
+            "label": "#1",
+            "image_prompt": "Cartoon student sitting on a giant pile of laptops surrounded by floating icons of cloud, padlock, database and robot brain, looking determined while an invisible-looking ghost resume floats nearby, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon exhausted intern in a tiny cubicle wearing a fancy crown labeled with a generic badge, an HR manager with a plastic smile handing over a giant golden pipe, absurd corporate humor, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "Damn",
+          "bullshit",
+          "pissed",
+          "fucking",
+          "Hell",
+          "crap",
+          "invisible",
+          "finally"
+        ],
+        "hot_words": [
+          "twenty-seven",
+          "hundred",
+          "Hyderabad",
+          "Chennai",
+          "GCC",
+          "anonymous",
+          "data",
+          "cloud",
+          "cyber",
+          "AI"
+        ],
+        "description": "Bloomberg reports that three US financial firms plan to hire about 2,700 people in India over the next year, mainly in Hyderabad and Chennai GCCs. Here is what is confirmed, what is not, and which skills to build.",
+        "hashtags": [
+          "#shorts",
+          "#GCC",
+          "#techjobs",
+          "#freshers",
+          "#indiajobs",
+          "#careeradvice"
+        ],
+        "caption": "2,700 US finance jobs are reportedly coming to India GCCs, so build data, cloud, cyber and AI skills and look beyond service companies. #GCC #freshers #techjobs #indiajobs",
+        "sources": [
+          {
+            "title": "Business Today: US financial firms plan to hire 2,700 people in India over next year (Bloomberg report)",
+            "url": "https://www.businesstoday.in/jobs/story/us-financial-firms-plan-to-hire-2700-people-in-india-over-next-year-report-570888-2026-12-03"
+          },
+          {
+            "title": "Business Today: India's fresher hiring is no longer just an IT story",
+            "url": "https://www.businesstoday.in/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06"
+          }
+        ],
+        "fact_check": [
+          "At least 2,700 hires by US financial firms in India over the next year, per Bloomberg citing people familiar -> Business Today, 3 Dec 2026",
+          "LPL Financial: about 1,200 hires in Hyderabad, expanding its existing GCC -> Business Today",
+          "Edward Jones: about 1,000 at a new Hyderabad centre; US Bancorp: about 500 at a new Chennai facility -> Business Today",
+          "Roles specified only for LPL: mid to senior in data analytics, product development, technology and risk -> Business Today",
+          "The figures come from anonymous sources; LPL declined to comment on its hiring plans, and Edward Jones will share details in early 2027 -> Business Today",
+          "NOTE: Only the Business Today article was opened in full. The search summary named a different firm trio, so verify against the Bloomberg original before posting. The script says freshers should build skills but does not claim these roles are entry-level, because the reported LPL roles are mid to senior."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 133,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
