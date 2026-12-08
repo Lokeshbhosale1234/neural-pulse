@@ -13101,6 +13101,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "4ba587f5",
+      "created_at": "2026-12-08T01:39:31+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0: what it means for student founders and startup jobs",
+        "category": "india_tech",
+        "angle": "More venture capital flowing into Indian startups, with deeptech and hardware in focus (YourNest's Rs 1,500 crore fund explicitly says no AI wrappers), means more startup roles and funding for student builders. The takeaway is to build real products in deeptech, hardware or applied AI rather than thin wrappers, and to look at funded startups when job hunting.",
+        "why_now": "The Cabinet approval is fresh government news. It lines up with India AI startup funding jumping 96% and new deeptech funds launching, so the story has several concrete numbers.",
+        "search_queries": [
+          "Cabinet approves Startup India Fund of Funds 2.0 Rs 10,000 crore",
+          "YourNest Fund IV Rs 1,500 crore deeptech hardware startups",
+          "India AI startup funding jumps 96%"
+        ],
+        "source_titles": [
+          "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0 to boost venture capital ecosystem - DD News",
+          "No AI wrappers: YourNest's Rs 1,500 crore Fund IV will invest in 20-25 hardware deeptech startups - Indian Startup News",
+          "India AI Startup Funding Jumps 96% as Investors Seek Revenue - Equitypandit"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenBSWjZQUFNxNy01emxCYXJBVkVWZ2JCbm5QN3NKZ3IxZGtwb2dHaVlJYUFLVFZnV1N2Rlc3bFdlUk1iRkdGZDE0bFd5WkhJQlpKVE16VUhKU1hYeVJOYnlHb1dnWk1YNVRWd1NBZlFTaC1DRy02UVlIUXNHS2RfM2FMVzVzQnk0Tnd0el9jQk5paFRrWThjcjZqX0ZtYWtVYkFRZnF5eGZwcDhUR3IxZmkwcUZWenh0ZmJmanBuRW84QQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1pwdS1MdGpDREotMGRFNlVieGxHakZHNXZ3OXJaVDVtSGRyMFNUWVRRTG1fc203d0tISVFVbllXWndhY3dDQndPU1NrVlVZZEViSmgyRm1USTYwVzZYT1pDMjM0Mk5ZRVYtMWNWVnN0b0ZrSXpJUVFGbHUxTm9lZ0NSTFJDbjFaT05tTUhjMzNFbUVQdHJkZ3NzMUxCeTExQjJRS1ZVeG1lOU9mSWFZNTFGSWxCdTFHWGRRZUFKUk5EQm1MM2dGMG9uOXd0M21LdU5wVdIB1AFBVV95cUxQS1pwdS1MdGpDREotMGRFNlVieGxHakZHNXZ3OXJaVDVtSGRyMFNUWVRRTG1fc203d0tISVFVbllXWndhY3dDQndPU1NrVlVZZEViSmgyRm1USTYwVzZYT1pDMjM0Mk5ZRVYtMWNWVnN0b0ZrSXpJUVFGbHUxTm9lZ0NSTFJDbjFaT05tTUhjMzNFbUVQdHJkZ3NzMUxCeTExQjJRS1ZVeG1lOU9mSWFZNTFGSWxCdTFHWGRRZUFKUk5EQm1MM2dGMG9uOXd0M21LdU5wVQ?oc=5",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEJXVFRpUi1XbG04SkRMUnpDSXJQZWVNaTZ0VzFkb2kzS2hvdVB2TjBBVU9LWFdvV1dNZTNXOVk2VV9XQXF5aGtUOXF2WGFPOFdtTFVnWkF1eEtxcWdMd0dYbG9XaHRrQWFUSkxuRHpXV3ZIcE9sb0NjYlRDWDRVSC1kUFdUc1hHaGEwQVpWS24xdWs?oc=5"
+        ]
+      },
+      "script": {
+        "title": "India Just Killed Your AI Wrapper Startup Idea",
+        "hook_type": "contrarian",
+        "script": "Top three signs India is done funding your lazy startup idea. Number three: the Cabinet approved Startup India Fund of Funds two point zero. Ten thousand crore rupees, aimed at deeptech and manufacturing. Not another food app, damn. Number two: the first fund backed one hundred forty-five funds, which invested in over thirteen hundred startups. That means startup jobs, not just your cousin's bullshit pitch deck. And number one: YourNest's fifteen hundred crore fund says no AI wrappers. Hardware deeptech only. Your ChatGPT button with a logo is fucking dead. Build real products, or explain to HR why your ass has no portfolio. Follow Neural Pulse, before your wrapper gets a hell of a funeral.",
+        "card": {
+          "top": "TOP 3 SIGNS",
+          "mid": "INDIA IS DONE FUNDING",
+          "big": "AI WRAPPERS"
+        },
+        "beats": [
+          {
+            "start": "Top three signs",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk, holding a laptop covered in sticky notes that say nothing, a giant pile of cash bags falling from the ceiling behind him, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon government cabinet room with ministers in kurtas raising hands around a table, a huge glowing money vault in the middle, a tiny food delivery scooter being pushed out the door, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "Cartoon money pipeline splitting into many small funnels, each dropping coins onto tiny startup offices with busy engineers hiring people, a smug cousin holding a boring pitch deck in the corner, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon venture capitalist stamping a big red banned sign on a cheap chatbot button toy, while a workbench with circuit boards, a drone and a robot arm glows in the background, cartoon style, no text or logos"
+          },
+          {
+            "start": "Your ChatGPT button",
+            "label": "",
+            "image_prompt": "Cartoon tiny coffin carrying a shiny chat bubble with a logo-like sticker, mourners in office clothes crying, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon engineer in a hardware lab with soldering iron and goggles, smirking and pointing at the viewer, a funeral wreath shaped like a laptop behind him, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "bullshit",
+          "fucking",
+          "ass",
+          "hell",
+          "wrappers",
+          "dead",
+          "ten"
+        ],
+        "hot_words": [
+          "ten",
+          "thousand",
+          "crore",
+          "deeptech",
+          "hardware",
+          "wrappers",
+          "fifteen",
+          "hundred",
+          "startups",
+          "portfolio"
+        ],
+        "description": "The Cabinet approved a Rs 10,000 crore Startup India Fund of Funds 2.0 focused on deeptech and manufacturing, and YourNest just launched a Rs 1,500 crore hardware deeptech fund that says no AI wrappers. Here's what it means for student builders and anyone job hunting in startups.",
+        "hashtags": [
+          "#shorts",
+          "#startupindia",
+          "#deeptech",
+          "#engineeringstudents",
+          "#techjobsindia",
+          "#neuralpulse"
+        ],
+        "caption": "Rs 10,000 crore for startups, and no money for AI wrappers. Build real stuff. #startupindia #deeptech #engineeringstudents #neuralpulse",
+        "sources": [
+          {
+            "title": "Cabinet approves Startup India Fund of Funds 2.0 (PMINDIA)",
+            "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem"
+          },
+          {
+            "title": "Entrackr: Cabinet approves Startup India Fund of Funds 2.0 with Rs 10,000 Cr corpus",
+            "url": "https://entrackr.com/snippets/cabinet-approves-startup-india-fund-of-funds-20-with-rs-10000-cr-corpus-11106373"
+          },
+          {
+            "title": "No AI wrappers: YourNest's Rs 1,500 crore Fund IV (Indian Startup News)",
+            "url": "https://indianstartupnews.com/news/no-ai-wrappers-yournests-rs-1500-crore-fund-iv-will-invest-in-20-25-hardware-deeptech-startups-12874073"
+          },
+          {
+            "title": "Entrackr: YourNest launches Rs 1,500 Cr Fund IV",
+            "url": "https://entrackr.com/snippets/yournest-launches-rs-1500-cr-fund-iv-12872830"
+          }
+        ],
+        "fact_check": [
+          "Cabinet approved a Rs 10,000 crore Startup India Fund of Funds 2.0 -> PMINDIA, Entrackr",
+          "Fund prioritises deep tech, tech-driven manufacturing and early-growth startups -> PMINDIA / Entrackr coverage",
+          "First fund's corpus went to 145 AIFs, which invested in more than 1,300 startups (over Rs 25,000 crore) -> Entrackr, PMINDIA",
+          "YourNest launched a Rs 1,500 crore Fund IV for hardware deeptech and said no AI wrappers -> Indian Startup News, Entrackr (appear to share one press release)",
+          "Not used in the script: the AI funding 96% stat (Tracxn, $1.6B in Jan-Sept 2026), because it didn't fit the 100-word limit. Also, the Cabinet approval was reported in February 2026, so the script doesn't say 'today'."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 122,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
