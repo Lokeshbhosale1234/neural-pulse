@@ -12970,6 +12970,137 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "c6e04e0c",
+      "created_at": "2026-12-08T01:32:38+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Nvidia, OpenAI and Microsoft form a consortium to make AI agents interoperable: what it means for developers",
+        "category": "ai_tools",
+        "angle": "If agents from different vendors can talk to each other, skills like building and integrating agents (tool calling, protocols, APIs) matter more than loyalty to a single AI platform. Students should build a small multi-agent project and learn the emerging interoperability standards, such as MCP-style protocols, to stand out in internships.",
+        "why_now": "Reuters reported the consortium news in the latest trending cycle. It involves three of the biggest AI and tech companies, and it shapes which agent skills employers will ask for.",
+        "search_queries": [
+          "Nvidia OpenAI Microsoft consortium AI agents interoperable Reuters",
+          "AI agent interoperability consortium standard members",
+          "AI agents interoperability protocol developers MCP A2A"
+        ],
+        "source_titles": [
+          "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Rival AI Giants Just Agreed On Something",
+        "hook_type": "shock_stat",
+        "script": "Top three reasons AI agent standards matter for your ass. Number three: OpenAI, Anthropic and Block donated MCP, AGENTS.md and goose to one Linux Foundation group. Damn miracle. Number two: Microsoft and OpenAI are both platinum members, and the group has grown to two hundred forty-seven organisations. Companies that fight over everything now agree on plumbing. Hell yes. Number one: Loyalty to one AI platform is bullshit. Learn tool calling and MCP, then build a small multi-agent project. Your resume needs more than another crap chatbot. Skip it, and you're fucking cooked in internship rounds. Follow Neural Pulse, before your agent negotiates with my agent and neither gets hired.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "AI AGENT STANDARDS MATTER",
+          "big": "MCP OR BUST"
+        },
+        "beats": [
+          {
+            "start": "Top three reasons",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer with dark circles slumped at a cluttered desk, many cartoon robot agents in different colours glaring at each other across the room, none speaking the same language"
+          },
+          {
+            "start": "Number three: OpenAI,",
+            "label": "#3",
+            "image_prompt": "Cartoon kids from rival gangs in a sandbox dumping their toys into one big shared toy chest under a big penguin-shaped mascot, funny, colourful"
+          },
+          {
+            "start": "Number two: Microsoft",
+            "label": "#2",
+            "image_prompt": "Two cartoon giant robots in suits, previously arguing, now shaking hands over a big plumbing pipe connecting their glass towers, a crowd of tiny cartoon companies cheering"
+          },
+          {
+            "start": "Number one: Loyalty",
+            "label": "#1",
+            "image_prompt": "Cartoon student at a laptop building a small team of cute multi-colour robots passing glowing puzzle pieces to each other, a broken chatbot trophy in the trash bin, hostel room at night"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Two cartoon robots in an office meeting room arguing politely over a contract while a tired cartoon engineer watches with popcorn and an empty job-offer chair"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "hell",
+          "bullshit",
+          "crap",
+          "fucking",
+          "cooked"
+        ],
+        "hot_words": [
+          "MCP",
+          "agents",
+          "platinum",
+          "tool",
+          "multi-agent",
+          "internship",
+          "Linux",
+          "Foundation"
+        ],
+        "description": "OpenAI, Anthropic and Block put MCP, AGENTS.md and goose under the Linux Foundation's Agentic AI Foundation, and Microsoft and OpenAI are platinum members. Here is why students should learn tool calling and MCP and build a small multi-agent project.",
+        "hashtags": [
+          "#shorts",
+          "#AIagents",
+          "#MCP",
+          "#Developers",
+          "#IndiaTech",
+          "#Internships"
+        ],
+        "caption": "Rival AI giants are agreeing on agent plumbing. Learn MCP, build a multi-agent project, stand out. #AIagents #MCP #IndiaTech #Internships",
+        "sources": [
+          {
+            "title": "Linux Foundation: Agentic AI Foundation formation",
+            "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
+          },
+          {
+            "title": "Agentic AI Foundation Welcomes 97 New Members",
+            "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-welcomes-97-new-members"
+          },
+          {
+            "title": "TechCrunch: OpenAI, Anthropic, and Block join new Linux Foundation effort",
+            "url": "https://techcrunch.com/2025/12/09/openai-anthropic-and-block-join-new-linux-foundation-effort-to-standardize-the-ai-agent-era/"
+          },
+          {
+            "title": "MCP joins the Agentic AI Foundation",
+            "url": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/"
+          }
+        ],
+        "fact_check": [
+          "WARNING: I could not verify a three-way Nvidia, OpenAI and Microsoft agent-interoperability consortium in any search, so the script leaves Nvidia out and uses the verified Agentic AI Foundation story. Confirm the lead before changing it. -> web searches, no match",
+          "Anthropic donated MCP, OpenAI donated AGENTS.md and Block donated goose to the Linux Foundation's Agentic AI Foundation, announced December 2025 -> Linux Foundation press release, TechCrunch",
+          "Microsoft and OpenAI are platinum members of the Agentic AI Foundation -> Linux Foundation launch release",
+          "Membership reached 247 organisations by August 2026 -> Linux Foundation member-growth coverage from search; check the latest figure at aaif.io before publishing",
+          "Nvidia's separate consortium of over 100 companies on rogue AI agents did not include OpenAI -> TechCrunch, per search summary; not used in the script"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "21:00",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 120,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
