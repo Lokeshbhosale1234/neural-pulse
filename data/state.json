@@ -13105,7 +13105,7 @@
     {
       "id": "4ba587f5",
       "created_at": "2026-12-08T01:39:31+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0: what it means for student founders and startup jobs",
         "category": "india_tech",
@@ -13235,7 +13235,7 @@
         "category": "india_tech"
       },
       "telegram_message_id": 122,
-      "publish_after": null,
+      "publish_after": "2026-12-10T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
