@@ -13976,6 +13976,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "9dfd19d1",
+      "created_at": "2026-12-08T12:11:32+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI could wipe out 20% of India's software jobs by 2030, warns ex-Wipro CEO TK Kurien",
+        "category": "jobs_careers",
+        "angle": "Don't panic, pick a direction. Routine coding and testing work is the most exposed. Students should build AI-agent skills, system design and domain knowledge, and should ask recruiters about redeployment and reskilling policies. Compare this with Murthy's call for redeployment over layoffs to show both sides of the debate.",
+        "why_now": "Kurien's warning is fresh in India Today. It lands the same week as Narayana Murthy's IIT Gandhinagar lecture urging firms to retrain staff, so the AI-jobs debate in Indian IT is at its peak.",
+        "search_queries": [
+          "TK Kurien AI 20 per cent India software jobs 2030",
+          "Narayana Murthy V Rajaraman lecture IIT Gandhinagar redeployment",
+          "India IT jobs AI impact 2030 report"
+        ],
+        "source_titles": [
+          "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien - India Today",
+          "Narayana Murthy urges IT firms to prioritize redeployment over layoffs - TechGig",
+          "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy - NDTV"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX1JWMG5DN1A1V2p4cmg0R1ZCYU9OaGcwREVlUkpOdHRIczNtMURsZjBNT3c5REVVb1RmWlNFUG1aMTlaaDMzNzhRd0FIVHF4OS1jbHBMTEQyR3poRWtZdkJnZnlCUG51UEtQM3hPamhqY19LeWNCc3FodEZ6M2FYN2YzbEVoekN6LXVkQlhCRU1RaU9VU3M2VzNXOHRUakVIVUE5dFdmUzB3cnFpSkNLQzlmMEJrY0FxSEZCY0R2WlRQUEJPU0VSVlM1OVJzT29FTTVqLWpMZF96bk82OEs3SDYycUpiWldvQWx1ell5VzRXQjlndmNlRXBPUnU5UHPSAf8BQVVfeXFMTV9SVjBuQzdQNVdqeHJoNEdWQmFPTmhnMERFZVJKTnR0SHMzbTFEbGYwTU93OURFVW9UZlpTRVBtWjE5WmgzMzc4UXdBSFRxeDktY2xwTExEMkd6aEVrWXZCZ2Z5QlBudVBLUDN4T2poamNfS3ljQnNxaHRGejNhWDdmM2xFaHpDei11ZEJYQkVNUWlPVVNzNlczVzh0VGpFSFVBOXRXZlMwd3JxaUpDS0M5ZjBCa2NBcUhGQmNEdlpUUFBCT1NFUlZTNTlSc09vRU01ai1qTGRfem5PNjhLN0g2MnFKYlpXb0FsdXpZeVc0V0I5Z3ZjZUVwT1J1OVBz?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0xlT2Z1bFZhWUQ2aFVtMGtwTDJFMXMtd2pySVgzOEhhVG10aGN0NVI4bVRsX1hWU3pmVlIzUGJsRVdfdkxLVUI2NnJvblRTR19lNWZ0OW1zT3lTMGV3TEwtSkFldTd4RjJUTEVOVUl3LUk4UmR0QnVPaG9SMWM5V3FjcHF0ZFl6ejFoMXFBWDZ2dEZGRG92aE5oZ3JXcmVGYkVENzJDek1fdjdSWU40QjdvN0hBMnlUOXfSAb8BQVVfeXFMUDlWdnhncUxFRmpHZWgya3Z2dzZwY3pBeTR3NVFuWHJCVDUwdV9wTlEzVkMzTW1sbWFVeW0tNEc2U1F3TFoxeGo5TFdHNFloRHBMOXNYR08wRUttUXZGcHFzYmQ5T0ROUmVKUkwwV2o2MU9qZG1ROU92aE1QcVFfS3pRZVc4RUx6NDVEVV82bUJpWFVFUjlEQXJScjBLdkVFZTBOSjUtQkJlSWtycnd4N3lTWE9lWnRJcXJFQktSMGc?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHBzOFJtT0hlZ0tPT29HSXFMdVZYTW9FSUU2MVh5RVNNV2RGdWZuMWF3TVowLVlOQndKMF9CYllYVGtNZ0J2QTI1WDNZSzhWY0JYN3laaHJyZkFMNVZrMVpSSXhzZlVpaVcxM1lTQkxwUzFsTldQSlJURHRwQldfa2NhV1VKVTNKTy12NVp5Z1J0ZVg1a1VYRThKLVNaSU8wTDRWMi1PZVVraVZ6WDFpU09R0gG6AUFVX3lxTE1xUjh0QXR5Q0JSS1VGWmxjYlJocXFOaGNBR211aXE0aGt6bzdkdmEyNjJuaWhvWkRsT1pkdVkzdHIxS0U1Y3hwaHRLMmtBcThLR1c3VlRqdFRNWm40d2JhVTl0SlBia2lZX3JpWmlPeGl2eXRUMGdINmlPQTY5WTJZNUtpVmczM2kxSU1zeEVKMEt4NUlVSmtMaWlIZGt6V3c4a21RcjVkQ0ZkeU1rcEhDa2UwU1NsMWxKUQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Panicking About AI Taking 20% of IT Jobs? Read This",
+        "hook_type": "mistake",
+        "script": "Biggest mistake right now? Panicking like your ass is already fired. Ex-Wipro CEO TK Kurien says about twenty percent of India's six million tech jobs are at risk by 2030. That's his own sense, not some damn law. Narayana Murthy says redeploy people, don't dump them. He adds that routine coding and testing is what AI eats first. Fucking brutal for copy-paste coders. So pick a direction: AI agents, system design, domain knowledge. Then ask recruiters about reskilling and redeployment. If they dodge, that's bullshit. Run like hell. Follow Neural Pulse, before an AI agent fixes your merge conflict and takes your crap desk.",
+        "card": {
+          "top": "TK KURIEN SAYS",
+          "mid": "20% OF IT JOBS AT RISK",
+          "big": "DON'T PANIC"
+        },
+        "beats": [
+          {
+            "start": "Biggest mistake right",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie screaming in panic at a laptop, office chaos, papers flying, cartoon style, no text"
+          },
+          {
+            "start": "Ex-Wipro CEO TK",
+            "label": "",
+            "image_prompt": "A cartoon glowing chart showing one in five stick-figure office workers fading into dust, in a big Indian IT office, cartoon style, no text or logos"
+          },
+          {
+            "start": "Narayana Murthy says redeploy",
+            "label": "",
+            "image_prompt": "A cartoon wise elderly Indian boss in glasses gently handing a worker a new job badge instead of a pink slip, cartoon style, no text"
+          },
+          {
+            "start": "Fucking brutal for",
+            "label": "",
+            "image_prompt": "A cartoon robot happily eating a plate of copy-pasted code lines while a sweating junior developer watches, cartoon style, no text"
+          },
+          {
+            "start": "So pick a direction:",
+            "label": "",
+            "image_prompt": "A cartoon engineer standing at a crossroads with signposts shaped like robot agent, blueprint, and briefcase, sunny and hopeful, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "A cartoon AI robot sitting at a cluttered desk fixing a merge conflict while the tired engineer is shoved off the chair, cartoon style, no text"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "Fucking",
+          "brutal",
+          "bullshit",
+          "hell",
+          "crap",
+          "twenty"
+        ],
+        "hot_words": [
+          "twenty",
+          "2030",
+          "Murthy",
+          "redeploy",
+          "routine",
+          "agents",
+          "design",
+          "domain",
+          "reskilling"
+        ],
+        "description": "Ex-Wipro CEO TK Kurien estimates about 20% of India's 6 million tech jobs are at risk from AI by 2030, while Narayana Murthy urges redeployment over layoffs. Here's how students and freshers can pick a direction without panicking.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#techjobs",
+          "#india",
+          "#coding",
+          "#careers"
+        ],
+        "caption": "20% of IT jobs at risk? Don't panic, pick a direction. 🤖 #AI #techjobs #india #coding #careers",
+        "sources": [
+          {
+            "title": "AI could wipe out 20% of India's software jobs by 2030, warns former Wipro CEO (Khanlist, republishing India Today)",
+            "url": "https://khanlist.com/story/ai-could-wipe-out-20-of-indias-software-jobs-by-2030-warns-d31f9745"
+          },
+          {
+            "title": "Narayana Murthy urges IT firms to redeploy employees hit by AI, continue hiring freshers",
+            "url": "https://www.dynamitenews.com/technology/narayana-murthy-it-firms-redeploy-employees-hit-ai-hiring-freshers"
+          },
+          {
+            "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
+            "url": "https://gulfnews.com/1.500773118"
+          }
+        ],
+        "fact_check": [
+          "Kurien: 'of the 6 million jobs in India today about 20% are at risk', his 'own sense', some may come back -> Khanlist (India Today coverage). Caveat: I found only an aggregator, not the original interview. The 2030 timeframe comes from the headline, so check it against the India Today original before publishing.",
+          "Murthy urged redeploying employees hit by automation rather than layoffs, and said AI is replacing routine coding, testing and documentation work (inaugural V Rajaraman lecture, IIT Gandhinagar) -> Dynamite News, Gulf News"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 131,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
