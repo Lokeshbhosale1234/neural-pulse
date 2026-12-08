@@ -21,16 +21,16 @@
       "n": 1
     },
     "news_flash": {
-      "alpha": 1.425,
-      "beta": 1.575,
-      "n": 1
+      "alpha": 2.036,
+      "beta": 1.964,
+      "n": 2
     }
   },
   "length": {
     "short": {
-      "alpha": 2.953,
-      "beta": 4.047,
-      "n": 5
+      "alpha": 3.564,
+      "beta": 4.436,
+      "n": 6
     },
     "medium": {
       "alpha": 1.6360000000000001,
@@ -50,16 +50,16 @@
       "n": 3
     },
     "21:00": {
-      "alpha": 1.956,
-      "beta": 2.044,
-      "n": 2
+      "alpha": 2.567,
+      "beta": 2.433,
+      "n": 3
     }
   },
   "category": {
     "jobs_careers": {
-      "alpha": 1.846,
-      "beta": 2.154,
-      "n": 2
+      "alpha": 2.457,
+      "beta": 2.543,
+      "n": 3
     },
     "ai_tools": {
       "alpha": 1.409,
