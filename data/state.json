@@ -15786,6 +15786,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "78f3c398",
+      "created_at": "2026-12-09T01:33:21+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "GCCs cut planned hiring by 30-50% amid AI and geopolitical uncertainty: what it means for freshers",
+        "category": "jobs_careers",
+        "angle": "GCCs have been the big source of fresher jobs in India, so a 30-50% cut in planned hiring matters. Show students how to adapt: build AI-adjacent skills, apply to mid-size GCCs and product firms, and don't depend only on campus drives. Explain that this is planned hiring being scaled back, not mass layoffs, and be clear about what the report does and doesn't say.",
+        "why_now": "The Business Standard report is fresh. It cuts against the recent upbeat GCC expansion stories, such as the 800 new tech centres and the US financial firms adding 2,700 jobs, so it gives viewers a more balanced picture.",
+        "search_queries": [
+          "GCC planned hiring cut 30-50% report Business Standard",
+          "GCC hiring slowdown India 2026 AI geopolitical uncertainty report",
+          "global capability centres fresher hiring outlook India"
+        ],
+        "source_titles": [
+          "GCCs cut planned hiring by 30-50% amid AI, geopolitical uncertainty: Report - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHVkMXNVZ213XzlFNU1Ec2dLV1JsNHpIZWFtckZDbDVCbzNaYnkyR3ZBZ1dvUWg4a0NDbjNlNUNyRTgtZnpNMXh1MVdLR19SbHFGNGxwYUs2VVJ6OXdIYW5uZDlnN3FoQXBWMENRaUgyRGtpajR1QllDd1c1VjZtZmNkWlQzNWt0NXg0S3RVVkptUHoyR1dzSnNCOU5QVFc3RTd4MEkwQWs2OUpoTFJ5X3NzanZNTkpfTWs0d2lxcmdiYnBoaUlpcnM4YXZ0X0RIcmYyXzNn0gHbAUFVX3lxTE5HcmFVT0lFcFlmWUhmTi1hYkx3UEFVLWZFMjFxZllKSENtS1lQS183NWU5NHRJX0t3Y2V2SE94bmRFRDExRDlmOGgxbkZWQlMtTkY4RWlKZzZrRm12MEtldXJicTFkcktpWTBtRGtDcDRWQ2xhTnRYdzlQTXpYQkFPOWNmNXVlcTB2TjU2TEVHN2xfbjlaT0FZTkItUDEyMnEzVjVVejhXZWFhYXNMODhWM2pUajVoVkxvQkJnWGhZUTUxelZ2VTZobDA4cGpOUEVtdGV0dE5Ea3Q5cw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "GCCs Cut Hiring 30-50%. Should Freshers Panic?",
+        "hook_type": "shock_stat",
+        "script": "Top three things to know before GCC hiring pisses you off. Number three: ANSR's CEO says some firms are cutting planned hiring thirty to fifty percent, blaming AI and geopolitics. Planned hiring, not layoffs. Don't panic like an ass. Number two: that's one executive's estimate, not a full survey. GCCs are still projected to add jobs this year, but fresher openings look weak. Shitty, but not doomsday. Number one: stop depending only on campus drives. Learn AI-adjacent skills, and apply to mid-size GCCs and product firms. Waiting for one bullshit mass recruiter is fucking pointless. Follow Neural Pulse, before HR says \"we'll circle back\" again, damn.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "GCC HIRING CUT 30-50%",
+          "big": "DON'T PANIC"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer with dark circles staring at a giant glowing office tower labelled with a blinking 'hiring' sign that is flickering and half dimmed, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: ANSR's",
+            "label": "#3",
+            "image_prompt": "Cartoon manager in a glass meeting room slicing a huge pizza of job seats in half with a giant pair of scissors while a robot and a globe with a worried face look on, no text or logos"
+          },
+          {
+            "start": "Number two: that's",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer holding a single sticky note estimate up to a magnifying glass while a huge stack of survey papers sits untouched behind, a thin line chart wobbles in the background, no text or logos"
+          },
+          {
+            "start": "Number one: stop",
+            "label": "#1",
+            "image_prompt": "Cartoon college student walking away from a crowded campus gate full of queueing students toward several different doors: a mid-size office, a startup with a rocket, and a robot lab, determined face, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon HR person with a fake smile holding a phone, a tumbleweed rolling past an empty inbox, and the tired engineer rolling his eyes, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "pisses",
+          "ass",
+          "Shitty",
+          "bullshit",
+          "fucking",
+          "damn",
+          "fifty"
+        ],
+        "hot_words": [
+          "GCC",
+          "thirty",
+          "fifty",
+          "planned",
+          "layoffs",
+          "estimate",
+          "AI-adjacent",
+          "mid-size",
+          "campus"
+        ],
+        "description": "An ANSR executive says some global capability centres are cutting planned hiring by 30-50% amid AI and geopolitical caution. That's planned hiring being scaled back, not mass layoffs, and it's one estimate rather than a full survey. Here's how freshers can adapt.",
+        "hashtags": [
+          "#shorts",
+          "#GCC",
+          "#freshers",
+          "#techjobs",
+          "#India",
+          "#AI"
+        ],
+        "caption": "GCC planned hiring is being cut 30-50%, but it's not mass layoffs. Here's how freshers adapt. 😮‍💨 #GCC #freshers #techjobs #India #AI",
+        "sources": [
+          {
+            "title": "Global centres in India slow hiring as AI reshapes work, ANSR CEO says",
+            "url": "https://finance.yahoo.com/sectors/technology/articles/global-centres-india-slow-hiring-094939927.html"
+          },
+          {
+            "title": "India's booming global capability centers slash hiring plans by up to 50%",
+            "url": "https://allwork.space/2026/05/indias-booming-global-capability-centers-slash-hiring-plans-by-up-to-50/"
+          },
+          {
+            "title": "AI, GCCs and a changing job market: India's fresher hiring is no longer just an IT story",
+            "url": "https://www.businesstoday.in/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06"
+          },
+          {
+            "title": "India's hiring landscape in June 2026: foundit Insight Tracker",
+            "url": "https://www.foundit.in/career-advice/foundit-insights-tracker-june-2026/"
+          }
+        ],
+        "fact_check": [
+          "ANSR CEO Lalit Ahuja said GCC hiring is being cut by 30-50%, with AI and geopolitical caution as reasons -> Yahoo Finance/The Star (May 2026), allwork.space",
+          "The 30-50% figure is one executive's estimate, not a systematic survey -> same reports (search summary)",
+          "This is a scale-back of hiring plans; the sources do not describe it as mass layoffs. Separate layoff estimates for GCCs vary widely (about 5,000 to 30,000) -> People Matters, Analytics India Magazine",
+          "GCCs are still projected to add about 510,000 jobs in 2026 (+12%) -> foundit Insights Tracker",
+          "Fresher openings in GCCs are weak (Xpheno: flat at 15,000, down 11% YoY) -> Analytics India Magazine/Xpheno via search summary",
+          "Demand is rising for AI/ML, data and cloud skills -> search summary of Analytics India Magazine and related coverage. I could not open the Google News lead or the Business Standard original, so the source attribution is to the ANSR CEO reports above."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 141,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
