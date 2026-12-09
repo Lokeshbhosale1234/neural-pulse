@@ -17589,6 +17589,151 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ca240d97",
+      "created_at": "2026-12-09T13:20:43+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Oracle's co-CEO says it is cutting jobs while hiring AI engineers: what skills it wants",
+        "category": "jobs_careers",
+        "angle": "Layoffs and AI hiring are happening at the same company. Show freshers which roles are being cut and which AI engineering skills (LLM apps, data, forward deployed engineering) to build now. Include the 'look hard at operating metrics' quote and the contrast with the Rs 7+ crore AI offers.",
+        "why_now": "Oracle co-CEO Mike Sicilia's comments on '6am layoff emails' and AI hiring are in the news this week. Spotify's layoffs landed at the same time, so the story fits the current wave of cuts.",
+        "search_queries": [
+          "Oracle co-CEO Mike Sicilia layoffs hire AI engineers",
+          "Oracle layoffs December 2026 AI engineers hiring",
+          "forward deployed engineer jobs India skills"
+        ],
+        "source_titles": [
+          "Oracle co-CEO says company is cutting jobs while preparing to hire AI engineers - CTech",
+          "Oracle co-CEO Mike Sicilia on '6am layoff emails': At some point, need to look hard at operating metrics - The Times of India",
+          "Forward Deployed Engineer Jobs: Titles, Employers, How - explainx.ai"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53T0RYMmpEY1h5TzlxZXYxM3AyalBKdjlsOWxmQ0JkQW02RmxtdkZWRzlsTDRZd1dNYlRVeVRtSGdaVmVUVUpHNzN1RGhJVGE0X1B1NGVQcVRkNExiTVdya0V2a09CbDA?oc=5",
+          "https://news.google.com/rss/articles/CBMijANBVV95cUxNZzdTX0NNYWRWV1V1SEU3YlVTYWhUQnJjWVl2RFo1d3YycXcyNTMyU09SZElTSk1LYmg5ZWpsTkxDaWZWdlNWbXVWdTVNcWRtVnZ6dmpFX1ZSbU1zRXJkS3gwRFR0Wml1cmNiYmxNbXBMWnFQVm12UTRHYXl5WHV0TjhKLVVsRktrUFB1RFFJTHYyVzd6Zmw3d3VTOU1oQlhQSURfdmdfSG5CMzJJeXA5Y2tvOHJfVUx2R3c2T3pPNDJFQm5Ic2hNYU52a0RvOExiUzVoT0xTd1ZYR3E0MkNTcENBNEtFdF9jQkQ1dnZpUDNqSmRKX2pkZVV0Zk4xX3Rwa1hTZElUclRremoyanozVWRnYWJDLVVteGdCbWRDS2wxX3hnMk1OWW15ckt3QVhVZEZoTzhCVWYtMkpOenhPajRlNUlGcnk3WUdlTkRTZVNFaG9iNXFYYXRsa2h6cTFvNU9xMkNmaDd3TFJxQk1wQmpIQkp6UHRFcC1MVV9UNTVjb2FZQVplMXZNbEvSAZIDQVVfeXFMTUdXUHhyMnBhRU9ZNUc0MzUtTjZ5dDJaamtjR2tYR25UblhKb1NvRml4dkh6MnJrd3lSdmFfbHp3WFBSRmhZdWZ6cl9FeEZCRnRXSG5ZcFNBbUtxaEp0M1lkNTdEODNmQndhUURkd3RtUF9nMHRiMzF6enNnZVNqWkxoX1ZLc2dhQWtaaVVDbzJDenNvREV0V0kwLUg0U3hkM1drTjZ6OUhNNzFlRUo1MHhvRXJ2WE85TzJBQkF0TlZYOGZuOUk0NkhfTFNvZHZfZVB3NnE2X1plSzVscWthRnZKNkV3MkVVdl9BNnUxTXRja1dobERCSVdVVFBZSzBrdi1MckY4Ulk0N2hOQXpCS2t3SFlwQXc5RVlVYklJUWRNa3NUeV9jSzUwRGp0QTZMRlBTMURTRTZxdTN2bmFMbUhycFJQRVEzdzNrQTF2S1JlVGVZb1ExMlA1YzQxX1lBbG5od0lEOG8tYlhvTGVodGNucVJqYTg3anhEdWR4Q0JFcWZRQlctY1oyT195TDRReF9n?oc=5",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejNaWndscDItaVlPRm5NNDRIdjROUXhWRjBXdVdHNU5wenpvdHF4bWJ2RkhKeHBpWmV5djJXS2Y2SjZxaVdlUWZzX2poWEQ5aEdsdGY0djNaclczdl8yZFYtbUNSYzkzaXAxUXVMYmJOR2hKaDZZR18yQVFSZUQ0NjBkZ1l3bVpFSnd0NFBDdHJ4aFBx?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Oracle Fired 21,000 People. Here's What It's Hiring Instead",
+        "hook_type": "shock_stat",
+        "script": "Top three skills Oracle wants after cutting thousands of jobs. Co-CEO Mike Sicilia says you have to look at, quote, the span of control, the operating metrics of the company. Translation: a spreadsheet fired your ass. Oracle's headcount fell about thirteen percent, around twenty-one thousand people, in one year. Same company is hiring AI engineers. Damn. Number three: LLM apps. Build one real app on an LLM API, not another bullshit to-do list. Number two: data. Models are useless on crap company data, so learn SQL, pipelines and evals. Boring? Yes. Employed? Also yes. And number one: forward deployed engineering. These engineers sit with customers and turn AI into working business apps. Sicilia says the key is asking the right questions and giving business context. So talk to humans. Hell, I know. Meanwhile IIT quant firms hand out two crore plus offers, and you got a rejection email. That's fucking brutal. Follow Neural Pulse, before HR sends your six AM email.",
+        "card": {
+          "top": "ORACLE FIRED 21,000",
+          "mid": "BUT IS STILL HIRING",
+          "big": "AI ENGINEERS"
+        },
+        "beats": [
+          {
+            "start": "Top three skills",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a glass office holding a cardboard box, behind him a giant red spreadsheet screen with a downward arrow, dark corporate humour, no text or logos"
+          },
+          {
+            "start": "Oracle's headcount fell",
+            "label": "",
+            "image_prompt": "Cartoon crowd of office workers leaving a skyscraper through the front door while a few glowing robot-brained engineers enter through a shiny side door, no text or logos"
+          },
+          {
+            "start": "Number three: LLM apps.",
+            "label": "#3",
+            "image_prompt": "Cartoon developer laptop shooting sparks as a chatbot app launches like a rocket, a crumpled to-do list notebook burning in a trash bin, no text or logos"
+          },
+          {
+            "start": "Number two: data.",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer wading through a swamp of messy spreadsheets and tangled cables, holding a giant vacuum cleaner labelled with a database icon, no text or logos"
+          },
+          {
+            "start": "And number one: forward",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer sitting next to a confused businessman in a meeting room, whiteboard full of arrows, engineer plugging a glowing AI brain into a laptop, no text or logos"
+          },
+          {
+            "start": "Meanwhile IIT quant",
+            "label": "",
+            "image_prompt": "Cartoon split scene: one student showered with golden cash and trophies, another student staring sadly at a rejection email on a laptop, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon alarm clock showing six AM ringing on a nightstand next to a phone with a scary email notification, sleepy engineer in bed screaming, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Damn",
+          "bullshit",
+          "crap",
+          "Hell",
+          "fucking",
+          "thirteen"
+        ],
+        "hot_words": [
+          "Oracle",
+          "Sicilia",
+          "twenty-one",
+          "AI",
+          "LLM",
+          "data",
+          "forward",
+          "crore"
+        ],
+        "description": "Oracle's co-CEO Mike Sicilia says the company reviews its operating metrics while cutting jobs and hiring AI-focused engineers. Oracle's headcount fell about 13% (roughly 21,000 people) in the year to May 31, 2026. Here are three skills freshers should build now: LLM apps, data, and forward deployed engineering.",
+        "hashtags": [
+          "#shorts",
+          "#oracle",
+          "#layoffs",
+          "#aijobs",
+          "#freshers",
+          "#techcareers"
+        ],
+        "caption": "Oracle cut about 21,000 jobs and is still hiring AI engineers. Build LLM apps, data and forward deployed skills now. #oracle #layoffs #aijobs #freshers #techindia",
+        "sources": [
+          {
+            "title": "Calcalist: Oracle co-CEO says company is cutting jobs while preparing to hire AI engineers",
+            "url": "https://www.calcalistech.com/ctechnews/article/go3v22rf6"
+          },
+          {
+            "title": "Forbes: AI Cost 21,000 Jobs At Oracle This Year",
+            "url": "https://www.forbes.com/sites/maryroeloffs/2026/06/23/ai-cost-21000-jobs-at-oracle-this-year-and-more-layoffs-could-be-coming/"
+          },
+          {
+            "title": "Business Today: Quant giants offer Rs 2 crore packages to IIT engineers",
+            "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07"
+          },
+          {
+            "title": "Tom's Hardware: Oracle lays off 21,000 employees in 12 months",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/oracle-lays-off-21-000-employees-in-just-12-months-due-to-ai-adoption-and-costly-ai-infrastructure-ambitions-says-layoffs-will-continue-as-internal-ai-deployment-grows"
+          }
+        ],
+        "fact_check": [
+          "Sicilia: 'At some point you have to really look at the span of control, the operating metrics of the company' -> Calcalist",
+          "Oracle cut about 21,000 employees (about 13%) in the fiscal year ended May 31, 2026 -> Calcalist, Forbes, Tom's Hardware",
+          "Oracle is hiring forward-deployed engineers who work alongside customers; Sicilia stressed asking the right questions and giving business context -> Calcalist",
+          "IIT campus offers of Rs 2 crore plus, mostly from quant firms -> Business Today (Dec 2026)",
+          "NOT USED: the 'Rs 7+ crore AI offers' claim. I found no credible source for it, so the script uses the verified Rs 2 crore plus IIT quant offers instead. Add the 7 crore figure only if you can source it. Note too that Sicilia's exact wording is 'span of control, the operating metrics', not 'look hard at'."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 156,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
