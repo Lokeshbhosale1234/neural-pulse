@@ -17593,7 +17593,7 @@
     {
       "id": "ca240d97",
       "created_at": "2026-12-09T13:20:43+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Oracle's co-CEO says it is cutting jobs while hiring AI engineers: what skills it wants",
         "category": "jobs_careers",
@@ -17725,7 +17725,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 156,
-      "publish_after": null,
+      "publish_after": "2026-12-11T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
