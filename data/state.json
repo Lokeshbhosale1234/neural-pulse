@@ -15919,6 +15919,144 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "724c0dbc",
+      "created_at": "2026-12-09T01:39:28+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Anthropic is hiring AI researchers at Rs 7.6 crore salary, and Indians can apply",
+        "category": "ai_tools",
+        "angle": "Show the skills and path behind top AI research roles: strong maths, ML fundamentals, open-source or research projects, and papers. Give students a realistic roadmap and say plainly that these roles are rare and highly competitive. Check the role details, location and visa or remote terms before publishing.",
+        "why_now": "NDTV ran the story in the last day or two. It is a concrete salary number that is likely to get attention, and it gives a hopeful counterweight to the layoff-heavy news cycle.",
+        "search_queries": [
+          "Anthropic hiring AI researchers Rs 7.6 crore salary India",
+          "Anthropic research scientist job salary range India applicants",
+          "Anthropic careers research engineer requirements"
+        ],
+        "source_titles": [
+          "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply - NDTV"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDYlYyTjVia2h0eGNWbi1iMGVQY2VoWkllWThsUHI5U2haWVZPR1BaNkpmdFM4Y3otMHRwb0gtS1FTZkJWOG41Sk5fUmFsakJ0SHIyc3J2VnJDaktKZXhLNm9EWkh3V09Ga3VCTXRZSGljZmFqTTJFREVsdTlsenZUNEJZSlNZQVlfWS1hT196ZndXTWlBQmZsdGlKb2JyeE53b3FTTm5UMnd0MW5JRjdPelZlMEnSAb8BQVVfeXFMUHFQNGZpUjc0MEpRSzJmdnFKUEdvWmhDTDV4aEl5dVpsenV3SXJ2dUZyeDhEM2VsVEh5cTFQRWg4MWNEUTB5Q3hQeFFMbml4WVlqUDczenhoV2IwU2VjWkNkX2VRamwzUmk3TllrZEFUd0JsVk9LT0Z0dUJreWpKN3hXQUJva3diZ280emhjQWtiZnljSGFMOVpRYi14NUhlOWpsSHBmLUFzb2plbXA0ZDZFd3ZjVkVnTnpBeFo1aTA?oc=5"
+        ]
+      },
+      "script": {
+        "title": "The Rs 7 Crore AI Job Nobody Explains Properly",
+        "hook_type": "mistake",
+        "script": "Top four things about that seven crore AI researcher job. Number four: the pay. One Anthropic pre-training listing tops out near eight fifty thousand dollars base, roughly seven point six crore. Damn. But that's one listing, not a giveaway. Number three: the location. That role is San Francisco, remote only for exceptional cases. The Bengaluru jobs are applied AI, not research. Check visa terms yourself, because this shit changes and reels lie like hell. Number two: skills. Linear algebra, probability, ML fundamentals, PyTorch. Not a playlist you watched at two x speed. That's bullshit prep. And number one: proof. Open source, research projects, papers. Ship something, write it up, kick some ass. These roles are rare and brutally competitive. Nobody gets fucking hired for vibes. Follow Neural Pulse, before HR asks for ten years of Claude experience.",
+        "card": {
+          "top": "TOP 4 THINGS",
+          "mid": "ABOUT THE RS 7 CRORE",
+          "big": "AI JOB"
+        },
+        "beats": [
+          {
+            "start": "Top four things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie staring at a giant glowing pile of gold coins and rupee notes floating above a laptop, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number four: the pay.",
+            "label": "#4",
+            "image_prompt": "Cartoon engineer with wide eyes holding a giant oversized cheque with blurred squiggles instead of text, confetti falling, a tiny sign saying 'one listing' replaced by a single pinned paper, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: the location.",
+            "label": "#3",
+            "image_prompt": "Cartoon world map with a long dotted airplane path from an Indian city skyline to a foggy golden bridge city, a stern gatekeeper at a gate holding a clipboard, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: skills.",
+            "label": "#2",
+            "image_prompt": "Cartoon student buried under a mountain of maths textbooks and matrices on a blackboard, laptop showing a neural network diagram, sweating, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one: proof.",
+            "label": "#1",
+            "image_prompt": "Cartoon developer proudly holding a trophy next to a stack of research papers and a glowing open-source code repository on a monitor, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR manager with a clipboard and evil grin demanding a comically long scroll of experience requirements from a nervous fresher, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "Damn",
+          "crore",
+          "shit",
+          "hell",
+          "bullshit",
+          "ass",
+          "fucking",
+          "competitive"
+        ],
+        "hot_words": [
+          "seven",
+          "crore",
+          "Anthropic",
+          "Bengaluru",
+          "visa",
+          "PyTorch",
+          "papers",
+          "rare"
+        ],
+        "description": "Everyone is sharing the Rs 7 crore Anthropic researcher salary. Here's what's actually behind it: the real pay range, where the roles are, and the skills and proof you need. These jobs are rare and very competitive, so verify details on the official careers page before applying.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#Anthropic",
+          "#CareerAdvice",
+          "#MachineLearning",
+          "#IndianDevs"
+        ],
+        "caption": "Rs 7 crore AI researcher jobs are real, but rare. Maths, ML fundamentals, projects and papers are the path. Verify location and visa on the official page. #AI #Anthropic #CareerAdvice #MachineLearning",
+        "sources": [
+          {
+            "title": "Business Today: how much Anthropic pays, up to Rs 13.02 crore (H-1B filings)",
+            "url": "https://www.businesstoday.in/technology/news/story/from-engineers-to-product-managers-heres-how-much-anthropic-pays-with-salaries-up-to-rs13-02-crore-539575-2026-06-28"
+          },
+          {
+            "title": "Research Engineer/Research Scientist, Pre-training (Index Ventures listing)",
+            "url": "https://www.indexventures.com/startup-jobs/anthropic/research-engineerresearch-scientist-pre-training/"
+          },
+          {
+            "title": "Digit: Anthropic is hiring in India, how to apply",
+            "url": "https://www.digit.in/news/general/ai-may-replace-coders-but-anthropic-is-hiring-in-india-here-is-how-to-apply.html"
+          },
+          {
+            "title": "Anthropic careers",
+            "url": "https://anthropic.com/jobs"
+          }
+        ],
+        "fact_check": [
+          "Pre-training research listing shows USD 500k-850k per year -> Index Ventures / General Catalyst listing aggregators (aggregator figures, verify on Anthropic's careers page)",
+          "850k USD is roughly Rs 7.6 crore only at about Rs 89.5 per dollar -> my conversion; check the current exchange rate before publishing",
+          "The exact 'Rs 7.6 crore' headline figure was NOT found in any source I could open, including the lead link. The script therefore frames it as 'one listing' near 850k USD, not as a confirmed Anthropic offer. Check the lead article before publishing.",
+          "Some research postings are San Francisco-based, with remote considered case-by-case for exceptional candidates -> Anthropic research scientist postings",
+          "Anthropic's Bengaluru hiring is for applied AI and commercial roles, not research -> Digit, People Matters",
+          "Visa sponsorship terms were NOT found for any posting -> the script tells viewers to check themselves"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 143,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
