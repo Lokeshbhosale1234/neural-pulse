@@ -17734,6 +17734,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "faa7a028",
+      "created_at": "2026-12-09T13:32:37+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Google's Nano Banana 3 adds layers and object editing: what it means for students and creators",
+        "category": "ai_tools",
+        "angle": "Explain what is new (layers, precise object editing) and how students can use it for portfolios, project demos and design work. Tell them to try it hands-on and not just read about it. Also say what it means for Canva-style tools, since Canva just launched its own AI assistant.",
+        "why_now": "Google launched it within the last day or so. It has 1,143 points on Hacker News and coverage from the Google blog and TestingCatalog, so it is the strongest fresh AI tools story.",
+        "search_queries": [
+          "Nano Banana 3 Google launch features layers object editing",
+          "Nano Banana 3 availability India pricing free",
+          "Canva Cora AI assistant launch"
+        ],
+        "source_titles": [
+          "Nano Banana 3 (1143 pts)",
+          "Nano Banana 3 brings precise creative control to your images - blog.google",
+          "Google launches Nano Banana 3 with layers and object editing - TestingCatalog AI News"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHdDdmJ2LVByZ1JlbjJibHZkaEgwb3NGTWNnRG5jbV9ZZWxuQ1ZVM1gzaHZkaGtkOGZ5b3BJVHNIbUozX0k4QS0tb2pRRDZSWjQ1dk9EX0ZmNG15M0ZFdU9vLVZGNmpSajZ0bVk3WkpiblgtYWhrTUNRYW9CbHNUYUxMaFVtb2RTYTJwbFJYLWxGczI2cDhz?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Nano Banana 3 Just Added Layers. Your Portfolio Says Thanks",
+        "hook_type": "shock_stat",
+        "script": "Top three reasons Nano Banana 3 will save your design ass. Number three: layers. Google says it splits an image into layers, so you edit one part without wrecking the rest. No more redoing a whole poster for one damn typo. Number two: object editing. Tap, sketch or prompt to pick an object, then change its colour or font. Portfolio mockups, done. Your old all-nighter workflow was bullshit. Number one: transparent backgrounds and SVG exports. Icons, stickers, demo screenshots. Try it hands-on, don't just read about it. Reading feature lists is how you end up fucking unprepared. And Canva? Its AI assistant already makes layered, editable designs. Now Google's coming for that crap too. Competition is hell for them, great for you. Follow Neural Pulse, before Google adds layers to your excuses.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "NANO BANANA 3 SAVES YOUR",
+          "big": "DESIGN ASS"
+        },
+        "beats": [
+          {
+            "start": "Top three reasons",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie holding a glowing yellow banana like a magic wand in a messy hostel room full of laptops and chai cups, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: layers.",
+            "label": "#3",
+            "image_prompt": "A cartoon poster being peeled apart into floating transparent sheets like a stack of glass panes, a tiny stressed designer cheering beside a giant typo that is easily fixed, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: object editing.",
+            "label": "#2",
+            "image_prompt": "A cartoon student tapping a sneaker in a laptop mockup with a finger and the sneaker changing colour, portfolio screens floating around, exhausted all-nighter coffee cups in the background, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number one: transparent backgrounds",
+            "label": "#1",
+            "image_prompt": "A cartoon developer dragging cut-out icons and stickers onto an app demo screen on a big monitor, checkerboard transparent backdrop, confetti, cartoon style, no text or logos"
+          },
+          {
+            "start": "And Canva? Its",
+            "label": "",
+            "image_prompt": "A cartoon boxing ring where a big yellow banana character squares off with a friendly blue-purple paintbrush mascot while students cheer from the stands, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "A cartoon engineer shrugging deadpan next to a pile of stacked translucent layers labelled with nothing, labelled excuses crossed out, a banana peel on the floor, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "bullshit",
+          "fucking",
+          "crap",
+          "hell",
+          "layers"
+        ],
+        "hot_words": [
+          "Nano",
+          "Banana",
+          "layers",
+          "object",
+          "transparent",
+          "SVG",
+          "hands-on",
+          "Canva"
+        ],
+        "description": "Google's Nano Banana 3 can split images into editable layers and lets you select objects by tapping, sketching or prompting. Here is how students and early-career devs can use it for portfolios, project demos and design work, and what it means for Canva-style tools.",
+        "hashtags": [
+          "#shorts",
+          "#NanoBanana3",
+          "#Google",
+          "#Canva",
+          "#AItools",
+          "#StudentsIndia"
+        ],
+        "caption": "Nano Banana 3 adds layers and object editing. Don't just read about it, go try it. 🍌\n#NanoBanana3 #AItools #Canva #Students #Developers",
+        "sources": [
+          {
+            "title": "Google's Nano Banana 3 adds layers to take on pro image editing (TechCrunch)",
+            "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+          },
+          {
+            "title": "Canva's AI assistant can now call various tools to make designs for you (TechCrunch)",
+            "url": "https://techcrunch.com/2026/04/16/canvas-ai-assistant-can-now-call-various-tools-to-make-designs-for-you/"
+          },
+          {
+            "title": "Canva starts previewing a more powerful version of its AI assistant (Engadget)",
+            "url": "https://www.engadget.com/ai/canva-starts-previewing-a-more-powerful-version-of-its-ai-assistant-130000966.html"
+          }
+        ],
+        "fact_check": [
+          "Nano Banana 3 can break images into layers -> TechCrunch, Dec 8, 2026",
+          "Objects can be selected by tapping, sketching or prompting, and colour or font changed without affecting the rest of the image -> TechCrunch",
+          "It supports transparent backgrounds, stickers/icons and SVG export -> TechCrunch",
+          "Canva's AI assistant builds layered, editable designs -> TechCrunch and Engadget on Canva AI 2.0, April 16, 2026",
+          "Not verified, so not used in the script: any India-specific pricing or free-tier details for Nano Banana 3. A Canva 'Cora' assistant, and a Canva launch in December 2026. The only Canva launch I found was Canva AI 2.0 in April 2026, so the script says 'already' and not 'just launched'."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 158,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
