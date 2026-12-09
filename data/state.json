@@ -15923,7 +15923,7 @@
     {
       "id": "724c0dbc",
       "created_at": "2026-12-09T01:39:28+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Anthropic is hiring AI researchers at Rs 7.6 crore salary, and Indians can apply",
         "category": "ai_tools",
@@ -16048,7 +16048,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 143,
-      "publish_after": null,
+      "publish_after": "2026-12-11T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
