@@ -28,9 +28,37 @@ def client():
     )
 
 
+# Neural Pulse's own channel. Used to find the right YouTube connection when more than one
+# channel is connected (e.g. the Wealth Bytes clip channel), so uploads never go to the wrong one.
+NEURAL_PULSE_CHANNEL_ID = "UCdPZSQKZPx4HjLdt9cTonFQ"
+
+
+@lru_cache(maxsize=1)
+def _youtube_account() -> str:
+    pinned = env("COMPOSIO_YOUTUBE_ACCOUNT_ID", required=False)
+    if pinned:
+        return pinned
+    want = env("COMPOSIO_YOUTUBE_CHANNEL_ID", required=False) or NEURAL_PULSE_CHANNEL_ID
+    uid = env("COMPOSIO_USER_ID", required=False) or "default"
+    res = client().connected_accounts.list(user_ids=[uid], toolkit_slugs=["youtube"], statuses=["ACTIVE"])
+    ids = [getattr(a, "id", None) or a.get("id") for a in (getattr(res, "items", None) or res or [])]
+    for ca in ids:
+        try:
+            r = client().tools.execute("YOUTUBE_LIST_CHANNELS", {"part": "id", "mine": True}, user_id=uid,
+                                       connected_account_id=ca, dangerously_skip_version_check=True)
+        except Exception as e:
+            print(f"[composio] couldn't check YouTube account {ca}: {e}")
+            continue
+        if want in str(r.get("data")):
+            print(f"[composio] using YouTube account {ca} for channel {want}")
+            return ca
+    raise ComposioError(f"No connected YouTube account owns channel {want} (checked {ids}). "
+                        "Refusing to upload so the video can't land on another channel.")
+
+
 def _account_for(slug: str) -> str | None:
     if slug.startswith("YOUTUBE_"):
-        return env("COMPOSIO_YOUTUBE_ACCOUNT_ID", required=False) or None
+        return _youtube_account()
     if slug.startswith("INSTAGRAM_"):
         return env("COMPOSIO_INSTAGRAM_ACCOUNT_ID", required=False) or None
     return None
