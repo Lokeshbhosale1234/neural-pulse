@@ -17738,7 +17738,7 @@
     {
       "id": "faa7a028",
       "created_at": "2026-12-09T13:32:37+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Google's Nano Banana 3 adds layers and object editing: what it means for students and creators",
         "category": "ai_tools",
@@ -17860,7 +17860,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 158,
-      "publish_after": null,
+      "publish_after": "2026-12-12T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
