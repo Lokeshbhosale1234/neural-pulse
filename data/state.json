@@ -18815,6 +18815,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "8b0b0546",
+      "created_at": "2026-12-10T01:40:08+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Cisco Secure Email Gateway has an unauthenticated root RCE under active attack, plus Fortinet and .NET flaws this week",
+        "category": "coding_skills",
+        "angle": "Three serious bugs in one week (Cisco root RCE exploited in the wild, a Fortinet FortiManager auth bypass rated CVSS 9.6, and a .NET Framework code-execution flaw). Show students why secure coding and patching matter, and why cybersecurity is a strong career path. Give a short checklist covering patching, auth basics and where to start learning security.",
+        "why_now": "Active exploitation was reported in the last 48h, and it hasn't been covered on the channel.",
+        "search_queries": [
+          "Cisco Secure Email Gateway unauthenticated root RCE actively exploited",
+          "Fortinet FortiManager authentication bypass CVSS 9.6 exploited",
+          "NET Framework vulnerability unauthenticated remote code execution patch"
+        ],
+        "source_titles": [
+          "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation (42 pts)",
+          "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) (3 pts)",
+          ".NET Framework flaw lets unauthenticated attackers run code (81 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Three security bugs that prove patching isn't optional",
+        "hook_type": "question",
+        "script": "Top three security bugs that should make you patch your ass tonight. Number three: Microsoft's October update fixed several remote code execution bugs in .NET Framework. That means a stranger runs code on your machine. That update popup wasn't the enemy, damn. Number two: Fortinet's FortiManager had an authentication bypass, and attackers used it as a zero-day. One crafted SAML message, and they got admin access. A login page that doesn't check properly is just decoration, bullshit. And number one: Cisco Secure Email Gateway. One crafted email gave attackers root, and Cisco confirmed attacks in the wild. Someone's server got fucking owned by an email. Your checklist: patch fast, turn on multi-factor, validate every input. Start free with TryHackMe and OWASP. Boring as hell, but companies pay well to fix this crap. Follow Neural Pulse, before your fridge gets a CVE too.",
+        "card": {
+          "top": "TOP 3 BUGS",
+          "mid": "THAT PROVE YOU MUST",
+          "big": "PATCH NOW"
+        },
+        "beats": [
+          {
+            "start": "Top three security",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie at a messy desk at night, three red alarm lights flashing behind him, coffee mug, cartoon style, no text"
+          },
+          {
+            "start": "Number three: Microsoft's October",
+            "label": "#3",
+            "image_prompt": "Cartoon laptop with a sneaky robber in a mask climbing out of the screen while an ignored update popup bar sits at 0 percent, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: Fortinet's FortiManager",
+            "label": "#2",
+            "image_prompt": "Cartoon front door labeled with a cardboard sign that looks like a lock but is just a painting, a burglar casually walking through it, cartoon style, no text"
+          },
+          {
+            "start": "And number one: Cisco",
+            "label": "#1",
+            "image_prompt": "Cartoon giant envelope with a tiny skull on it smashing through a server rack, sparks flying, shocked engineer in the corner, cartoon style, no text or logos"
+          },
+          {
+            "start": "Your checklist: patch fast,",
+            "label": "",
+            "image_prompt": "Cartoon student at a laptop ticking off a glowing checklist, a shield icon floating above, friendly hacker-learning vibe, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon smart fridge wearing a tiny hacker mask, opening itself and throwing out milk, engineer facepalming, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "bullshit",
+          "fucking",
+          "crap",
+          "hell",
+          "root",
+          "zero-day"
+        ],
+        "hot_words": [
+          "patch",
+          "root",
+          "zero-day",
+          "authentication",
+          "multi-factor",
+          "TryHackMe",
+          "OWASP",
+          "Cisco"
+        ],
+        "description": "Cisco Secure Email Gateway, Fortinet FortiManager and .NET Framework all had serious security bugs this year, and attackers actively exploited two of them. Here's a quick checklist for students on patching, authentication basics and where to start learning security.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#infosec",
+          "#coding",
+          "#techindia",
+          "#patchnow"
+        ],
+        "caption": "Patch your stuff, or someone else will 'manage' it for you. Cybersecurity is a great career, so start learning today. #cybersecurity #infosec #coding #techindia #shorts",
+        "sources": [
+          {
+            "title": "SecurityWeek: Root RCE zero-day in Cisco Secure Email Gateway under active exploitation",
+            "url": "https://securityweek.com/root-rce-zero-day-in-cisco-secure-email-gateway-under-active-exploitation"
+          },
+          {
+            "title": "Rapid7: CVE-2026-76461 Cisco Secure Email Gateway exploited in the wild",
+            "url": "https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild/"
+          },
+          {
+            "title": "Rapid7: Fortinet FortiManager CVE-2026-24858",
+            "url": "https://www.rapid7.com/db/vulnerabilities/fortinet-fortimanager-cve-2026-24858"
+          },
+          {
+            "title": "Microsoft KB5127690: .NET Framework October 2026 update",
+            "url": "https://support.microsoft.com/help/5127690"
+          }
+        ],
+        "fact_check": [
+          "Cisco Secure Email Gateway flaw lets attackers gain root through a crafted email, and exploitation was confirmed in the wild -> SecurityWeek, Rapid7",
+          "FortiManager CVE-2026-24858 is an authentication bypass via crafted SAML message, exploited as a zero-day -> Rapid7",
+          "The October 13, 2026 .NET Framework update (KB5127690) fixed multiple remote code execution flaws -> Microsoft KB",
+          "NOT VERIFIED, so left out of the script: the 'this week' timing, the CVSS 9.6 figure for Fortinet, and any December .NET flaw. Searches showed Cisco in September and October, Fortinet CVE-2026-24858 rated about 9, and .NET fixes in October. I left out the Cisco CVSS 9.8 figure because Rapid7 is the only source for it. Check the brief's claims against Cisco, Fortinet and Microsoft advisories before posting."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 166,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
