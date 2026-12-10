@@ -18672,7 +18672,7 @@
     {
       "id": "528f33a3",
       "created_at": "2026-12-10T01:32:17+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "AI may cut 20 lakh IT jobs in India but create 40 lakh new roles: which skills land them",
         "category": "jobs_careers",
@@ -18806,7 +18806,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 164,
-      "publish_after": null,
+      "publish_after": "2026-12-12T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
