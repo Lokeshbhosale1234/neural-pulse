@@ -20945,6 +20945,144 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "dd8719e8",
+      "created_at": "2026-12-10T15:53:46+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "US firms offer Indian tech staff weaker layoff severance, and 7 in 10 don't know their terms",
+        "category": "jobs_careers",
+        "angle": "Give early-career developers a practical checklist before accepting an offer: read the notice period, severance and clawback clauses, and ask HR about layoff terms. Compare India with the US so freshers know what to negotiate.",
+        "why_now": "New survey results were published by ThePrint and Business Standard this week, while layoffs and Microsoft's buyout offer are in the news.",
+        "search_queries": [
+          "US firms offer less to Indian staff in layoffs severance survey",
+          "7 in 10 Indian tech employees don't know severance terms survey",
+          "India tech layoffs severance parity survey 2026"
+        ],
+        "source_titles": [
+          "US firms offer less to Indian staff in layoffs. Workers want severance parity, finds survey - ThePrint",
+          "Laid off from a tech firm in India? 7 in 10 don't know the severance terms - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMinwFBVV95cUxORllVakRlMGVBTUxjaEJZZ3dxVTNIVmJaVTA1RFJ4Njc5NVlERUZaY2ZqMlRBSzlrQXpPZkRqdDlMTjRCZXgtbnVQcFVpTU9nT1ZnWF9BejB2Z01YWU5CRDg1MVFQaDNwdVgtWWIwRDI0WXBodlY4LWxSTnB5QTZEQ0dMRTVpYXl3dndYbUxfV3ljOVFOY1FGVnptbXhYdXfSAaQBQVVfeXFMTkJOaEk4d2hRMjFzUm8zMjEyS24xQ2l1V1ZuVW1fM3VCaTFLQWJXSERWcU91X0tFWUJVVHpLc2FmMWZIM3FXd3pSQzJuU2NRRDkzNlNxbmdubHJ0NXlDaHpHUGx1V3JyV3VTTTM2dm9fTGE1QlBKT3lVRTlDRVdIRzh2OGNkU1FGOTM4UVVWV2huVkFIdHU5VGdRbkdQckpNVmZXZnk?oc=5",
+          "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTm15NzBvUlEyRmZnSVBsLTM4RzRQMnI2by13RG9FQnU0TFRWZUI1QjBzV29uS0lkSUl6MHd0NWlDX1A3WmcyaThBVGJhUVlocFh3WktwZ2hNZ1BfUzNOVFBBWGtuWmxnN3VsR0ZhcHpQblpCb0dpdTRYYXB0SXp3clRhUlB1aXJBSG5YLTVCdjZabXdjUjZQdzFRLWgxMDFkczUyenBSWjVQc2pHVVQtZEdYZEQwb0Fwc1M1Y2U3NTZmLVFlZ2FHYjlGakhPb0VjN3VjV29zTDI2T2dDMHdUNDV6ZFRqN1HSAewBQVVfeXFMUHNzQm43ZkRsbzBWdU1WaGQzRjRobGpEMVlwbVY1c29LNFVQOEpBV0swQXRWVlo2RkZ0ZG05MWc4ZU83Y0F3VEdIMTZaMUdOUFBrR3pGaHBuQ1ZIY2lLa0s0OUJJWVpNbVBGLUNWRU02aG05aVhyQTY0OWNwcFB5M2NXZ0hlQ2pBUkU0VFRQSTd3LTl3RWQzTkFvVHpwMk9DUDBSdlVrVjhTWUpqWTZ0U2Z2T0U5VEpUTFAwSm5VR2JjTzAwNEttQXR4UW42WUFYXzNjRHJDenc4Zm1Xdlcxb0xhdDRRY05kenJZbEQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your Offer Letter Might Screw You Over in a Layoff",
+        "hook_type": "news_flash",
+        "script": "Top four things to check before your offer letter screws your ass. Number four: the notice period. A Blind survey of about fourteen hundred Indian professionals found seventy-two percent heard about layoffs the same day, or the day before. Read your notice clause, because damn, hope is not a policy. Number three: severance. In another Blind survey, seventy percent of India-based staff said their company never shared India terms, or only showed US policy. Ask HR in writing. Silence is bullshit. Number two: clawbacks. Joining bonus, training bond, relocation. Check what you repay if you leave or get fired. Some contracts are pure hell. And number one: ask about layoff terms. Thirty-five percent said equal severance with US colleagues is their top demand. Ask what you'd get versus the US. If HR dodges, that's a fucking answer. Follow Neural Pulse, before HR sends you a friendly crap 'quick sync' invite.",
+        "card": {
+          "top": "TOP 4 CHECKS",
+          "mid": "BEFORE YOU SIGN AN OFFER",
+          "big": "LAYOFF TERMS"
+        },
+        "beats": [
+          {
+            "start": "Top four things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie squinting at a gigantic offer letter scroll with tiny print, a smirking cartoon HR robot in the background, cozy messy office, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number four: the",
+            "label": "#4",
+            "image_prompt": "Cartoon employee at a desk being handed a cardboard box by a manager while a giant calendar page flips with one day left, office chaos, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: severance.",
+            "label": "#3",
+            "image_prompt": "Cartoon split scene: a fat bag of money on a US side and a sad small coin purse on an India side, engineer scratching head between them, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: clawbacks.",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer chained by a ball-and-chain shaped like a giant coin labelled with a dollar-rupee swirl, a bonus gift box snapping like a mousetrap, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer confidently asking a sweating HR person across a desk, HR hiding behind a stack of paper, a tiny magnifying glass, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer waving goodbye with a coffee mug while a calendar invite envelope with a creepy smile floats toward him, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "bullshit",
+          "hell",
+          "fucking",
+          "crap",
+          "seventy-two"
+        ],
+        "hot_words": [
+          "seventy-two",
+          "seventy",
+          "severance",
+          "notice",
+          "clawbacks",
+          "thirty-five",
+          "HR",
+          "US"
+        ],
+        "description": "A Blind survey of India-based professionals found about seven in ten say their employer never shared India-specific severance terms. Here's a four-point checklist to run before you sign: notice period, severance, clawbacks, and asking HR about layoff parity with the US. Survey is self-reported by Blind users, so treat it as indicative.",
+        "hashtags": [
+          "#shorts",
+          "#layoffs",
+          "#techjobs",
+          "#freshers",
+          "#india",
+          "#careeradvice"
+        ],
+        "caption": "Read your offer letter before the layoff email reads you. Notice, severance, clawbacks: check all three. #layoffs #freshers #techindia #careeradvice",
+        "sources": [
+          {
+            "title": "7 in 10 India Professionals Haven't Been Told Their Severance Terms (Blind)",
+            "url": "https://www.teamblind.com/blog/7-in-10-india-professionals-havent-been-told-their-severance-terms-and-top-demand-is-parity-with-u-s-peers/"
+          },
+          {
+            "title": "Laid off from a tech firm in India? 7 in 10 don't know the severance terms (Business Standard)",
+            "url": "https://www.business-standard.com/amp/finance/personal-finance/laid-off-from-a-tech-firm-in-india-7-in-10-don-t-know-the-severance-terms-126121000292_1.html"
+          },
+          {
+            "title": "US firms offer less to Indian staff in layoffs (ThePrint)",
+            "url": "https://theprint.in/feature/us-firms-indian-staff-layoffs-workers-severance-parity-survey/3123155/"
+          },
+          {
+            "title": "72% of layoffs in India are done in American fire-at-will style (Blind)",
+            "url": "https://www.teamblind.com/blog/72-of-layoffs-in-india-are-done-in-american-fire-at-will-style-with-no-legal-notice"
+          }
+        ],
+        "fact_check": [
+          "About 70% of India-based respondents (of 2,602) say employers never officially shared India severance terms or only shared US/global policy -> Blind blog, Business Standard",
+          "About 35% named equal severance duration with US colleagues as their top demand -> Blind blog, via search summary",
+          "72% of 1,396 Indian professionals were told of layoffs the same day or one day before -> Blind survey (late 2025), Storyboard18/TechStory",
+          "Surveys are self-selected Blind app users, not representative samples -> noted in description",
+          "Clawback and notice-period checks are practical advice, not statistics -> opinion"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 178,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
