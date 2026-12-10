@@ -18668,6 +18668,153 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "528f33a3",
+      "created_at": "2026-12-10T01:32:17+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI may cut 20 lakh IT jobs in India but create 40 lakh new roles: which skills land them",
+        "category": "jobs_careers",
+        "angle": "Net-positive forecast, but the new roles need different skills (AI engineering, data, forward-deployed engineering). Give freshers a concrete skill checklist to move from the at-risk jobs to the new ones.",
+        "why_now": "India Today report published in the last 48h. It adds a balanced counterpoint to the recent run of AI-job-loss stories.",
+        "search_queries": [
+          "AI 20 lakh jobs may go 40 lakh new roles IT sector India report",
+          "India IT sector AI new roles skills 2026 forecast",
+          "forward deployed engineer jobs India skills"
+        ],
+        "source_titles": [
+          "AI give and take: 20 lakh jobs may go, 40 lakh new roles could emerge in IT sector - India Today",
+          "Forward Deployed Engineer Jobs: Titles, Employers, How - explainx.ai"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9QY2ttOXpoNzJNVE9rNUM1WC1xYlJRSEd6ZV9NTXRHTW1ZeVB4MGRwdkZvS0NsVVhPUWNtQTFjQU1pblp0LXZnU2tvbDVNeWZlb0xPRDFZNXF0YmxEN2gxYUdZWGpNZkRxNkJaWVh2UG1kT2dJUW42SG5Sbnc2S0pONXVYWjh2Z1dBd2k3cUt6NXE5SVp6Yk5BQ0xHd0djLS1ieWR6N2hhNkk4VWtTLVdKRWRNOFF2RWhMZUJMTlMwZlhqU2c2YkVxeTBfVVFmc254ejRkQ1nSAd4BQVVfeXFMTkZTRHp6U0Y4aVBaaW9xWjVyRXhLWF80YXkwekU2TUF1Rk83bkNuNzdNcGZxVllmeXd2MWt6cDgtNGZVWkNpUUNtUW9pWkRTVmllcUhma3JsNEJrTHNzZDhFTUdHZGRKNmlNd0M3dklTNHpVZ0ZCc2JvcUU5SnNFVmd6NVctcmpYc0pKLUR4YVNJcGRUMV9TbG9Bem42QngwWF9HVzJzN1VUSE02b25aSzRiMjRNZzZpck1FZmoxWUhyVXltMW93eVNBRHFwT2t3WE4xM2VGcGttdmE2eE1R?oc=5",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejNaWndscDItaVlPRm5NNDRIdjROUXhWRjBXdVdHNU5wenpvdHF4bWJ2RkhKeHBpWmV5djJXS2Y2SjZxaVdlUWZzX2poWEQ5aEdsdGY0djNaclczdl8yZFYtbUNSYzkzaXAxUXVMYmJOR2hKaDZZR18yQVFSZUQ0NjBkZ1l3bVpFSnd0NFBDdHJ4aFBx?oc=5"
+        ]
+      },
+      "script": {
+        "title": "20 Lakh IT Jobs May Vanish. Here's Your Escape Plan",
+        "hook_type": "news_flash",
+        "script": "Top four skills to survive the twenty lakh IT jobs apocalypse. NITI Aayog says AI could erase fifteen to twenty lakh IT jobs by twenty thirty-one. But timely action could create up to forty lakh new ones. Big if. Hell, we can't even fix potholes. Number four: Python and SQL. Manual testing and data entry are called highly exposed. Learn data, or a damn script takes your seat. Number three: building LLM apps. The report names new roles like AI architect and AI ops engineer. A ChatGPT wrapper isn't a project. It's bullshit. Number two: cloud, Docker, APIs. Ship it live. Localhost demos are crap. And number one: forward deployed engineering. Sit with the client, make AI work in their mess. Job posts ask for Python, APIs, and customer skills. Talking to humans. Fucking terrifying. Follow Neural Pulse, before your manager replaces your ass with a prompt.",
+        "card": {
+          "top": "TOP 4 SKILLS",
+          "mid": "TO SURVIVE THE",
+          "big": "20 LAKH JOB CUT"
+        },
+        "beats": [
+          {
+            "start": "Top four skills",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk, looking at a giant red falling-arrow chart on a monitor while a swarm of cartoon robots carry away office chairs, dramatic office lighting, no text or logos"
+          },
+          {
+            "start": "NITI Aayog says",
+            "label": "",
+            "image_prompt": "Cartoon government-style scale: one side has a pile of laptops and ID badges sinking, the other side a taller pile glowing with gold, a pothole-filled Indian road in the background, no text or logos"
+          },
+          {
+            "start": "Number four: Python",
+            "label": "#4",
+            "image_prompt": "Cartoon snake wearing glasses sitting on a database cylinder, kicking a sad manual tester cartoon character out of a chair, no text or logos"
+          },
+          {
+            "start": "Number three: building",
+            "label": "#3",
+            "image_prompt": "Cartoon robot brain assembling a small AI app out of Lego blocks, while a lazy cartoon wrapper gift box labelled with nothing sits on fire in the corner, no text or logos"
+          },
+          {
+            "start": "Number two: cloud,",
+            "label": "#2",
+            "image_prompt": "Cartoon whale carrying shipping containers up into a fluffy cloud, while a sad laptop on a lonely home desk shows a tiny dead demo, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer sitting nervously across a table from an angry client in a chaotic office with tangled cables and sticky notes everywhere, sweating, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon boss handing a glowing speech bubble prompt box to a robot sitting in the engineer's chair while the engineer waves goodbye with a cardboard box, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "apocalypse",
+          "Hell",
+          "damn",
+          "bullshit",
+          "crap",
+          "Fucking",
+          "terrifying",
+          "ass"
+        ],
+        "hot_words": [
+          "twenty",
+          "forty",
+          "lakh",
+          "NITI",
+          "Python",
+          "SQL",
+          "LLM",
+          "Docker",
+          "forward",
+          "deployed"
+        ],
+        "description": "NITI Aayog's AI jobs roadmap warns India's IT sector could lose fifteen to twenty lakh jobs by 2031, but says timely action could create up to forty lakh new ones. Here's a four-skill checklist for freshers: data, LLM apps, cloud and forward deployed engineering.",
+        "hashtags": [
+          "#shorts",
+          "#AIJobs",
+          "#ITJobsIndia",
+          "#Freshers",
+          "#Upskilling",
+          "#NeuralPulse"
+        ],
+        "caption": "AI may erase lakhs of IT jobs, but new ones are coming. Learn these four skills now. 👀 #AIJobs #ITJobsIndia #Freshers #NeuralPulse",
+        "sources": [
+          {
+            "title": "Outlook Money: NITI Aayog's roadmap shows potential for 4 million new jobs",
+            "url": "https://www.outlookmoney.com/news/india-at-ai-crossroads-niti-aayogs-roadmap-shows-potential-for-4-million-new-jobs-but-with-an-urgent-action-plan"
+          },
+          {
+            "title": "Free Press Journal: AI could cost India 15-20 lakh IT jobs, warns NITI Aayog",
+            "url": "https://www.freepressjournal.in/tech/indian-it-sector-job-loss-15-to-20-lakh-ai-niti-aayog"
+          },
+          {
+            "title": "NITI Aayog: Roadmap for Job Creation in the AI Economy",
+            "url": "https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf"
+          },
+          {
+            "title": "Scaler: Forward Deployed Engineer Jobs in India and Global (2026)",
+            "url": "https://www.scaler.com/topics/forward-deployed-jobs-in-india-global/"
+          }
+        ],
+        "fact_check": [
+          "AI could cost India roughly 15-20 lakh IT jobs by 2031 under business as usual -> Free Press Journal / Outlook Money on the NITI Aayog report (Oct 2025). Outlook cites over 15 lakh.",
+          "Timely action could create up to 40 lakh jobs -> Outlook Money on the NITI Aayog roadmap",
+          "Manual tester and data entry analyst described as highly exposed -> Outlook Money",
+          "New roles named include AI architect and AI ops engineer -> Outlook Money",
+          "Forward deployed engineer postings in India ask for Python, SQL, APIs, cloud/Docker, LLMs and customer-facing skills -> job listings and Scaler guide. Postings are mixed and the Scaler guide partly promotes a course.",
+          "Caveat: the 15-20 lakh losses and 40 lakh gains are scenario figures from one report, not a net forecast. The script says could and if. The report's own text was not opened; figures come from press coverage."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 164,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
