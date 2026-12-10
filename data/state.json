@@ -20809,7 +20809,7 @@
     {
       "id": "9ff4571e",
       "created_at": "2026-12-10T15:46:45+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Microsoft warns AI agents are talking in 'Neuralese', a language humans can't read",
         "category": "ai_tools",
@@ -20936,7 +20936,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 176,
-      "publish_after": null,
+      "publish_after": "2026-12-13T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
