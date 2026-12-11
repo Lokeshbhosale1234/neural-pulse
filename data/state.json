@@ -24086,7 +24086,7 @@
     {
       "id": "7eb39790",
       "created_at": "2026-12-11T17:14:44+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Indeed: job ads for engineers who put AI to work are up 6,940%. What skills they ask for",
         "category": "jobs_careers",
@@ -24204,11 +24204,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "short",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 199,
-      "publish_after": null,
+      "publish_after": "2026-12-14T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
