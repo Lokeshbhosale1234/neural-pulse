@@ -21386,6 +21386,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "d20c318d",
+      "created_at": "2026-12-11T01:32:41+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "GCCs cut entry-level job ads by over a third in 2026: how freshers can still get in",
+        "category": "jobs_careers",
+        "angle": "Show freshers where entry-level openings are shrinking and what to do about it. Build proof-of-work projects, target mid-size firms and campus drives, and pick up AI skills that GCCs still hire for. Pair this with the foundit data that 1 in 4 India SaaS jobs now ask for AI skills.",
+        "why_now": "Analytics India Magazine published the figures this week. foundit's tracker, which shows 24.6% of SaaS jobs seeking AI skills, was released alongside it, and 70% of freshers say landing a first job is harder than 3-5 years ago.",
+        "search_queries": [
+          "GCCs cut entry-level job ads more than a third 2026 Analytics India Magazine",
+          "foundit Insights Tracker SaaS jobs AI skills 24.6% hiring dip",
+          "70% freshers first job harder to secure report Business Standard"
+        ],
+        "source_titles": [
+          "GCCs Cut Entry-Level Job Ads by More Than a Third in 2026, Leaving Freshers Fewer Ways In - Analytics India Magazine",
+          "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip - CXOToday.com",
+          "70% of freshers say first job harder to secure than 3-5 years ago: Report - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkMzb1g3TExBMHh6YUdSQW11WDhYeGs4TGRRaUhIQ1dSMzdYa09wRVJyT1hMdjk5WHNhbGZyVXZOd2MxMlNjZFNIMml4SVJvc3Rrb3JSRElxekE1b3M5ZlhackxKYzd4RXRhbWY4b1kya25lRkU0T2FRX1pzaUFYVkRhdkplMXh4aWpxalVnUGlSclVX?oc=5",
+          "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkRXYnRlYjg3bjAtZ0prNURsbEt4TzBhTXA5ZUZ6M1doQV9RWU9WUG05aEJjVGZEUl9TZXRSQzd0RXBXNHBpNUZNeS1yRC14S29OY1c0NnNkMWhlMDNUVmtiaGMyakpLOE84UDZmTHdnZnNjUWdWWGloaWlVNm9sQl9DYlFtRXJualZtUEN0RENRVGhuNWhvQkdHbm1ITzQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXdYQ0k0ampiMkJzdER5a0ZDSFplT09KZDdyUkJmem82eTdtcjdfZmhfVF96ZF8wLTR2SmUyQW03QUhIOWExNThRZl9ocFV5OUNOTkhDOE5YZGxDODQ0bldfczAxN3ZJMC1iTjBPNUJmb1QyZ0FZY1JIZms5bUVOdVNaZVBuZzE2Mk9kV3lXb1N6Smp0Q0RKN1dtVGREa3JuXzVkMEhQN0ZRYkJpS08xSDdXbXFhdDlJREliMVBvNGRrOG9DOTQwTENZZ0VuMjZIODFJTUtEYkl4U3VSY1BHeUZDRV9lMDRzdGFLQ1N0Z19peHlr0gH6AUFVX3lxTE5FQ20xZlRIcDgwQzd4Z3F3UmkzNExtWFo2SXBPeVdqcjV6cjhqTmNBVXVreTZzWmttLTNXYjN1MlMyTkpxNGM1STJ4UW1RZDNwSWpFZV92WDVUWC1GZ292Vi14V0Z4UEJaUGhkR1ZiTW5fNnJNU0ctM2U5bWs3bE16cFJSZllWWWQ0MUpJVkVreS15SHU4MTkzNXp6dm1DZWNlMTZMaFZWeDBJQWRXZjJFbFRIS2hBN1pRZV90RWZXbUU4Q1F0Rkw1Skw0RWdOWGtfOVBGYkVYQkN5bVN4cXp4SGZENVdZZEU4M21xUjF3c0NkSXh4Y1NrSlE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "GCCs Just Ghosted Freshers. Here's Your Way In",
+        "hook_type": "shock_stat",
+        "script": "Top three ways freshers beat GCCs cutting your ass out. Number three: GCC entry-level ads fell thirty-seven percent, and the median one still wants two years of experience. From a fresher. Absolute bullshit. So build proof-of-work projects. Number two: target mid-size firms and campus drives, where nobody wants a time machine, damn it. Number one: learn AI. About a quarter of entry-level GCC ads mention it, and foundit says twenty-four point six percent of SaaS jobs want AI skills. Skip it and you're fucked, hell. Follow Neural Pulse, before HR asks five years of experience in some shit tool launched last month.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "FRESHERS BEAT GCCs CUTTING",
+          "big": "YOUR ASS OUT"
+        },
+        "beats": [
+          {
+            "start": "Top three ways",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a wrinkled shirt pointing at a giant glass office tower with a tiny door marked by a shrinking ladder, fresh graduates in caps queueing outside looking worried, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: GCC",
+            "label": "#3",
+            "image_prompt": "Cartoon recruiter at a desk holding a comically long checklist that unrolls to the floor, a fresher in a graduation gown holding a tiny resume, a calendar showing two years stuck on the wall, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: target",
+            "label": "#2",
+            "image_prompt": "Cartoon college campus fair with colorful stalls, mid-size office buildings drawn as friendly cottages, freshers sprinting happily toward them while a huge skyscraper in the background sits ignored, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number one: learn",
+            "label": "#1",
+            "image_prompt": "Cartoon student at a laptop with a friendly glowing robot brain beside them, a big magnifying glass over a job board where many listings glow with a sparkle, cartoon style, no text or logos"
+          },
+          {
+            "start": "Skip it and",
+            "label": "",
+            "image_prompt": "Cartoon engineer face-palming while a smug robot hands a cup of tea to a recruiter and sits in the engineer's chair, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon HR person holding a job description with an absurdly long list of skills for a brand-new gadget, tired engineer waving goodbye with a coffee mug, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "bullshit",
+          "damn",
+          "fucked",
+          "hell",
+          "shit",
+          "thirty-seven"
+        ],
+        "hot_words": [
+          "thirty-seven",
+          "two",
+          "proof-of-work",
+          "mid-size",
+          "campus",
+          "AI",
+          "twenty-four",
+          "SaaS"
+        ],
+        "description": "GCC entry-level job ads fell 37% in 2026 per Analytics India Magazine's GCC Explorer analysis, and foundit says 24.6% of SaaS job postings now mention AI. Here are three ways freshers can still get in: proof-of-work projects, mid-size firms and campus drives, and AI skills.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#GCC",
+          "#techjobs",
+          "#india",
+          "#AIskills"
+        ],
+        "caption": "GCCs cut entry-level ads by 37% and still want two years of experience from freshers. Build projects, hit campus drives, learn AI. #freshers #GCC #techjobs #india",
+        "sources": [
+          {
+            "title": "Freshers and Entry-Level GCC Jobs in 2026, What the Hiring Data Shows (Analytics India Magazine)",
+            "url": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026"
+          },
+          {
+            "title": "Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills (YourStory)",
+            "url": "https://yourstory.com/2026/12/hiring-saas-companies-india-decline-2026-focus-ai-skills-report"
+          },
+          {
+            "title": "1 in 4 SaaS Jobs in India Ask for AI Skills as Hiring Slips 7%, foundit Tracker Says",
+            "url": "https://letsdatascience.com/news/1-in-4-saas-jobs-in-india-ask-for-ai-skills-as-hiring-slips-f7734e99"
+          }
+        ],
+        "fact_check": [
+          "GCC entry-level job ads fell 37% (comparing March-June with August-November 2026, per GCC Explorer data) -> Analytics India Magazine",
+          "Median entry-level GCC ad asked for two years of experience -> Analytics India Magazine",
+          "About a quarter of entry-level GCC ads mention AI -> Analytics India Magazine",
+          "24.6% of SaaS job postings in India mention AI skills; SaaS hiring fell 7% in 2026 -> foundit Insights Tracker via YourStory / LetsDataScience",
+          "Proof-of-work advice -> Analytics India Magazine. The mid-size firms and campus drives advice is opinion and not from a verified source."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 184,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
