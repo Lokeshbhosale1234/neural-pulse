@@ -132,7 +132,11 @@ toward the viewer. Swear at situations, companies, bosses, HR, layoffs, bad code
 FORMAT
 - Prefer a countdown: "Top 5 ..." or "Top 3 ..." items, each item starting with "Number five:", "Number four:" ...
   "And number one:". If the topic doesn't fit a list, do a story rant in 4-6 beats instead (no numbers).
-- First sentence = the hook and the title of the list, e.g. "Top five signs your company is about to fire your ass."
+- FIRST LINE = a scroll-stopper: a problem, shock or dare aimed at the viewer, never a news-anchor opening.
+  Good: "A recruiter just looked at your resume for 7 seconds. And rejected your ass." /
+        "You got a better offer. Great. Now wait 90 days." / "Ask ChatGPT how many R's are in strawberry."
+  Bad: "Infosys announced today that..." / "In this video we will discuss..."
+  For countdown videos, the list is announced in the first or second sentence.
 - Every item: one line of fact/situation + one sarcastic punchline.
 - End with: "Follow {name}, before <a short joke tied to the topic>."
 - {lo}-{hi} words total. Write numbers the way they are spoken ("five", "two lakh").
@@ -175,7 +179,7 @@ WHAT HAS WORKED ON THIS CHANNEL:
 {revision}
 {PICKLE_SPEC}
 Return ONLY JSON:
-{{"title": "<= 60 chars, curiosity-driven, no colon-style news headline", "hook_type": "{choices['hook_type']}",
+{{"title": "5 WORDS OR FEWER, curiosity-driven, talks to the viewer, NO colon, no 'What it means', e.g. 'Your resume dies in 7 seconds', 'Why ChatGPT can't count', 'Notice period is a trap'", "hook_type": "{choices['hook_type']}",
  "script": "full narration", "card": {{...}}, "beats": [...], "shock_words": [...], "hot_words": [...],
  "description": "2-3 sentence YouTube description", "hashtags": ["#shorts", "...max 6"],
  "caption": "Instagram caption, 1-2 lines + hashtags",
@@ -190,6 +194,11 @@ def validate_pickle(s: dict, choices: dict) -> dict:
         if not s.get(k):
             raise ValueError(f"script missing '{k}'")
     s["script"] = re.sub(r"\s+", " ", s["script"]).strip()
+    if ":" in s["title"]:  # "X: Y" news-style titles -> keep the meatier half
+        a, b = (x.strip() for x in s["title"].split(":", 1))
+        s["title"] = a if len(a.split()) >= 3 else b
+    if len(s["title"].split()) > 7:  # keep titles short even if the writer ignores the rule
+        s["title"] = " ".join(s["title"].split()[:6])
     s["hook_type"] = choices["hook_type"]
     s["style"] = "pickle"
     beats = [b for b in s["beats"] if isinstance(b, dict) and b.get("image_prompt")]

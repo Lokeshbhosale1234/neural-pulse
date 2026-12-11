@@ -124,12 +124,15 @@ Topics already covered recently (do NOT repeat): {recent_topics(state) or 'none'
 Category performance weights (higher = has performed better, prefer these but keep variety): {category_weights}
 Allowed categories: {CFG['categories']}
 
-Choose the {n} best topics. A good topic: genuinely new (last ~48h), matters to Indian students/young devs,
-has concrete facts or numbers, and lets us add a useful takeaway (not just repeat the news).
+Choose the {n} best topics. MIX: about half must be EVERGREEN "why/how" topics that stay interesting for months
+(e.g. why ChatGPT can't count letters, why your resume gets rejected in 7 seconds, how notice periods trap you,
+how salary negotiation works for freshers) - these do NOT need to come from the trending list, mark them "evergreen": true.
+The other half: NEWS from the list - genuinely new (last ~48h), concrete facts or numbers, "evergreen": false.
+Every topic must matter to Indian students/young devs and give a useful, practical takeaway (not just repeat the news).
 Avoid: rumours, politics, tragedies, celebrity gossip, anything you can't verify.
 
 Return JSON: {{"topics": [{{"headline": "...", "category": "<one allowed category>",
-"angle": "the specific takeaway for our audience", "why_now": "...",
+"angle": "the specific takeaway for our audience", "why_now": "...", "evergreen": true|false,
 "search_queries": ["2-3 queries to verify facts"], "source_titles": ["matching titles from the list"]}}]}}"""
     data = llm.ask_json("You are a sharp editor for a tech news channel. Output JSON only.", prompt, max_tokens=2500)
     topics = data.get("topics", [])[:n]
