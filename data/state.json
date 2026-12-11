@@ -23945,6 +23945,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "538c5cfc",
+      "created_at": "2026-12-11T16:56:56+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your resume gets rejected in 7 seconds: what ATS and recruiters actually scan for",
+        "category": "jobs_careers",
+        "angle": "Explain how ATS parsing and a recruiter's quick skim work, then give freshers a checklist: single-column layout, keywords copied from the job description, 2 quantified project bullets, and a GitHub link. Add what to cut, such as photos, skill-rating bars and long objectives.",
+        "why_now": "Entry-level job ads are shrinking (GCCs cut fresher ads by over a third in 2026), so each application has to count. Campus and off-campus hiring season is also running now.",
+        "evergreen": true,
+        "search_queries": [
+          "how ATS resume parsing works recruiter 7 seconds eye tracking study",
+          "ATS friendly resume format for freshers India",
+          "resume mistakes that get freshers rejected"
+        ],
+        "source_titles": [
+          "GCCs Cut Entry-Level Job Ads by More Than a Third in 2026, Leaving Freshers Fewer Ways In - Analytics India Magazine"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkMzb1g3TExBMHh6YUdSQW11WDhYeGs4TGRRaUhIQ1dSMzdYa09wRVJyT1hMdjk5WHNhbGZyVXZOd2MxMlNjZFNIMml4SVJvc3Rrb3JSRElxekE1b3M5ZlhackxKYzd4RXRhbWY4b1kya25lRkU0T2FRX1pzaUFYVkRhdkplMXh4aWpxalVnUGlSclVX?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your resume dies in 7 seconds",
+        "hook_type": "news_flash",
+        "script": "A recruiter just looked at your resume for seven seconds. And rejected your ass. Four fixes. Number four: one column only. Sidebars can make parsers read your resume out of order. Damn. Number three: copy keywords from the job description. Exact skills, not vibes. ATS is Control F with trust issues. Number two: two project bullets with numbers. Cut load time by forty percent. Not hardworking team player. That's bullshit. And number one: add your GitHub link. No link? Your projects don't exist, and you're fucked. Also cut the crap: photos, skill bars, long objectives. Ninety percent Python? Of what, hell? Follow Neural Pulse, before HR ghosts you again.",
+        "card": {
+          "top": "4 FIXES FOR",
+          "mid": "YOUR 7 SECOND",
+          "big": "RESUME"
+        },
+        "beats": [
+          {
+            "start": "A recruiter just",
+            "label": "",
+            "image_prompt": "Cartoon bored recruiter at a messy desk glancing at a resume with a giant stopwatch, resume being tossed into a bin, office background"
+          },
+          {
+            "start": "Number four: one column",
+            "label": "#4",
+            "image_prompt": "Cartoon robot scanner reading a two-column resume and spitting out a jumbled alphabet soup of words, confused expression"
+          },
+          {
+            "start": "Number three: copy keywords",
+            "label": "#3",
+            "image_prompt": "Cartoon suspicious robot holding a giant magnifying glass over a job description, highlighting matching words in a resume"
+          },
+          {
+            "start": "Number two: two project",
+            "label": "#2",
+            "image_prompt": "Cartoon fresher proudly pointing at a rising bar chart on a laptop showing a speed improvement, while a generic buzzword balloon pops"
+          },
+          {
+            "start": "And number one: add",
+            "label": "#1",
+            "image_prompt": "Cartoon laptop with a glowing cat-shaped code repository icon and a link chain, sweating student next to an empty folder"
+          },
+          {
+            "start": "Also cut the crap:",
+            "label": "",
+            "image_prompt": "Cartoon trash can filled with a passport photo, glowing skill-rating bars and a long paragraph scroll, exhausted engineer tossing them in"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer waving goodbye while a ghost-shaped HR person floats away holding a phone"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Damn",
+          "bullshit",
+          "fucked",
+          "crap",
+          "hell",
+          "seven"
+        ],
+        "hot_words": [
+          "seven",
+          "one",
+          "keywords",
+          "GitHub",
+          "numbers",
+          "photos",
+          "forty",
+          "ATS"
+        ],
+        "description": "Recruiters spend about seven seconds on a first resume skim, and ATS parsers can scramble fancy layouts. Here's a four-point fresher checklist: one column, keywords from the job description, quantified project bullets and a GitHub link, plus what to cut.",
+        "hashtags": [
+          "#shorts",
+          "#resume",
+          "#ATS",
+          "#freshers",
+          "#careertips",
+          "#placements"
+        ],
+        "caption": "Your resume gets about 7 seconds. Make them count. #resume #ATS #freshers #placements #careertips",
+        "sources": [
+          {
+            "title": "HR Dive: Eye-tracking study shows recruiters look at resumes for 7.4 seconds",
+            "url": "https://www.hrdive.com/news/eye-tracking-study-shows-recruiters-look-at-resumes-for-7-seconds/541582/"
+          },
+          {
+            "title": "TheLadders Eye-Tracking Study",
+            "url": "https://www.bu.edu/com/files/2018/10/TheLadders-EyeTracking-StudyC2.pdf"
+          },
+          {
+            "title": "Jobscan: Can ATS read tables and columns?",
+            "url": "https://www.jobscan.co/blog/resume-tables-columns-ats/"
+          }
+        ],
+        "fact_check": [
+          "Recruiters spent about 7.4 seconds on the initial resume screen (2018 study; I rounded it to 'seven seconds') -> TheLadders eye-tracking study / HR Dive",
+          "Columns, text boxes and tables can make ATS parsers read content out of order. This is contested: some vendors say modern ATS handle two columns fine, so the script says 'can' -> Jobscan, Enhancv, RecruitBPM",
+          "ATS generally can't read text inside images, skill bars or rating graphics -> Jobscan / Enhancv ATS guides",
+          "Caveat: the 7-second study comes from a career site with a commercial interest, and I found no independent replication. The 'Control F' line, keyword advice, bullet-metrics advice and GitHub advice are opinion or best practice, not measured facts"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 197,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
