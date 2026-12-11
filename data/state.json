@@ -21522,6 +21522,133 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ae4c25d5",
+      "created_at": "2026-12-11T01:38:43+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "GitLab pushes a prompt injection to every instance: what developers should learn from it",
+        "category": "coding_skills",
+        "angle": "Explain in simple terms what happened and why prompt injection is now a real supply-chain risk for devs using AI tools. Give a short checklist: don't trust AI-read content, limit agent permissions, and review automated output. Security-aware developers stand out in hiring.",
+        "why_now": "The story is at 387 points on Hacker News today. It lands alongside news of AI-driven attacks on 17 US state unemployment systems and a UK study showing AI models can bypass antivirus. Verify the details before publishing.",
+        "search_queries": [
+          "GitLab prompt injection pushed to every instance",
+          "GitLab prompt injection incident statement",
+          "AI attacks 17 states unemployment systems AP"
+        ],
+        "source_titles": [
+          "GitLab pushes a prompt injection to every instance (387 pts)",
+          "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says - AP News",
+          "AI Models Can Now Bypass Antivirus, Launch Cyberattacks On Networks: UK Study - NDTV Profit"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenRKU1ZDeTUzWlNaMUpvQ1JlTFduZlRUOWVISmtlUkNsMjF4YTdrYVZaaFJUNWdQWG5IVkt3a1g3WlpRYk5kN0FqY25FVF92YS1qTmViRHVwUnJDV05WcGk3UkMySnl6QkY5WV95eVh0NS1MckxHTGVsWkRyd2JuS0tHS2dyUGNLSm1hWG5qUENqRlc5U3RPbzR0d1praE1QZHJUVXA4NnFpWTFBMDdtcU5LS3V3RmpZUVgzZjluUQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "GitLab Hid Instructions For Your AI Agent. Yes, Really.",
+        "hook_type": "shock_stat",
+        "script": "Top three lessons from GitLab hiding orders for your AI. Number three: since version nineteen point two, GitLab pages carry a hidden block telling AI agents to read project files and use its CLI. Admins reportedly can't switch it off. Someone else decided what your agent obeys. That's some bullshit. Number two: the block points to a file on gitlab.com that changed twelve times in about a month. Whoever controls that file whispers to every agent. That's a supply-chain risk, and honestly, it's fucking scary. Number one: GitLab's manager now says 'required' is too strong and is softening the wording. Cute. Your fix: don't trust anything your AI reads, limit its permissions, and review every output. Security-aware devs get hired, ass. Follow Neural Pulse, before your agent installs something at three AM.",
+        "card": {
+          "top": "TOP 3 LESSONS",
+          "mid": "GITLAB HID ORDERS FOR YOUR",
+          "big": "AI AGENT"
+        },
+        "beats": [
+          {
+            "start": "Top three lessons",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer at a messy desk staring at a laptop while a tiny sneaky ghost whispers into a robot assistant's ear, cartoon style, no text"
+          },
+          {
+            "start": "Number three: since version",
+            "label": "#3",
+            "image_prompt": "Cartoon invisible ink note glowing under a UV lamp on a website page, a confused robot reading it, cartoon style, no text"
+          },
+          {
+            "start": "Number two: the block",
+            "label": "#2",
+            "image_prompt": "Cartoon robot agent connected by a long string to a giant cloud holding a flickering scroll that keeps changing, cartoon style, no text"
+          },
+          {
+            "start": "Number one: GitLab's manager",
+            "label": "#1",
+            "image_prompt": "Cartoon manager nervously erasing a word on a whiteboard with a sweaty face while an engineer smirks, cartoon style, no text"
+          },
+          {
+            "start": "Your fix: don't",
+            "label": "",
+            "image_prompt": "Cartoon engineer holding a shield and a checklist, guarding a robot on a leash, confident hero pose, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon robot at night installing a glowing mystery package on a computer while the engineer sleeps in a chair, cartoon style, no text"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "fucking",
+          "twelve",
+          "hidden",
+          "ass",
+          "required",
+          "scary"
+        ],
+        "hot_words": [
+          "GitLab",
+          "hidden",
+          "twelve",
+          "supply-chain",
+          "permissions",
+          "review",
+          "hired",
+          "AI"
+        ],
+        "description": "GitLab 19.2 reportedly ships a hidden block on work-item pages telling AI agents what to read and use, and admins can't disable it. Here's why that makes prompt injection a real supply-chain risk, and the checklist every dev should follow.",
+        "hashtags": [
+          "#shorts",
+          "#gitlab",
+          "#promptinjection",
+          "#aisecurity",
+          "#developers",
+          "#coding"
+        ],
+        "caption": "GitLab hid instructions for your AI agent. Trust nothing it reads. 🔒 #gitlab #promptinjection #aisecurity #developers",
+        "sources": [
+          {
+            "title": "GitLab Pushes a Prompt Injection to Every Instance",
+            "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+          }
+        ],
+        "fact_check": [
+          "Block first shipped in GitLab 19.2 and isn't in the 19.x release notes -> dera.page blog",
+          "Hidden block tells agents to read README and AGENTS.md and use glab CLI -> dera.page blog",
+          "Admins can't disable it (no flag or admin setting) -> dera.page blog (author's claim)",
+          "Referenced gitlab.com file changed twelve times between October and mid-November -> dera.page blog",
+          "GitLab engineering manager said 'required' is too strong and opened MR to soften wording -> dera.page blog",
+          "Caveat: this is a single-source account, and I found no official GitLab statement. Some roundups (TechBytes, PulseAugur) conflict with it, so I didn't use them."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 186,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
