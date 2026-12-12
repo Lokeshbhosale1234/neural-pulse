@@ -24517,6 +24517,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "af7c9e3c",
+      "created_at": "2026-12-12T01:32:18+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI is shrinking fresher jobs: how companies can grow revenue without hiring, and which skills still get you in",
+        "category": "jobs_careers",
+        "angle": "Explain the 'growth without hiring' pattern: AI tools and GCC/offshore models let IT firms grow revenue while headcount stays flat, so entry-level roles shrink first. Give 3 practical moves: build a deployed project portfolio, learn to use AI coding tools and review their output, and target roles in AI, data, and cloud where hiring is still growing. The foundit tracker says 1 in 4 SaaS jobs now ask for AI skills.",
+        "why_now": "This week's reports show 1 in 4 SaaS jobs in India demand AI skills while sector hiring moderates. Analytics India Magazine looks at IT revenue vs jobs, and CNBC TV18 reports about 40,000 tech layoffs in India in 2026. The topic stays relevant for months, though the framing is not a repeat of any recent story.",
+        "evergreen": true,
+        "search_queries": [
+          "foundit insights tracker SaaS jobs AI skills India",
+          "India IT firms revenue growth vs headcount 2026",
+          "India tech layoffs 40,000 2026 CNBC TV18"
+        ],
+        "source_titles": [
+          "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker - BusinessLine",
+          "Growing without hiring: India's IT firms, revenue vs jobs - Analytics India Magazine",
+          "India’s tech layoffs hit 40,000 in 2026: AI, cost cuts reshape the jobs market - CNBC TV18"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcGItZ2xpbm5VajZkeURoRHhfOVA1d01qbm1iXzBNRWJDaDR5MnUyUUswYzBPU1ZETGM0T2tycUZoNnlTdGpoQ2hsNDlRaG5QWk42ZThsQU1YR3QzaUJGQjFheUlZTGw0YkhmX0owYkRRd3Frelo1ellGV0FKRGxHTDRXajhUekpCb1RRSXBUTEgyZWZfVFJ4NTY4WXlsdVVsVG1kUkNFdk85LUZ3dnNvVEx0Vk5fN3pxUGVXakV3dHdUN3RDVzNmdjVVdDFzYVBvRVQ5dVlLZkllQUt6UGNyb0lHak4zc3lzSnZndklBMzlDaVZzQlVJRHN30gGAAkFVX3lxTE9GNmRDZUg0UnY4aDJLTW94Wk10R2JFUW5jdTJQV1U1TG5USUUweHZ6VHd1LV9vZ28xb3F3cXlBdDRlR1Y5cllNOGtxVlFDQjZWU2VsVncxYzctNW9CMXhBbmVldGtPYWJyaXdUMWRNTnQ5bFQ1cFpZWnppSTVCRWR4a3NBdHl0elAwUzBpYUp3dUZnOWZ4X0tsd2xOVmRuZ2RtTU5xamFXbzM4ckJxc2c3S1RlU3JxcXBMUjdhZ3ZkTHNZQ1BsdFVYbm0tSkgyNGdDNGl0ZXcyR1NIXzBCbExoYVVlcGVTeWhzZUQ1MVlEeTBnODZrbU9Xc0xjOGhMT3k?oc=5",
+          "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OX0t5X0I2UUlBZV92bWJ1M1RyVmRtOUJ0ZWJiN2cta1pyNDAyQ195dTFPTDJDN0RvSGdLQk1rWUVPQlZSUEwwMWZtM20xYkhSMGFhX2RlNWNzVWhBSnhka05GUjVBcVZ4SDA3VmpwOWhzcERBUnc?oc=5",
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXpUSG1FOXc3M081T1dUYWpiaGdKcHNZQkcwQkxiTS0zV2IwZFVPZzM2ZDZoNDJjNXVIa2V1MndtdjcwTDQ0cFNvdEEwbnR0aUVfQzBidVVpRWpvczIyYlBKcGJsNFZ0aDBCcmgybWpSbVlsNi02ZGtLTnZZM2RyOFgzTDNGZk5SY0hzMGkxM2JvLUVPQTJmLXNjRVVldjFrZW96RjJkRFF1SERPblZ2THpnWl93V3k0SUQzdDdXcnDSAcYBQVVfeXFMUHhQY01fandMaHIxQW81V2gtV2podFZLOVNSR196VDZ1dDhfUkdFVERPbWc3RlBXdkpnNWgwUDhqZ2pLTEJMS1dFWmoyX3lzSUozb0o2V24tLVhSYUxUTWVVeHYzamIwaV9Vem5mTDlDVnR3RTRucGFyckdyY0tGTlI2SVo0eThMTHRjRDdGYkJ4S29wTmRpZS1BMW5jTGZFb2Z5TFNSMlMxZ3E5RDdza0ZPNkdYRHRTTHRLM211SGNQRmExS2ZR?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Why freshers can't get hired",
+        "hook_type": "news_flash",
+        "script": "Why can't you get hired while IT companies keep making money? Here are three moves, after one ugly fact. TeamLease projects tech revenue up six percent for FY27, but headcount up only two. Growth without hiring. Freshers get squeezed first. Damn. Number three: aim at AI, data and cloud. Foundit says SaaS hiring rose fourteen percent in twenty twenty-five. Learn-Java-and-pray is bullshit. Number two: learn AI coding tools, then review their output. AI code is confident, wrong, and often crap. Just like your manager. Number one: deploy a real project. Not a tutorial clone. A live link beats ten certificates. What the hell is a certificate going to do? Build it, or get fucked by the resume filter, ass. Follow Neural Pulse, before a chatbot signs your offer letter.",
+        "card": {
+          "top": "TOP 3 MOVES",
+          "mid": "WHEN COMPANIES GROW WITHOUT",
+          "big": "HIRING YOU"
+        },
+        "beats": [
+          {
+            "start": "Why can't you",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a desk watching a giant money graph go up while an empty office chair row stays the same, deadpan face, flat colourful cartoon style"
+          },
+          {
+            "start": "TeamLease projects tech revenue",
+            "label": "",
+            "image_prompt": "Cartoon cash fountain next to a tiny group of employees in an office, one lonely fresher outside the glass door holding a resume, cartoon style"
+          },
+          {
+            "start": "Number three: aim at",
+            "label": "#3",
+            "image_prompt": "Cartoon signposts pointing to AI brain, database and cloud, with a crowd of graduates running toward them while an old Java coffee cup sign crumbles, cartoon style"
+          },
+          {
+            "start": "Number two: learn AI",
+            "label": "#2",
+            "image_prompt": "Cartoon robot confidently handing a developer a pile of buggy code with smoking errors, developer squinting with a magnifying glass, cartoon style"
+          },
+          {
+            "start": "Number one: deploy a",
+            "label": "#1",
+            "image_prompt": "Cartoon student proudly holding a laptop showing a live website, behind them a pile of certificates being shredded by a recruiter's machine, cartoon style"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon chatbot in a suit signing an offer letter at an HR desk while a shocked fresher watches, cartoon style"
+          }
+        ],
+        "shock_words": [
+          "Damn",
+          "bullshit",
+          "crap",
+          "hell",
+          "fucked",
+          "ass",
+          "two"
+        ],
+        "hot_words": [
+          "six",
+          "two",
+          "fourteen",
+          "AI",
+          "cloud",
+          "deploy",
+          "project",
+          "certificates"
+        ],
+        "description": "Indian IT is growing revenue while headcount barely moves, so entry-level roles shrink first. Three practical moves: target AI, data and cloud, learn AI coding tools and review their output, and ship a deployed project. Data from TeamLease and foundit.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#freshers",
+          "#techjobs",
+          "#india",
+          "#coding"
+        ],
+        "caption": "Revenue goes up, hiring doesn't. Here are 3 moves for freshers. #AI #freshers #techjobs #india",
+        "sources": [
+          {
+            "title": "Analytics India Magazine: Indian IT is growing without expanding workforce",
+            "url": "https://analyticsindiamag.com/it-services/indian-it-is-growing-without-expanding-workforce-and-why-it-may-be-irreversible"
+          },
+          {
+            "title": "Business Today: Indian IT's fresher hiring slump signals structural shift",
+            "url": "https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21"
+          },
+          {
+            "title": "TelecomLive: AI skills headline SaaS hiring blitz (foundit data)",
+            "url": "https://telecomlive.in/web/?p=983994"
+          },
+          {
+            "title": "Kotak Neo: Nasscom says IT firms can raise revenue without hiring at the same pace",
+            "url": "https://www.kotakneo.com/news/sectors/nasscom-indian-it-firms-revenue-growth-without-hiring-ai-impact-on-jobs/"
+          }
+        ],
+        "fact_check": [
+          "TeamLease projects tech industry growing 6.1% in FY27 with headcount up only 2.3% -> search summary of TeamLease 2026-27 report (secondary coverage; confirm against the original report before posting)",
+          "SaaS hiring rose 14% in 2025 per foundit -> TelecomLive, Jan 8 2026",
+          "The brief's '1 in 4 SaaS jobs ask for AI skills' could NOT be verified. Sources only say SaaS is nearly a fifth of tech openings. I left it out of the script.",
+          "Revenue growing while headcount stays roughly flat at the big Indian IT firms -> Analytics India Magazine, Business Today, Kotak Neo/Nasscom (Nasscom argues the sector still hires, so the picture is mixed)"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 204,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
