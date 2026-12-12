@@ -27193,6 +27193,134 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "b38e73fc",
+      "created_at": "2026-12-12T15:56:18+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI-generated code 'works' but fails in production: the review habits that get freshers hired",
+        "category": "coding_skills",
+        "angle": "Explain the common failure modes of AI-written code (hallucinated APIs, missing edge cases, insecure defaults, no tests) and give a 4-step checklist students can use to review and test AI output. Show how doing this in a GitHub project or interview makes you stand out when companies cut junior hiring.",
+        "why_now": "GPT-6.3 Astra and other new models are pushing 'autonomous coding' claims, and companies are hiring for people who can verify AI work, not just prompt it.",
+        "evergreen": true,
+        "search_queries": [
+          "common failure modes of AI generated code study",
+          "how to review AI generated code checklist",
+          "AI code security vulnerabilities research percentage"
+        ],
+        "source_titles": [
+          "GPT-6.3 Astra (1603 pts)",
+          "If AI Replaces Junior Developers, Where Will Senior Developers Come From? - ADTmag"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekEzNHFITDNQdU54UFRybjRRbW1RYWJGWUM4OXJVcmJKbTlldV9nX2sySU5uU1Y2WjczdDl5Uy1PYnctODl1UXpRVUwxdE5TUzRGX011T1ZJWkxnSmxFdEdwTVJTYUhNRjJMMlE2VFZWTWh2RlZyc0VDVmFrc21CUHRhcm5ISWJDSnk1X283Q3NyLURCNTZ2eE5wSmlmU2xUNTdieElfOU1lMHk0ZXpBclhOVDZRUlo1Wm1qQXpn?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your AI code is lying",
+        "hook_type": "contrarian",
+        "script": "Your AI code works perfectly. Until production kicks your ass. Top four review steps that get freshers hired. Number four: verify every import. One study found about twenty-two percent of packages suggested by open-source models didn't even exist. Imaginary libraries. Pure crap. Number three: break it. Empty input, null, huge numbers. AI tests the happy path only. Real users are chaos, damn it. Number two: hunt security holes. Veracode found about forty-five percent of AI coding tasks produced vulnerable code. Hardcoded keys, open endpoints. Shipping that is bullshit. And number one: write tests. Put them in your GitHub README, and tell interviewers what the AI got wrong. Junior hiring is tight, so paste-and-pray freshers get fucking ignored. Follow Neural Pulse, before Copilot reviews your resignation letter.",
+        "card": {
+          "top": "TOP 4 STEPS",
+          "mid": "TO REVIEW AI CODE",
+          "big": "OR GET REJECTED"
+        },
+        "beats": [
+          {
+            "start": "Your AI code",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer at a desk, laptop showing a green checkmark while the server room behind him is on fire, deadpan expression, flat cartoon style"
+          },
+          {
+            "start": "Number four: verify",
+            "label": "#4",
+            "image_prompt": "Cartoon developer opening a box labeled with a question mark; a ghost made of code libraries floats out, office chaos, cartoon style"
+          },
+          {
+            "start": "Number three: break",
+            "label": "#3",
+            "image_prompt": "Cartoon hammer smashing a laptop-shaped robot while a tiny stick-figure user walks a chaotic path through empty boxes and giant numbers, cartoon style"
+          },
+          {
+            "start": "Number two: hunt",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer with a magnifying glass finding a giant golden key taped to the front door of a glowing server, thieves sneaking in, cartoon style"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon student proudly showing a laptop with a green test-passing board to an impressed interviewer in a small office, confetti, cartoon style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon robot handing a smug engineer a resignation letter at a desk, coffee mug spilling, cartoon style"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "crap",
+          "damn",
+          "bullshit",
+          "fucking",
+          "ignored",
+          "percent"
+        ],
+        "hot_words": [
+          "production",
+          "imports",
+          "edge",
+          "security",
+          "tests",
+          "GitHub",
+          "forty-five",
+          "twenty-two"
+        ],
+        "description": "AI-written code often runs fine on your laptop and still breaks in production. Here's a four-step review checklist (verify imports, break it, hunt security holes, write tests) that makes your GitHub projects and interviews stand out.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#coding",
+          "#placements",
+          "#developers",
+          "#india"
+        ],
+        "caption": "AI code 'works' until it doesn't. Review it like a pro, get hired. #AI #coding #freshers #developers",
+        "sources": [
+          {
+            "title": "Veracode: AI-Generated Code Poses Major Security Risks in Nearly Half of All Development Tasks",
+            "url": "https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/"
+          },
+          {
+            "title": "We Have a Package for You! Package Hallucinations by Code Generating LLMs (arXiv 2406.10279)",
+            "url": "https://arxiv.org/html/2406.10279v3"
+          }
+        ],
+        "fact_check": [
+          "About 45% of AI code generation tasks produced security vulnerabilities (100+ LLMs, 80 tasks) -> Veracode 2025 GenAI Code Security Report; the 2026 edition says 44%",
+          "Average package hallucination rate is at least 5.2% for commercial models and 21.7% for open-source models -> arXiv 2406.10279 v3",
+          "The 'Junior hiring is tight' line is the premise given in the brief, not independently verified. I kept it as a loose opinion rather than a number."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 220,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
