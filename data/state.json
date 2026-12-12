@@ -24521,7 +24521,7 @@
     {
       "id": "af7c9e3c",
       "created_at": "2026-12-12T01:32:18+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why AI is shrinking fresher jobs: how companies can grow revenue without hiring, and which skills still get you in",
         "category": "jobs_careers",
@@ -24648,7 +24648,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 204,
-      "publish_after": null,
+      "publish_after": "2026-12-15T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
