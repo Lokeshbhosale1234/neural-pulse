@@ -27321,6 +27321,135 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "16651084",
+      "created_at": "2026-12-12T16:08:42+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "One in four SaaS jobs in India now asks for AI skills as SaaS hiring falls 7%: foundit data",
+        "category": "jobs_careers",
+        "angle": "Hiring in SaaS is down 7%, but about 25% of openings ask for AI skills. Tell students which AI skills show up in those listings (for example LLM APIs, prompt and eval design, data handling, automation) and give a simple plan to add one AI project to their resume this month.",
+        "why_now": "The foundit report was published in the last couple of days and is covered by Storyboard18 and Rediff. It gives concrete numbers on where fresher hiring is moving.",
+        "evergreen": false,
+        "search_queries": [
+          "foundit SaaS hiring down 7% AI skills one in four openings",
+          "foundit insights tracker SaaS jobs India AI skills",
+          "SaaS hiring India AI skills in demand Rediff"
+        ],
+        "source_titles": [
+          "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit - Storyboard18",
+          "SaaS Hiring Down 7%, AI Skills & Specialization in Demand - Rediff MoneyWiz"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHo3d19NanhMNVF2OFhxQ0kxSXYydkw1TDVTVm9QX3puYXhXNEJkNU5XbnlWaHQ3VUF6UXJIRkVGZU9kbkI2WFNVSkNqZXZma3dNX3ozV0hCVEEzMGdRQjgyZjA1RFVPczNsdWVteGtpSnNta3VxaTZkb1BNLV9CN0l6bU1DRG41cU5maUFvTGhOMmpVd0xUZXlRU0NHcks5dTFTeVNEcy1wdU9PbllPNGJOM1BYdVlfN1gwZGE0TnZ3TG40OFVmd1NpRmY3SjFER21kVmNMMl9WS19kZ0Y00gHfAUFVX3lxTE40ejd3X01qeEw1UXY4WHFDSTFJdjJ2TDVMNVNWb1Bfem5heFc0QmQ1TldueVZodDdVQXpRckhGRUZlT2RuQjZYU1VKQ2pldmZrd01fejNXSEJUQTMwZ1FCODJmMDVEVU9zM2x1ZW14a2lKc21rdXFpNmRvUE0tX0I3SXptTUNEbjVxTmZpQW9MaE4yalV3TFRleVFTQ0dySzl1MVN5U0RzLXB1T09uWU80Yk4zUFh1WV83WDBkYTROdndMbjQ4VWZ3U2lGZjdKMURHbWRWY0wyX1ZLX2RnRjQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZk4wclZ5cjFMOUpRbHJuVHZmcldHVmptSkVWNHJIMVRVelR0Nmh1Yno4bmxCT1BLcWlyZ2hGcjh5TTJfR3AxOFZjOGRuMkV1MVNHbFplNlpJZ3VqdWxaTmtSblZLS2pqQTFJWW5oV1N2YkczYnA2RDBIck5paFZVVDFvWV9OYnA3S2hFTGZIdFdOa3FBZ1dQQmFEMTZVQTl5c0RWbUNfN3LSAa4BQVVfeXFMTm1mdEZUZjV5RGlvSmhPX1g1cmh5dlhkUTJMZlR2TlZubVBpYVFrNmtnbDI3cVdTQ0xMd0xTbGc5RzBhMWJYV2lPbzJramtFcjFzTGsySHdQUmVHR25yWmhNZnVYMFdualF6SEJsMjg2M05TN3lvMktKNjVsYlRCVnlqbXkwWXo3a2thR2ZEaDViZ1ZQR2ZITkIxVWdhZEdmS3hqTEJIWHMyZ2NmcHJR?oc=5"
+        ]
+      },
+      "script": {
+        "title": "SaaS jobs want this skill",
+        "hook_type": "question",
+        "script": "Your SaaS job hunt just got a plot twist, and it's bullshit. Top three AI skills SaaS recruiters want. Hiring is down seven percent, but about one in four openings, twenty-four point six percent, ask for AI skills, says foundit. Number three: machine learning. Twelve percent of listings. Your fifth to-do app is crap. Number two: AI integration. Eleven percent. Plug a model into a real product. Less theory, more ass in code. And number one: generative AI and LLMs. Fifteen percent. This month, build one small LLM app, add test questions, push it to GitHub. A weekend, not a fucking masters. Hell, that's cheaper than therapy. Follow Neural Pulse, before your resume says proficient in vibes.",
+        "card": {
+          "top": "TOP 3 AI SKILLS",
+          "mid": "SAAS RECRUITERS WANT",
+          "big": "LEARN THEM"
+        },
+        "beats": [
+          {
+            "start": "Your SaaS job",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer at a messy desk staring at a laptop showing a falling red arrow chart, cold chai cup, fluorescent office light, deadpan face"
+          },
+          {
+            "start": "Number three: machine learning.",
+            "label": "#3",
+            "image_prompt": "Cartoon stack of five identical to-do app phones piled in a dustbin while a sad developer shrugs, flat colorful cartoon style"
+          },
+          {
+            "start": "Number two: AI integration.",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer plugging a glowing brain-shaped cable into a big SaaS dashboard machine, sparks flying, funny panic"
+          },
+          {
+            "start": "And number one: generative",
+            "label": "#1",
+            "image_prompt": "Cartoon student with a laptop building a small chatbot over a weekend, pizza boxes and energy drinks around, proud tired grin, GitHub-style octopus-cat mascot-free"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon resume paper with a goofy vibes-themed skill badge and a sweating recruiter holding a magnifying glass, comedic office background"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "crap",
+          "ass",
+          "fucking",
+          "Hell",
+          "seven",
+          "vibes"
+        ],
+        "hot_words": [
+          "seven",
+          "twenty-four",
+          "foundit",
+          "machine",
+          "integration",
+          "generative",
+          "LLMs",
+          "GitHub"
+        ],
+        "description": "SaaS hiring in India is down seven percent, but about one in four openings now asks for AI skills, per the foundit Insights Tracker. Here are the top three AI skill areas in those listings and a one-month plan to add an LLM project to your resume.",
+        "hashtags": [
+          "#shorts",
+          "#techjobs",
+          "#AI",
+          "#SaaS",
+          "#indiantech",
+          "#fresher"
+        ],
+        "caption": "SaaS hiring is down 7%, but 1 in 4 openings wants AI skills. Build one LLM project this month. #shorts #techjobs #AI #SaaS #fresher",
+        "sources": [
+          {
+            "title": "YourStory: Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills",
+            "url": "https://yourstory.com/2026/12/hiring-saas-companies-india-decline-2026-focus-ai-skills-report"
+          },
+          {
+            "title": "CXOToday: foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip",
+            "url": "https://cxotoday.com/ai/foundit-dec-2026-24-6-of-india-saas-jobs-seek-ai-skills-amid-7-hiring-dip/"
+          },
+          {
+            "title": "LetsDataScience: 1 in 4 SaaS Jobs in India Ask for AI Skills as Hiring Slips 7%",
+            "url": "https://letsdatascience.com/news/1-in-4-saas-jobs-in-india-ask-for-ai-skills-as-hiring-slips-f7734e99"
+          }
+        ],
+        "fact_check": [
+          "SaaS hiring in India down 7% year on year in 2026 (after 14% growth in 2025) -> YourStory / CXOToday",
+          "24.6% of SaaS postings mention AI skills (about one in four) -> CXOToday / YourStory",
+          "Generative AI/LLMs in 15% of postings, ML/AI 12%, AI integration/application development 11% -> CXOToday coverage of the foundit Insights Tracker",
+          "Caveat: I found only press coverage of the tracker, not the primary report. The 'build one small LLM app, add test questions, push to GitHub' plan is advice, not a claim about listings."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 222,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
