@@ -24661,7 +24661,7 @@
     {
       "id": "80d4b63d",
       "created_at": "2026-12-12T01:39:47+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "OpenAI launches GPT-6.3 Astra, about 1 point behind Claude Fable 5.2 at roughly 4x lower cost per task: what students should do",
         "category": "ai_tools",
@@ -24785,7 +24785,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 206,
-      "publish_after": null,
+      "publish_after": "2026-12-15T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
