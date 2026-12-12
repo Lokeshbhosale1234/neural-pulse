@@ -24657,6 +24657,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "80d4b63d",
+      "created_at": "2026-12-12T01:39:47+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "OpenAI launches GPT-6.3 Astra, about 1 point behind Claude Fable 5.2 at roughly 4x lower cost per task: what students should do",
+        "category": "ai_tools",
+        "angle": "Cheaper near-frontier models change what students and indie devs can build. Explain cost per task vs raw benchmark score, why a 1-point gap rarely matters in practice, and how to pick a model for a project. Suggest trying both on a small project and comparing cost and quality instead of following hype.",
+        "why_now": "OpenAI announced GPT-6.3 Astra in the last day or so. Fortune, Reuters and CNBC all covered it, and it hit 1,097 points on Hacker News. A separate HN thread (223 points) compares it with Claude Fable 5.2 on cost. Verify the benchmark and pricing claims before publishing, since the 4x figure comes from a community post.",
+        "evergreen": false,
+        "search_queries": [
+          "GPT-6.3 Astra pricing benchmark",
+          "GPT-6.3 Astra vs Claude Fable 5.2 cost per task",
+          "OpenAI GPT-6.3 Astra launch Reuters"
+        ],
+        "source_titles": [
+          "GPT-6.3 Astra (1097 pts)",
+          "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task (223 pts)",
+          "OpenAI launches new flagship model GPT-6.3 Astra - Fortune",
+          "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your side project got cheaper",
+        "hook_type": "news_flash",
+        "script": "Your side project just got five times cheaper, and nobody told your broke ass. The New Stack ran one test: Claude Fable five point two against OpenAI's GPT six point two Astra. Fable scored three fifty-nine. Astra, three fifty-seven. Two damn points. Fable's bill: seven dollars sixty. Astra's: one dollar forty-five. That's over five times more, because Fable burned nineteen thousand reasoning tokens. Astra used eight hundred thirty. Benchmark score is topper's marks. Cost per task is your actual bill. A tiny gap won't matter when your app dies from your own shitty code. Caveat: each model ran once. Tiny sample. So don't trust hype, or me. That's bullshit science either way. Pick a small project. Run both. Compare cost and quality. Choose the winner, not your fucking favourite brand. Your wallet is already pissed enough. Follow Neural Pulse, before your free credits vanish like hell.",
+        "card": {
+          "top": "AI MODEL SHOWDOWN",
+          "mid": "TWO POINTS APART BUT",
+          "big": "5X CHEAPER"
+        },
+        "beats": [
+          {
+            "start": "Your side project",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian developer in a cramped hostel room staring at a laptop, piggy bank cracking open with coins flying out, chaotic and funny"
+          },
+          {
+            "start": "The New Stack ran",
+            "label": "",
+            "image_prompt": "Cartoon boxing ring with two robots in gloves, one wearing a fancy crown, one in a budget hoodie, tiny scoreboard showing nearly equal bars"
+          },
+          {
+            "start": "Fable's bill: seven",
+            "label": "",
+            "image_prompt": "Cartoon giant restaurant bill receipt scroll next to a tiny receipt, a shocked waiter and a stack of coins versus a single coin"
+          },
+          {
+            "start": "Benchmark score is",
+            "label": "",
+            "image_prompt": "Cartoon classroom with a smug topper holding a trophy while a student holds a thick electricity bill, deadpan expression"
+          },
+          {
+            "start": "Caveat: each model",
+            "label": "",
+            "image_prompt": "Cartoon scientist with a tiny sample test tube and a huge magnifying glass, one lonely data point on a chart, skeptical eyebrow"
+          },
+          {
+            "start": "Pick a small",
+            "label": "",
+            "image_prompt": "Cartoon student at a desk running two laptops side by side, calculator and coins between them, a winner ribbon on the cheaper one"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon free credits meter melting like ice cream in the sun on a laptop screen, exhausted developer shrugging"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "shitty",
+          "bullshit",
+          "fucking",
+          "pissed",
+          "hell",
+          "five"
+        ],
+        "hot_words": [
+          "five",
+          "three",
+          "Two",
+          "seven",
+          "dollar",
+          "tokens",
+          "cost",
+          "Run",
+          "both"
+        ],
+        "description": "A New Stack test pitted GPT-6.2 Astra against Claude Fable 5.2 on three tasks. Fable scored two points higher but cost over five times more. Here's how to judge cost per task instead of chasing benchmarks, and how to test both models on your own project.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#GPT",
+          "#Claude",
+          "#coding",
+          "#students"
+        ],
+        "caption": "Two points on a benchmark vs five times the bill. Test both models on your own project before following hype. #AI #GPT #Claude #students #coding",
+        "sources": [
+          {
+            "title": "AI Weekly (republishing The New Stack): GPT-6.2 Astra Ties Fable 5.2 on Three Tasks at One-Fifth Cost",
+            "url": "https://aiweekly.co/alerts/gpt-62-astra-ties-fable-52-on-three-tasks-at-one-fifth-cost"
+          }
+        ],
+        "fact_check": [
+          "Test compared GPT-6.2 Astra and Claude Fable 5.2 on three tasks, 359 possible points -> aiweekly.co (New Stack republish), Nov 23, 2026",
+          "Fable 5.2 scored 359, Astra 357, a two-point gap -> same source",
+          "Fable cost $7.60, Astra $1.45, about 5.2x ('more than five times') -> same source",
+          "Fable used over 19,000 reasoning tokens, Astra 830 -> same source",
+          "Each model ran once per task, so the sample is small -> same source",
+          "WARNING: no source found for 'GPT-6.3 Astra', a '1 point' gap, or '4x' cost. The script uses the verified 6.2 figures instead."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 206,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
