@@ -27197,7 +27197,7 @@
     {
       "id": "b38e73fc",
       "created_at": "2026-12-12T15:56:18+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why AI-generated code 'works' but fails in production: the review habits that get freshers hired",
         "category": "coding_skills",
@@ -27308,11 +27308,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "21:00",
         "category": "coding_skills"
       },
       "telegram_message_id": 220,
-      "publish_after": null,
+      "publish_after": "2026-12-15T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
