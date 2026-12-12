@@ -27325,7 +27325,7 @@
     {
       "id": "16651084",
       "created_at": "2026-12-12T16:08:42+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "One in four SaaS jobs in India now asks for AI skills as SaaS hiring falls 7%: foundit data",
         "category": "jobs_careers",
@@ -27441,7 +27441,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 222,
-      "publish_after": null,
+      "publish_after": "2026-12-16T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
