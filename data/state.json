@@ -27786,6 +27786,150 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "928bab5f",
+      "created_at": "2026-12-13T01:32:09+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'AI skills' are now in 1 of 4 job ads, and how to build a proof-of-work portfolio recruiters trust",
+        "category": "jobs_careers",
+        "angle": "Listing AI tools on a resume isn't enough. Recruiters screen for shipped projects. Build 2-3 small projects that use an LLM API, put them on GitHub with a clear README and a live demo link, and describe the problem each one solves and the measurable result. This beats a certificate list for freshers.",
+        "why_now": "Hiring is shifting toward AI-skilled candidates while overall hiring is soft, so students need to show skills in a way that stands out. This is an evergreen how-to, so it stays useful for months.",
+        "evergreen": true,
+        "search_queries": [
+          "how recruiters evaluate GitHub projects for freshers India",
+          "AI portfolio projects for entry-level developers",
+          "what do hiring managers look for in fresher developer portfolio"
+        ],
+        "source_titles": [
+          "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit - Storyboard18",
+          "AI Is Creating 2 Kinds Of Workers: One Is Getting Richer, Other Falls Behind - NDTV"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3BOQldWSW9QVVdqUm1GNTBOWEk0OHhYRmw0SWkyblNXclJDTDRSWmM1OFdSZXRHcEI3NThhR2V2ckRYNHdRTVhsLUhjQktpRzdLVWUwZ3NIQnFabFdOMVI5ZFB6SGhoR24xcy1VUWtNdXB6YkJWQ0l6V0U4N0lSQ3BTTGNwYzBPdTY2Wkw5NTZBMVktdFVlZloyWWgzOF9ERGtrMXhWdFlub3VWekZTblpiTGJrY3p0STd3NmZEWEx0LS12N2Vxc0hhRW9QeW5aN3JIc3N3VTVGUdIB3wFBVV95cUxONHo3d19NanhMNVF2OFhxQ0kxSXYydkw1TDVTVm9QX3puYXhXNEJkNU5XbnlWaHQ3VUF6UXJIRkVGZU9kbkI2WFNVSkNqZXZma3dNX3ozV0hCVEEzMGdRQjgyZjA1RFVPczNsdWVteGtpSnNta3VxaTZkb1BNLV9CN0l6bU1DRG41cU5maUFvTGhOMmpVd0xUZXlRU0NHcks5dTFTeVNEcy1wdU9PbllPNGJOM1BYdVlfN1gwZGE0TnZ3TG40OFVmd1NpRmY3SjFER21kVmNMMl9WS19kZ0Y0?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXdXN2ZrSWw0aGRoZmlUY1I4MHZpY3Q5MlJnMEsyU2ltMThTalBIYUo1Z3BRQVpPR3ZwVHVLYmlOdlV3eXZpZWVUeUpSYlVRRDdJRXV6X1FNM1lUMG5SdmR1NF8tT3o0aEcyVWhueGZ3YVQ2TkdNNkEtdS1DZThhVFhSbW9TWnBfNWF4bkNXRHpBN1VBNzNKcHRaQ2hnN2xFNlhLRm91UVoyTnp6SXVOUmNRS0FMZkRmZlHSAcIBQVVfeXFMUGx5VzExWURMdzNpbUpGbV9qV2p5cE1ObWlRUFZINFExME5PX3RIVEE1T3dZVFRXSTBhc3MtNWZVQmU5anZraTFwYUtpalJFQzdYc21FbFJBOU1DQ29XWTBfbjVnS2JQMjZUaVRyLUYyMXd5alBta3c2YkFqV2wzWEZhbkJKZkxzY2ZRRjlSNnhCVC1WMm1uWVlLM2VSVDJpYlJncDBzeFZYZGZtSzVMRWNoQl8walZfSV94N3ZiTDlfeEE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your resume says AI. Prove it.",
+        "hook_type": "question",
+        "script": "One in four tech job ads now wants AI skills. Your resume says \"AI enthusiast.\" Damn. Jobspiq tracked one lakh twenty thousand Indian tech postings in October. Hell, twenty-five percent wanted AI or machine learning. Listing ChatGPT as a skill is like listing WiFi. Recruiters want shipped shit, not vibes. Build two or three small projects on an LLM API. GitHub, clear README, live demo link. No tutorial-clone crap. Nobody clones your repo at midnight, ass. Then state the problem solved and one number. Sorting time, an hour to two minutes. That beats a certificate list. Certificates are fucking wallpaper. Follow Neural Pulse, before your resume gets replaced by a prompt.",
+        "card": {
+          "top": "1 IN 4 JOB ADS",
+          "mid": "WANT AI SKILLS. YOU HAVE",
+          "big": "ZERO PROOF"
+        },
+        "beats": [
+          {
+            "start": "One in four",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a wrinkled shirt holding a giant resume that says nothing but a sad doodle, behind him a wall of job ads with one in four glowing red, cartoon style, no text or logos"
+          },
+          {
+            "start": "Jobspiq tracked one",
+            "label": "",
+            "image_prompt": "Cartoon mountain of paper job postings in a messy office, a quarter of them highlighted with glowing robot-brain icons, a tiny recruiter buried under the pile, cartoon style, no text"
+          },
+          {
+            "start": "Listing ChatGPT as",
+            "label": "",
+            "image_prompt": "Cartoon resume pinned to a board with a WiFi symbol listed as a skill, a deadpan recruiter holding it with two fingers like a dirty sock, cartoon style, no text"
+          },
+          {
+            "start": "Build two or",
+            "label": "",
+            "image_prompt": "Cartoon engineer building three small glowing app cubes on a laptop, a laptop screen with a green live-demo globe and a tidy documentation page, chai cup on the desk, cartoon style, no text"
+          },
+          {
+            "start": "Then state the",
+            "label": "",
+            "image_prompt": "Cartoon stopwatch dropping from an hour to two minutes above a happy proud engineer, next to a pile of dusty certificates used as wallpaper on a wall, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer waving goodbye while a robot at a desk hands a job offer to a recruiter, resume crumpled in a bin, cartoon style, no text"
+          }
+        ],
+        "shock_words": [
+          "Damn",
+          "Hell",
+          "shit",
+          "crap",
+          "ass",
+          "fucking",
+          "twenty-five"
+        ],
+        "hot_words": [
+          "four",
+          "AI",
+          "Jobspiq",
+          "WiFi",
+          "GitHub",
+          "README",
+          "demo",
+          "number",
+          "certificate"
+        ],
+        "description": "About one in four Indian tech job postings now asks for AI skills, but listing tools on a resume proves nothing. Build two or three small LLM API projects, put them on GitHub with a clear README and live demo, and show the problem solved with a measurable result.",
+        "hashtags": [
+          "#shorts",
+          "#AIjobs",
+          "#freshers",
+          "#GitHub",
+          "#portfolio",
+          "#techcareers"
+        ],
+        "caption": "Your resume says AI. Recruiters want proof. Ship 2-3 LLM projects with a live demo and one real number. #AIjobs #freshers #GitHub #techcareers",
+        "sources": [
+          {
+            "title": "AI skills in tech job postings, Jobspiq via search summary (letsdatascience / related coverage)",
+            "url": "https://letsdatascience.com/news/1-in-4-saas-jobs-in-india-ask-for-ai-skills-as-hiring-slips-f7734e99"
+          },
+          {
+            "title": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills",
+            "url": "https://cxotoday.com/ai/foundit-dec-2026-24-6-of-india-saas-jobs-seek-ai-skills-amid-7-hiring-dip/"
+          },
+          {
+            "title": "AI skills feature in 15.4 per cent of tech job descriptions: Naukri report",
+            "url": "https://telanganatoday.com/ai-skills-feature-in-15-4-per-cent-of-tech-job-descriptions-naukri-report"
+          },
+          {
+            "title": "Certificate vs Portfolio: What Indian Hiring Managers Check in the First 60 Seconds",
+            "url": "https://fueler.io/blog/certificate-vs-portfolio-indian-hiring-managers-first-60-seconds"
+          },
+          {
+            "title": "TalentSprint: How to Build a GitHub Portfolio as a Fresher",
+            "url": "https://talentsprint.com/blog/how-to-build-github-portfolio-fresher"
+          }
+        ],
+        "fact_check": [
+          "About a quarter of India and India-eligible remote tech postings asked for at least one AI/ML skill: 30,797 of 120,670 postings, 25.5% in October 2026 -> Jobspiq, as reported in search summary. I couldn't open the original tracker, so this is a secondary report.",
+          "Nearly one in four (24.6%) SaaS job postings mention AI skills -> foundit via cxotoday. Other trackers put the share lower: Naukri says 15.4% of tech job descriptions. The script uses 'one in four' with the Jobspiq number named, and it hedges nothing else.",
+          "Projects and GitHub repos with live demos are favoured over certificate lists for freshers -> career blogs (Fueler, TalentSprint). This is directional guidance from blogs, not hiring data. The script states it as opinion ('That beats a certificate list').",
+          "Not used: a '78% of remote hires check GitHub' claim, which I couldn't verify.",
+          "The 'hour to two minutes' line is a hypothetical example, not a real stat."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 227,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
