@@ -27934,7 +27934,7 @@
     {
       "id": "118dcb7c",
       "created_at": "2026-12-13T01:44:05+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Noida drone maker Raphe mPhibr becomes India's first defence-tech unicorn: the deeptech careers behind it",
         "category": "india_tech",
@@ -28055,11 +28055,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "india_tech"
       },
       "telegram_message_id": 229,
-      "publish_after": null,
+      "publish_after": "2026-12-16T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
