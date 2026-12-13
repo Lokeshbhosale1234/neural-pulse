@@ -29785,6 +29785,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "aa63e4b5",
+      "created_at": "2026-12-13T15:00:27+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "US proposes H-1B minimum salary rule: what it means for Indian engineers aiming for US jobs",
+        "category": "jobs_careers",
+        "angle": "Explain in plain terms what a minimum-salary requirement for H-1B would change: US employers may favour higher-paid or experienced hires over entry-level ones. Then give practical alternatives for freshers: build experience in India or at a GCC, target remote roles, and look at Canada and Europe.",
+        "why_now": "NDTV Profit reported on the new H-1B salary rule this week. Meanwhile, the India-Canada CEPA news and IBM moving visa-sponsored roles to India make overseas career paths a live question.",
+        "evergreen": false,
+        "search_queries": [
+          "H-1B minimum salary new rule NDTV Profit",
+          "H-1B wage rule 2026 entry-level impact Indian engineers",
+          "India-Canada CEPA tech talent mobility"
+        ],
+        "source_titles": [
+          "US Work Visa: Is There A Minimum Salary To Get An H-1B? New Rule Can Make Hiring Foreigners Costlier - NDTV Profit",
+          "India-Canada CEPA to boost minerals, tech access, exports: Industry - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWttTjBWRVNjZXBBRlhXSEN0ZExLa1MwcHhQVF9RVU83V2xWZHhTVnZsT0laSmVfZXNuRlZPTzRvUkY5N0wySDd2dlh3MDRFbWMtcWM5RU5aQXB3VUhWVl9aZERoREZ1dndRTkFtU25BTkFpaDJ2NXNZZEl4T2RxV184Q1BZN0JQazdMRWtLLXpneTlLZlZQVk5wWGZPa0o0R3VjTXUyNWIwRy1KQjJ6azVMQkJBS19oUFdxVGFhZndYQjNwbzhrR2N5S2V3V0JKVWhhUVFfdFNJVVNT?oc=5",
+          "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGF6VFNVU1lsVGd2enVvY0sweFNEdW4zbWJYZW5ydW9RYmpMcXJLTFJsd0JoYkJUcWI5M3piWnMyT1FuMGVRSE81eE1keWxObEhLV2d5bVJMSzNLdW4wbzFkTEtNajVPWnQyWUJvWG5NUDJ1RHVnOTFRM1hNcENBRWVjYnpWNnJUeGsxOHZ3RndYbkU2Q0JYWG80S0M5eWk4ZVViWDBFWUtNWUo0dlJkVmV2MkdGWmdxU3NUSUF4MEZ3NC0xTXhXemFGN0XSAdIBQVVfeXFMUDE1U1F6NUxPWUZtVEpIVERvUnljRVdYb2Q1SUFZbUFoX1NpNXFyMWdCdTNVTE9GbVZsUjVmNXFBbjZpTkN6YW1idUVQS3AwcXpFWlU1dG5JM3hLa2Q3WnhLR1V4YXJUYUMyU05Mc2VuZzA3bGFCcXBXTkE1djIwUDgzRUV4aW5fekp6RGloMkdVdWFBSEFxMWJCZGNKRWEyNmZTR05HM3R1dGttRHcwT3J1SG1fazJfNFFVSGZ4a0pEWi10TWg5anYwZXVYeXhxajdB?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your US dream just got pricier",
+        "hook_type": "mistake",
+        "script": "Top three things the new H-1B wage rule is telling your fresher ass. Number three: the US Labor Department proposed higher pay floors, up to thirty-three percent more. Entry-level lands near ninety-seven thousand dollars. For a fresher. Fuck. Number two: firms may pick experienced hires over rookies, because paying that much for zero experience is bullshit math. So build experience in India or at a GCC first. Less visa shit, more skills. And number one: chase remote roles, and look at Canada and Europe. India and Canada started trade talks this year. Damn, a plan B exists. Follow Neural Pulse, before HR asks for ten years of experience and a miracle.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "THE H-1B WAGE RULE TELLS",
+          "big": "FRESHERS"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer in a hoodie staring at a giant glowing price tag stuck on an American flag-colored airplane ticket, cartoon style, no text"
+          },
+          {
+            "start": "Number three: the US",
+            "label": "#3",
+            "image_prompt": "Cartoon government clerk stamping a huge stack of salary forms while a tiny fresher graduate in a cap looks up at a towering pile of dollar bills, cartoon style, no text"
+          },
+          {
+            "start": "Number two: firms may",
+            "label": "#2",
+            "image_prompt": "Cartoon corporate interviewer choosing a bearded veteran developer over a nervous fresh graduate holding a degree scroll, office background, cartoon style, no text"
+          },
+          {
+            "start": "So build experience in",
+            "label": "",
+            "image_prompt": "Cartoon modern glass office tower in an Indian city with developers happily coding on laptops and chai cups on desks, cartoon style, no text"
+          },
+          {
+            "start": "And number one: chase",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer working on a laptop from a couch with a globe behind showing maple leaf and European landmarks as options, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR person with an evil smile holding a job listing scroll that unrolls all the way to the floor, exhausted developer facing camera, cartoon style, no text"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Fuck",
+          "bullshit",
+          "shit",
+          "Damn",
+          "thirty-three"
+        ],
+        "hot_words": [
+          "H-1B",
+          "thirty-three",
+          "ninety-seven",
+          "experienced",
+          "GCC",
+          "remote",
+          "Canada",
+          "Europe"
+        ],
+        "description": "The US Labor Department proposed raising H-1B prevailing wage levels, which could make entry-level sponsorship costlier. Here is what that may mean for Indian freshers, and three practical alternatives: experience in India or a GCC, remote roles, and Canada or Europe.",
+        "hashtags": [
+          "#shorts",
+          "#H1B",
+          "#IndianTech",
+          "#Freshers",
+          "#CareerAdvice",
+          "#NeuralPulse"
+        ],
+        "caption": "H-1B for freshers just got pricier. Time for a plan B (and C). 🇮🇳💻 #H1B #Freshers #IndianTech #NeuralPulse",
+        "sources": [
+          {
+            "title": "SHRM: DOL proposed rule on prevailing wages for H-1B and PERM",
+            "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/dol-proposed-rule-prevailing-wages-h1b-perm"
+          },
+          {
+            "title": "Business Today: Hiring H-1B workers may get costlier under new US wage proposal",
+            "url": "https://www.businesstoday.in/nri/visa/story/hiring-h-1b-workers-may-get-costlier-under-new-us-wage-proposal-530688-2026-05-10"
+          },
+          {
+            "title": "Business Today: US H-1B salary rules, what Indian workers and fresh graduates should know",
+            "url": "https://www.businesstoday.in/nri/story/us-h-1b-salary-rules-what-indian-workers-fresh-graduates-and-green-card-applicants-should-know-572705-2026-12-12"
+          },
+          {
+            "title": "Canada PMO: Carney secures new partnership with India",
+            "url": "https://www.pm.gc.ca/en/news/news-releases/2026/03/02/prime-minister-carney-secures-ambitious-new-partnership-india-focused"
+          }
+        ],
+        "fact_check": [
+          "US Department of Labor proposed a rule restructuring H-1B and PERM prevailing wages -> SHRM",
+          "Increase of roughly 21 to 33 percent depending on level; entry-level about $97,746, up 33.39 percent -> Business Today / reports (one-source figure for the dollar amount)",
+          "Critics say it could make hiring entry-level workers and recent graduates harder -> SHRM / Business Today",
+          "India and Canada launched CEPA negotiations in March 2026 -> Canada PMO",
+          "Status: coverage conflicts on whether the rule is final, so the script says 'proposed' -> check the Federal Register before posting",
+          "'Build experience at a GCC, go remote, look at Canada/Europe' is advice and opinion, not a sourced fact"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 240,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
