@@ -27930,6 +27930,144 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "118dcb7c",
+      "created_at": "2026-12-13T01:44:05+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Noida drone maker Raphe mPhibr becomes India's first defence-tech unicorn: the deeptech careers behind it",
+        "category": "india_tech",
+        "angle": "India's 144th unicorn is a drone maker, not a SaaS or fintech firm. It raised Rs 200 crore at a $2.25 billion valuation. Students in ECE, EEE, mechanical and CS can look at embedded systems, computer vision, robotics and drone software roles. Check the company's careers page and build a small project, such as an autonomous navigation sim or a CV-based detector, to show relevant skills.",
+        "why_now": "The funding round was reported this week, and India Today is also running a guide to deeptech careers in semiconductors and rockets. Traditional software hiring is soft while deeptech is growing.",
+        "evergreen": false,
+        "search_queries": [
+          "Raphe mPhibr Series C Rs 200 crore valuation $2.25 billion unicorn",
+          "Raphe mPhibr careers hiring engineers",
+          "India deeptech careers semiconductors drones engineering students"
+        ],
+        "source_titles": [
+          "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man - Instagram",
+          "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week - Inc42",
+          "Semiconductors to rockets: A guide to India's emerging deeptech career opportunities - India Today"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeU5kaXdlWWR6cFBDUF9DOUtqcElUNnBPTDB6SXRXVFB4Mmd0eEJXM01xd0ozcUs1Z0VGVkRHeXIyT3ZVa2NfcGwteXZWTTVLMGs3NGlYM0VuNWM1V214c3Robm1KSWliempQZHNueEFtN3hYZUhwZllGbGtDRHdFTTQxMlRNb0EtS2FaSkFINFcwLUhmQU1RUWVOUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcGpxSWJMVmdkYThRaVNXMC1DTmIxSDVtb3FvQjNkQWlTLUphaG13VGtUM2g3ZEkwc09jMXQ2R3hlMnhnUlJxcUk2ZlZZbG1WNnlDRmtFWElKbWNlNlR2dkpHM1pPd05hVVAydGFxdXhCVHkxZkJ2d01IODdTLWhQWEFsNWhzcDNSb0hxSmExanYyS2hoYWNJMzE5TzR2c19hRFAxWFZuVkRRM0hxTUxBWDdlOFFEMEhhOXJramhGSkh3SUZKb2htcm93UVZwbDc3WmdHR0dwZ1ZNMjVhX1JWUVVLMWpqcDZnSncwWUZR0gHzAUFVX3lxTFB6ZEctRHRoSkRnd0M4OWVhOGVsS014U0R1cHVHcWVUR0lYRzBTR195UG14d1VkZEMzOVNOa282MV9jdTdLMTRKV0VCalN6Y3REdFdpcjRuUm4xVHJBeFF4dEMwdFlCd0FuUXczdHp5Nnp1VUllcUlVSWtad0p6UHBrVWx0UWFuNkpNNkp5R1R5SVRaWXJaM2YtbGR1OE1XOG56NTYxUl9ONVhtYmdWc2ZpMUdyNUhWb1lDVkZ2UEdsNzV2MlZHdnlEaXdOV1ZHR3c2eXI3WVlJQk1sYjg2cnFuTGM2S3ZKQWFHN2RYSEhhcDRkYw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your branch isn't useless",
+        "hook_type": "news_flash",
+        "script": "Think only SaaS can make a unicorn? Wrong, ass. India's one hundred forty-fourth unicorn builds drones. Top three career lessons. Number three: Noida's Raphe mPhibr raised two hundred crore at a two point two five billion dollar valuation. India's first defence-tech unicorn. Not an app. Not another damn food delivery clone. Number two: the company hires across mechanical, electronics, software and AI. So ECE, EEE, mechanical and CS all get a seat. Your branch isn't useless, no matter what that crap placement brochure said. Number one: build proof. Make a small autonomous navigation sim or a computer vision detector, then check their careers page. Another to-do app is bullshit. Do it, or keep fighting everyone for one fucking Java opening. What the hell are you waiting for? Follow Neural Pulse, before a drone does your manager's job better.",
+        "card": {
+          "top": "TOP 3 LESSONS",
+          "mid": "FROM INDIA'S FIRST DEFENCE UNICORN",
+          "big": "IT'S A DRONE MAKER"
+        },
+        "beats": [
+          {
+            "start": "Think only SaaS",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer in a cramped office pointing at a whiteboard full of SaaS and app sketches, crossed out, with a small drone buzzing over his head, cartoon style"
+          },
+          {
+            "start": "Number three: Noida's",
+            "label": "#3",
+            "image_prompt": "Cartoon drone wearing a tiny party hat and a unicorn horn, floating over a cartoon city skyline with stacks of cash and confetti, cartoon style"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "Cartoon group of college students in a lab, one with a circuit board, one with a wrench, one with a laptop, all high-fiving around a quadcopter, cartoon style"
+          },
+          {
+            "start": "Number one: build",
+            "label": "#1",
+            "image_prompt": "Cartoon student at a messy desk with a laptop showing a drone flying through a simulated obstacle course and a camera detecting objects with boxes, cartoon style"
+          },
+          {
+            "start": "Do it, or",
+            "label": "",
+            "image_prompt": "Cartoon crowd of desperate job seekers squeezing through a tiny door marked with a coffee cup symbol, one exhausted engineer looking at the viewer, cartoon style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon drone sitting in a boss's chair with a tie, while a smug manager stares at it in shock, cartoon style"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "crap",
+          "bullshit",
+          "fucking",
+          "hell",
+          "unicorn",
+          "drones"
+        ],
+        "hot_words": [
+          "unicorn",
+          "drones",
+          "two hundred crore",
+          "defence-tech",
+          "ECE",
+          "computer vision",
+          "careers",
+          "build"
+        ],
+        "description": "India's 144th unicorn is a Noida drone maker, not a SaaS or fintech firm. Raphe mPhibr raised Rs 200 crore at a $2.25 billion valuation. Here's what ECE, EEE, mechanical and CS students can build to get noticed.",
+        "hashtags": [
+          "#shorts",
+          "#deeptech",
+          "#drones",
+          "#indiastartups",
+          "#engineeringstudents",
+          "#careers"
+        ],
+        "caption": "India's 144th unicorn builds drones, not apps. Build a nav sim or a CV detector and show up. #deeptech #drones #indiastartups #engineering #careers",
+        "sources": [
+          {
+            "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn - BW Disrupt",
+            "url": "https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934"
+          },
+          {
+            "title": "India's Unicorn Count Reaches 144 in 2026 - Chip Dispatch",
+            "url": "https://chipdispatch.com/articles/144-unicorns-raphe-mphibr-makes-it-13-new-entries-for-india"
+          },
+          {
+            "title": "Raphe mPhibr jobs, careers, and hiring context - Fast AI Jobs",
+            "url": "https://www.fastaijobs.com/companies/raphe-mphibr"
+          }
+        ],
+        "fact_check": [
+          "Raphe mPhibr raised Rs 200 crore at a $2.25 billion valuation -> BW Disrupt and other Dec 2026 coverage. Some reports say $2.25 to $2.3 billion, and the figures are not independently verified.",
+          "It is India's first defence-tech unicorn -> BW Disrupt.",
+          "It is India's 144th unicorn -> Chip Dispatch, citing Inc42's count.",
+          "It is based in Noida and makes drones and UAVs -> BW Disrupt, TechCrunch (Series B coverage).",
+          "It hires across mechanical, electronics, software and AI -> Fast AI Jobs profile. Open roles are inconsistent across job boards, so the script says to check the careers page and doesn't claim current openings."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 229,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
