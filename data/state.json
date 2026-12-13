@@ -29789,7 +29789,7 @@
     {
       "id": "aa63e4b5",
       "created_at": "2026-12-13T15:00:27+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "US proposes H-1B minimum salary rule: what it means for Indian engineers aiming for US jobs",
         "category": "jobs_careers",
@@ -29915,7 +29915,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 240,
-      "publish_after": null,
+      "publish_after": "2026-12-17T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
