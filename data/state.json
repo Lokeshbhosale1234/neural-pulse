@@ -30992,6 +30992,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "9943a209",
+      "created_at": "2026-12-14T01:32:51+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your first salary offer is negotiable: how freshers can negotiate without losing the offer",
+        "category": "jobs_careers",
+        "angle": "Freshers assume offers are fixed, but there is usually room on joining bonus, variable pay, role/band, and joining date. Give a simple script: thank them, cite market data, ask for a specific range, and negotiate non-salary items when base is fixed. Also explain when negotiating is risky, such as mass campus drives with fixed bands.",
+        "why_now": "Hiring is shifting to a skills-first market and mass fresher hiring is shrinking, so the few offers students get need to be handled well. Evergreen for every placement season.",
+        "evergreen": true,
+        "search_queries": [
+          "how to negotiate salary as a fresher in India",
+          "negotiable components of a job offer India joining bonus variable pay",
+          "campus placement offer negotiation fixed CTC bands India"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your offer isn't fixed",
+        "hook_type": "news_flash",
+        "script": "Your first offer isn't carved in stone, but your ass is about to accept it anyway. Four moves to negotiate without losing it. Number four: thank them first. Be polite. Begging like a damn intern looks like crap. Number three: cite market data from AmbitionBox or Levels.fyi, then ask for a specific range. Not 'bit more, sir.' Number two: base fixed? Ask about joining bonus, variable pay, role, or joining date. 'Fixed' is HR bullshit for 'not everything.' And number one: mass campus drive with fixed bands? Don't push. Big service firms set those centrally, so haggling is fucking pointless. Hell, just ask about the team. Follow Neural Pulse, before HR calls your package 'competitive' again.",
+        "card": {
+          "top": "TOP 4 MOVES",
+          "mid": "TO NEGOTIATE YOUR",
+          "big": "FIRST OFFER"
+        },
+        "beats": [
+          {
+            "start": "Your first offer",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a lanyard staring at a giant stone slab engraved with blank lines labeled like an offer letter, about to sign it, office background, no text or logos"
+          },
+          {
+            "start": "Number four: thank",
+            "label": "#4",
+            "image_prompt": "Cartoon young graduate politely bowing with folded hands to a smiling HR manager across a desk, sparkles of good manners, no text or logos"
+          },
+          {
+            "start": "Number three: cite",
+            "label": "#3",
+            "image_prompt": "Cartoon fresher holding a laptop showing colorful bar charts of salary data, confidently pointing at a range on a whiteboard, no text or logos"
+          },
+          {
+            "start": "Number two: base",
+            "label": "#2",
+            "image_prompt": "Cartoon HR person guarding a locked vault labeled nothing, while a fresher pulls out side drawers full of cash bags, calendar and trophy, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon crowd of hundreds of identical graduates in a long queue facing a giant factory machine stamping identical offer letters, one guy waving his hand being ignored, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer smirking and pointing at the viewer, an HR person in the background holding a trophy shaped like a tiny coin, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "crap",
+          "bullshit",
+          "fucking",
+          "damn",
+          "Hell"
+        ],
+        "hot_words": [
+          "negotiate",
+          "market",
+          "range",
+          "joining",
+          "bonus",
+          "variable",
+          "fixed",
+          "bands"
+        ],
+        "description": "Freshers assume offers are fixed, but joining bonus, variable pay, role and joining date can often be discussed. Here is a simple script: thank them, cite market data, ask for a specific range, and know when mass campus drives with fixed bands aren't worth pushing.",
+        "hashtags": [
+          "#shorts",
+          "#salarynegotiation",
+          "#freshers",
+          "#placements",
+          "#techcareers",
+          "#india"
+        ],
+        "caption": "Your first offer might not be as fixed as HR says. Know what to ask, and when to shut up. #freshers #salarynegotiation #placements #techjobs",
+        "sources": [
+          {
+            "title": "Salary Negotiation Tips for Freshers in India 2026 (Jobrise)",
+            "url": "https://jobrise.io/en/blog/salary-negotiation-india-freshers/"
+          },
+          {
+            "title": "Naukri Campus: How to negotiate salary for freshers",
+            "url": "https://www.naukri.com/campus/career-guidance/how-to-negotiate-salary-for-freshers"
+          },
+          {
+            "title": "Campus Hiring 2026: Decode Your Offer Letter (CareerIndia)",
+            "url": "https://www.careerindia.com/features/campus-hiring-2026-decode-offer-letters-negotiate-salary-avoid-common-job-myths-011-69351.html"
+          },
+          {
+            "title": "How to Evaluate a Tech Job Offer in India (GreatFrontEnd)",
+            "url": "https://www.greatfrontend.com/blog/how-to-evaluate-tech-job-offer-india"
+          },
+          {
+            "title": "How to Negotiate Salary in India (Masai)",
+            "url": "https://www.masaischool.com/blog/how-to-negotiate-salary-in-india/"
+          }
+        ],
+        "fact_check": [
+          "Check market rates on AmbitionBox, Glassdoor, LinkedIn, Levels.fyi before negotiating -> Naukri Campus guide; MyInternships guide",
+          "Large IT-services firms often have fixed fresher bands with little movement -> Jobrise; Masai/other guides on centrally set bands",
+          "Campus or bulk fresher hiring is usually standardised with the placement cell, so little room; other levers are team, location, joining date -> search summary of campus negotiation guides",
+          "Joining bonus, variable pay and joining date are commonly negotiable items; ask for breakup in writing -> GreatFrontEnd; Jobrise",
+          "If base is fixed, ask for joining bonus, early review or learning budget -> Jobrise",
+          "Note: these sources are career blogs and forums, not official company policy; I avoided the unverified negotiation-success percentages."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 246,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
