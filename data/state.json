@@ -33448,6 +33448,144 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "255bfd45",
+      "created_at": "2026-12-14T16:16:04+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "How notice periods trap you: what to check in your offer letter before you sign your first job",
+        "category": "jobs_careers",
+        "angle": "Explain how notice periods and bonds work in Indian IT offers. Cover typical 60-90 day terms, buyout clauses, and service agreements and bonds. Give a checklist of clauses to read and questions to ask HR before accepting.",
+        "why_now": "Layoffs and offer changes are making freshers more cautious about contract terms. Recent coverage of weaker severance for Indian staff at global firms makes contract literacy timely.",
+        "evergreen": true,
+        "search_queries": [
+          "notice period buyout rules India IT employees",
+          "are employment bonds legal in India freshers",
+          "standard notice period India IT companies 60 90 days"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Notice period is a trap",
+        "hook_type": "news_flash",
+        "script": "You got a better offer. Great. Now wait ninety days, ass. Five clauses to read before you sign. Number five: notice period. Ninety days is the usual for experienced IT hires. Product firms often say thirty to sixty. Your freedom has a countdown timer, damn. Number four: buyout. Paying to leave early is a negotiated exception, not a right. Bullshit, but legal. Number three: service bond. In twenty twenty-five the Supreme Court upheld a two lakh penalty for quitting within three years. Read that amount, or get fucked. Number two: ask HR who pays the buyout. Many product firms and GCCs reimburse it, often capped. Get it in writing, crap. And number one: check if your relieving letter depends on serving notice. Hell of a hostage situation. Follow Neural Pulse, before HR asks you to serve notice on your lunch break.",
+        "card": {
+          "top": "5 CLAUSES",
+          "mid": "TO READ BEFORE YOU SIGN",
+          "big": "NOTICE TRAP"
+        },
+        "beats": [
+          {
+            "start": "You got a",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer holding a glowing offer letter while a giant 90-day calendar chain wraps around his ankle, office background, funny, no text"
+          },
+          {
+            "start": "Number five: notice",
+            "label": "#5",
+            "image_prompt": "Cartoon giant hourglass with a laptop-carrying developer trapped inside the sand, sarcastic mood, no text or logos"
+          },
+          {
+            "start": "Number four: buyout.",
+            "label": "#4",
+            "image_prompt": "Cartoon developer holding a wallet full of cash at a locked exit door while a smug manager shakes his head, no text or logos"
+          },
+          {
+            "start": "Number three: service",
+            "label": "#3",
+            "image_prompt": "Cartoon fresher with a heavy ball and chain labeled with a money bag, signing a huge scroll contract, comedic, no text or logos"
+          },
+          {
+            "start": "Number two: ask",
+            "label": "#2",
+            "image_prompt": "Cartoon developer sweating across a desk from a cheerful HR person holding a coffee mug, a piggy bank between them, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon hostage scene where a relieving letter paper is tied to a chair in an office, developer negotiating with a stern manager, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon exhausted developer eating lunch at his desk while an HR figure hands him a giant notice scroll, funny, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "Bullshit",
+          "fucked",
+          "crap",
+          "Hell",
+          "ninety"
+        ],
+        "hot_words": [
+          "ninety",
+          "notice",
+          "buyout",
+          "bond",
+          "two lakh",
+          "reimburse",
+          "writing",
+          "relieving"
+        ],
+        "description": "Notice periods and service bonds can lock you into a job for months. Here are five clauses to check, and what to ask HR, before you sign your first offer letter in India.",
+        "hashtags": [
+          "#shorts",
+          "#noticeperiod",
+          "#offerletter",
+          "#freshers",
+          "#itjobs",
+          "#india"
+        ],
+        "caption": "Read the notice period and bond clauses before you sign. Your future self will thank you. #noticeperiod #freshers #itjobs #offerletter",
+        "sources": [
+          {
+            "title": "Notice period in India: Meaning, calculation, buyout, and rules (Zoho)",
+            "url": "https://www.zoho.com/in/payroll/academy/hr-and-payroll/notice-period.html"
+          },
+          {
+            "title": "Notice Period Rules in India 2026 (SalaryBox)",
+            "url": "https://salarybox.in/blog/notice-period-rules-in-india-duration-buy-out-recovery-legal-rights-2026/"
+          },
+          {
+            "title": "Enforceability of employment bonds in India: SC clarifies (Mondaq)",
+            "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1635652/enforceability-of-employment-bonds-in-india-sc-clarifies-indian-contract-act-provisions"
+          },
+          {
+            "title": "Employment Bonds & The Scope Of Section 27 (LiveLaw)",
+            "url": "https://www.livelaw.in/lawschool/articles/supreme-court-employment-bonds-restrictive-covenants-section-27-indian-contract-act-543701"
+          }
+        ],
+        "fact_check": [
+          "Ninety days is the de facto notice period for mid and senior IT hires; product firms often 30 to 60 -> Zoho, SalaryBox, Instahyre",
+          "Buyout is a negotiated exception, not a right, and depends on the contract -> Zoho, SalaryBox",
+          "Supreme Court (May 2025) held a two lakh penalty for resigning within three years not violative of Section 27 -> Mondaq, LiveLaw",
+          "Many product firms and GCCs reimburse buyouts, often capped -> SalaryBox. Sources are blogs, so the script says 'many' and 'often'",
+          "The notice clause sets relieving-letter conditions -> SalaryBox/Zoho guidance. This varies by employer, so the script frames it as something to check, not a rule"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 285,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
