@@ -33311,6 +33311,143 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "3f6d064f",
+      "created_at": "2026-12-14T16:08:14+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI engineers in India earn 2x more than software engineers, and the skills that close the gap",
+        "category": "jobs_careers",
+        "angle": "Deel's report says AI engineers in India earn over double what software engineers do, though most pay hikes lag inflation. Students should learn which AI skills carry the premium: building with LLM APIs, evaluation, and deploying to production. They should also check whether a role really pays the premium before they chase the title.",
+        "why_now": "Deel's report was covered by ET, BusinessLine and CXOToday in the last couple of days.",
+        "evergreen": false,
+        "search_queries": [
+          "Deel report AI engineers India earn twice software engineers",
+          "Deel India AI engineer salary vs software engineer pay hikes inflation",
+          "AI engineer salary India 2026 skills"
+        ],
+        "source_titles": [
+          "AI Engineers in India Earn Over Double Software Engineers: Deel - CXOToday.com",
+          "AI engineers in India earn twice as much as software engineers, but most pay hikes lag inflation: Report - The Economic Times",
+          "AI engineers in India earn 2x more than software engineers: Deel Report - BusinessLine"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGszWV8wY09DdjRSX2k3a3h3dVRtcHRTTUhQQWtzeGV3VU1DLTRpUXhvTzdSMGEwODJnakdBZ3ZzYVk1Z3JEZV9LdXJMX3VVd1JjbmYtRS02eG5EZ0FiUk5PYnV6X1EzM3dEblJOaEE1a1ZvQVdVUTQ0VXRUWHBNV1IxRzJLUTBCa0RTS21YRDE?oc=5",
+          "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFZYY2tJRmFhNThBYzRRMkh4elFjbUpHUXhKS0ZrNG5aZTdFTW9aWDFYNXNfZ0tzdnh6My1vZjFKXzk5cDRxeVlEa05mWnFzMkstUW9Ic2g5RnduYkgxQTR3RnMyWVphZWtMN0I2Skc0d25tZUZIaG9yNVdqeWZIUklqUERUT2hxUnRmUnRqbTFBb3dzc3ZCWmFUVXFZdUw4bmRyc0JULWcxUG5QbVFjUUJmOUY1em0yWHlPNVpQNFh1ajNsTTlmWHFNdnV6eHRINUZ6UUFvT0RMTFllckdORW5CNGYwZDhCb2dNdlF1SGZQRDhHWlktYzlQckstcGdH0gGGAkFVX3lxTE1mMHpZNGtkTXhKU2w0NHVlNld0RVlsOVRCUnBwVmxWMVBmOGNKZjB0VlBNSngyMEk1UmdyR3l1QWpkT0tVUHZ3emJCNEkzUkEyT29ubTBya2dfcnVJaFhLRTEtRzJvZ2szSFhHdzBRUXVkSzJNcnlqUlFxSUdNN1ZRRllWWHdZQU45VlFaczJ6cTdXdkNpMUh1MHJXNlNBWm5jWjdMVWRjbmZ3RVdBc2NBRmtoSmlCNWlJaU1EaGNVcUhhQkVTSTlrT0FxTHdMckhJSlNLWTdHdEhodlYxUUZLSEo1MVgxb2syTmtmbm5CTUJOeUdYVVRqZWNlaEI4R1BoU2VPVWc?oc=5",
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHp4anlncEZXcnltamhiNGk0MWdUeVFCUmdSb0lnOXNFRHZTeW1LV3hrRkVldk5zVzQwWXdQRFJINFZoYmZ4OU95NjlMVjkwWTJFb1JsYi01X0pBYVdwT1dSYzFoZ0hleHFCWElnTFh4ajlnNkN6dEJ0akY1YXVTd1BkTlNER0VGQWxFRXlPTy1pLTJqTUdTSV9tZG93TmlSVWU2WjBXaDhvdlpyRkZoVGxUbjBWbDNDTVBza0FJNzE4amh1ckI0NzZiZUVPd0EyQmpz0gHaAUFVX3lxTFBnaXlJVFRGOUpqcEZHbnhISkgwd3NWMzZkWTlhbzc5aW5CdUhLYlpRVkJJNnpWTWhRUUJoMkFNeDJJWTFydHh5MExTc3ZXOW94Z1pfbnZjRzZUNThXZEZRWTBJZDFRTkpwcU8zbDQwWW5SZk5remZxQjdaZmdmOE1oRjItMG5lNWxyZmpZdEFsOWp2YnM4c0IxOEwzUjlxdG8xQ0VrT3VLLUxwck9hTW95R2hJVm9uUU5LV0ZpXzVhQ3NBdFRDbFBXajdFMDFzaGRta2FoSzBHTUh3?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your salary is half theirs",
+        "hook_type": "mistake",
+        "script": "The AI guy next to you earns double your salary. Sorry. Top three things from Deel's pay report. Number three: AI engineers in India earn a median of about forty-six thousand dollars. Software engineers get about twenty-two thousand. That's double, and it pissed me off. Number two: raises are weak. Indian employees who stayed put got a median raise of about one point three percent. Inflation laughs at that bullshit. Hell, it's winning. And number one: the premium isn't the title, it's skills. Build with LLM APIs, evaluate your outputs, deploy to production. Then ask the pay range first, because an AI title with software pay is fucking crap. Damn. Follow Neural Pulse, before HR renames you Prompt Ninja and pays you in exposure.",
+        "card": {
+          "top": "TOP 3 FACTS",
+          "mid": "AI ENGINEERS EARN",
+          "big": "DOUBLE YOU"
+        },
+        "beats": [
+          {
+            "start": "The AI guy",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk looking sideways at a smug coworker sitting on a giant pile of gold coins, cartoon style, no text"
+          },
+          {
+            "start": "Number three: AI engineers",
+            "label": "#3",
+            "image_prompt": "Cartoon two stacks of money on a seesaw, the AI engineer's stack towering twice as tall as the software engineer's tiny stack, office background, no text"
+          },
+          {
+            "start": "Number two: raises are",
+            "label": "#2",
+            "image_prompt": "Cartoon tiny salary raise coin being chased and laughed at by a giant cartoon inflation monster with a smirking face, Indian city street, no text"
+          },
+          {
+            "start": "And number one: the",
+            "label": "#1",
+            "image_prompt": "Cartoon developer building a robot with glowing API cables, testing it with a checklist, and launching a rocket labeled with a server rack into the clouds, no text"
+          },
+          {
+            "start": "Then ask the pay",
+            "label": "",
+            "image_prompt": "Cartoon job candidate holding a shiny fancy badge while a manager hands over a single sad coin, awkward interview room, no text"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR person putting a ninja headband on a stressed engineer and handing him a cheque made of clouds labeled exposure, no text"
+          }
+        ],
+        "shock_words": [
+          "double",
+          "pissed",
+          "bullshit",
+          "Hell",
+          "fucking",
+          "crap",
+          "Damn"
+        ],
+        "hot_words": [
+          "forty-six",
+          "twenty-two",
+          "double",
+          "one point three",
+          "inflation",
+          "LLM",
+          "production",
+          "skills"
+        ],
+        "description": "Deel's 2026 compensation report says AI engineers in India have a median pay of about $46,000, against about $21,900 for software engineers. Most raises still lag inflation, so learn the skills that carry the premium: LLM APIs, evaluation and production deployment. Check that a role really pays it before you chase the title.",
+        "hashtags": [
+          "#shorts",
+          "#AIengineer",
+          "#IndiaTech",
+          "#SoftwareEngineer",
+          "#Salary",
+          "#Careers"
+        ],
+        "caption": "AI engineers in India earn about double software engineers, per Deel. Learn the skills, not just the title. #AIengineer #IndiaTech #Careers",
+        "sources": [
+          {
+            "title": "AI Engineers in India Earn Over Double Software Engineers: Deel (CXOToday)",
+            "url": "https://cxotoday.com/ai/ai-engineers-in-india-earn-over-double-software-engineers-deel/"
+          },
+          {
+            "title": "AI engineers in India earn double their software peers while most workers' raises trail inflation (The Outpost)",
+            "url": "https://theoutpost.ai/news-story/ai-engineers-in-india-earn-double-their-software-peers-while-most-workers-raises-trail-inflation-35090/"
+          },
+          {
+            "title": "Deel State of Global Compensation Report 2026",
+            "url": "https://www.deel.com/resources/2026-state-of-global-compensation-report/"
+          }
+        ],
+        "fact_check": [
+          "AI engineers in India have a median pay of about $46,000 -> The Outpost, citing Deel's 2026 report",
+          "Software engineers in India have a median pay of about $21,900 -> The Outpost and the web search summary of CXOToday and NewsBytes, citing Deel",
+          "Indian employees who stayed got a median raise of about 1.3%, which is below inflation -> The Outpost, citing Deel. I could not fetch the Deel page itself, which has no India figures, or the CXOToday page, which returned a 403. This rests on secondary coverage.",
+          "The data comes from Deel's own platform users, so it may not represent all of India -> The Outpost",
+          "The script says 'median pay' for both figures. Outlets disagree on whether it is base pay or total pay, so I didn't use either term."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 283,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
