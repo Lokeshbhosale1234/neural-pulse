@@ -79,6 +79,7 @@ def _instagram_account() -> str:
         if f"'{NEURAL_PULSE_INSTAGRAM}'" in str(r.get("data")) or f'"{NEURAL_PULSE_INSTAGRAM}"' in str(r.get("data")):
             print(f"[composio] using Instagram account {ca} for @{NEURAL_PULSE_INSTAGRAM}")
             return ca
+        print(f"[composio] Instagram account {ca} is not @{NEURAL_PULSE_INSTAGRAM}: {str(r)[:300]}")
     raise ComposioError(f"No connected Instagram account is @{NEURAL_PULSE_INSTAGRAM} (checked {ids}). "
                         "Refusing to post so the reel can't land on another account.")
 
