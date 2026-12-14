@@ -30996,7 +30996,7 @@
     {
       "id": "9943a209",
       "created_at": "2026-12-14T01:32:51+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your first salary offer is negotiable: how freshers can negotiate without losing the offer",
         "category": "jobs_careers",
@@ -31116,11 +31116,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "short",
-        "slot": "21:00",
+        "slot": "12:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 246,
-      "publish_after": null,
+      "publish_after": "2026-12-17T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
