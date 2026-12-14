@@ -1,6 +1,7 @@
 """One-off: re-render given videos and post them to Instagram only (YouTube already has them).
 Usage: python -m jobs.repost_ig <id> [<id> ...]"""
 import sys
+from pathlib import Path
 import traceback
 
 from np import store, telegram as tg
@@ -16,7 +17,8 @@ def main() -> None:
             print(f"{vid}: not found")
             continue
         try:
-            mp4 = produce(v)
+            given = Path("repost") / f"{vid}.mp4"
+            mp4 = given if given.exists() else produce(v)  # prefer an original file if one was supplied
             old = v.get("instagram_id")
             v["instagram_id"] = instagram(mp4, v["script"])
             v["notes"].append(f"reposted to Instagram (old media {old} had gone to the wrong account)")
