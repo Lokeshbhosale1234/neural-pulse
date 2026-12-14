@@ -33452,7 +33452,7 @@
     {
       "id": "255bfd45",
       "created_at": "2026-12-14T16:16:04+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "How notice periods trap you: what to check in your offer letter before you sign your first job",
         "category": "jobs_careers",
@@ -33573,11 +33573,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "jobs_careers"
       },
       "telegram_message_id": 285,
-      "publish_after": null,
+      "publish_after": "2026-12-18T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
