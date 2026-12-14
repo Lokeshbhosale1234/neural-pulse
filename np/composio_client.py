@@ -36,12 +36,10 @@ NEURAL_PULSE_CHANNEL_ID = "UCdPZSQKZPx4HjLdt9cTonFQ"
 @lru_cache(maxsize=1)
 def _youtube_account() -> str:
     pinned = env("COMPOSIO_YOUTUBE_ACCOUNT_ID", required=False)
-    if pinned:
-        return pinned
     want = env("COMPOSIO_YOUTUBE_CHANNEL_ID", required=False) or NEURAL_PULSE_CHANNEL_ID
     uid = env("COMPOSIO_USER_ID", required=False) or "default"
     res = client().connected_accounts.list(user_ids=[uid], toolkit_slugs=["youtube"], statuses=["ACTIVE"])
-    ids = [getattr(a, "id", None) or a.get("id") for a in (getattr(res, "items", None) or res or [])]
+    ids = [pinned] if pinned else [getattr(a, "id", None) or a.get("id") for a in (getattr(res, "items", None) or res or [])]
     for ca in ids:
         try:
             r = client().tools.execute("YOUTUBE_LIST_CHANNELS", {"part": "id", "mine": True}, user_id=uid,
@@ -49,7 +47,7 @@ def _youtube_account() -> str:
         except Exception as e:
             print(f"[composio] couldn't check YouTube account {ca}: {e}")
             continue
-        if want in str(r.get("data")):
+        if want in str(r.get("data")) and "UCCnNQGWtVj7wpwcD1aySeOw" not in str(r.get("data")):  # never the Wealth Bytes channel
             print(f"[composio] using YouTube account {ca} for channel {want}")
             return ca
     raise ComposioError(f"No connected YouTube account owns channel {want} (checked {ids}). "
@@ -64,11 +62,9 @@ NEURAL_PULSE_INSTAGRAM = "neural_pulse.in"
 @lru_cache(maxsize=1)
 def _instagram_account() -> str:
     pinned = env("COMPOSIO_INSTAGRAM_ACCOUNT_ID", required=False)
-    if pinned:
-        return pinned
     uid = env("COMPOSIO_USER_ID", required=False) or "default"
     res = client().connected_accounts.list(user_ids=[uid], toolkit_slugs=["instagram"], statuses=["ACTIVE"])
-    ids = [a.id for a in (getattr(res, "items", None) or [])]
+    ids = [pinned] if pinned else [a.id for a in (getattr(res, "items", None) or [])]
     for ca in ids:
         try:
             r = client().tools.execute("INSTAGRAM_GET_USER_INFO", {"ig_user_id": "me", "fields": "id,username"},
@@ -76,7 +72,7 @@ def _instagram_account() -> str:
         except Exception as e:
             print(f"[composio] couldn't check Instagram account {ca}: {e}")
             continue
-        if f"'{NEURAL_PULSE_INSTAGRAM}'" in str(r.get("data")) or f'"{NEURAL_PULSE_INSTAGRAM}"' in str(r.get("data")):
+        if "wealthbytes.clips" not in str(r.get("data")) and f"'{NEURAL_PULSE_INSTAGRAM}'" in str(r.get("data")) or f'"{NEURAL_PULSE_INSTAGRAM}"' in str(r.get("data")):
             print(f"[composio] using Instagram account {ca} for @{NEURAL_PULSE_INSTAGRAM}")
             return ca
         print(f"[composio] Instagram account {ca} is not @{NEURAL_PULSE_INSTAGRAM}: {str(r)[:300]}")
