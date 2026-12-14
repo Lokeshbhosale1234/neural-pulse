@@ -31133,7 +31133,7 @@
     {
       "id": "a81af6eb",
       "created_at": "2026-12-14T01:39:41+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Over 35% of India tech workers want severance parity with US staff: know your layoff rights before you sign an offer",
         "category": "jobs_careers",
@@ -31247,7 +31247,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 248,
-      "publish_after": null,
+      "publish_after": "2026-12-18T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
