@@ -5,7 +5,9 @@ from pathlib import Path
 import traceback
 
 from np import store, telegram as tg
+from np.config import OUT
 from np.pipeline import produce
+import shutil
 from np.publish import instagram
 
 
@@ -18,7 +20,11 @@ def main() -> None:
             continue
         try:
             given = Path("repost") / f"{vid}.mp4"
-            mp4 = given if given.exists() else produce(v)  # prefer an original file if one was supplied
+            if given.exists():  # prefer an original file; Composio only uploads from out/
+                mp4 = OUT / f"repost_{vid}.mp4"
+                shutil.copy(given, mp4)
+            else:
+                mp4 = produce(v)
             old = v.get("instagram_id")
             v["instagram_id"] = instagram(mp4, v["script"])
             v["notes"].append(f"reposted to Instagram (old media {old} had gone to the wrong account)")
