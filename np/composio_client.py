@@ -56,11 +56,38 @@ def _youtube_account() -> str:
                         "Refusing to upload so the video can't land on another channel.")
 
 
+# Neural Pulse's own Instagram. A second account (@wealthbytes.clips) is connected for the clip channel,
+# so uploads must pick this one by username, or reels can land on the wrong account.
+NEURAL_PULSE_INSTAGRAM = "neural_pulse.in"
+
+
+@lru_cache(maxsize=1)
+def _instagram_account() -> str:
+    pinned = env("COMPOSIO_INSTAGRAM_ACCOUNT_ID", required=False)
+    if pinned:
+        return pinned
+    uid = env("COMPOSIO_USER_ID", required=False) or "default"
+    res = client().connected_accounts.list(user_ids=[uid], toolkit_slugs=["instagram"], statuses=["ACTIVE"])
+    ids = [a.id for a in (getattr(res, "items", None) or [])]
+    for ca in ids:
+        try:
+            r = client().tools.execute("INSTAGRAM_GET_USER_INFO", {"ig_user_id": "me", "fields": "id,username"},
+                                       user_id=uid, connected_account_id=ca, dangerously_skip_version_check=True)
+        except Exception as e:
+            print(f"[composio] couldn't check Instagram account {ca}: {e}")
+            continue
+        if f"'{NEURAL_PULSE_INSTAGRAM}'" in str(r.get("data")) or f'"{NEURAL_PULSE_INSTAGRAM}"' in str(r.get("data")):
+            print(f"[composio] using Instagram account {ca} for @{NEURAL_PULSE_INSTAGRAM}")
+            return ca
+    raise ComposioError(f"No connected Instagram account is @{NEURAL_PULSE_INSTAGRAM} (checked {ids}). "
+                        "Refusing to post so the reel can't land on another account.")
+
+
 def _account_for(slug: str) -> str | None:
     if slug.startswith("YOUTUBE_"):
         return _youtube_account()
     if slug.startswith("INSTAGRAM_"):
-        return env("COMPOSIO_INSTAGRAM_ACCOUNT_ID", required=False) or None
+        return _instagram_account()
     return None
 
 
