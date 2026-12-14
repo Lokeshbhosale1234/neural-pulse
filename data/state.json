@@ -31129,6 +31129,133 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "a81af6eb",
+      "created_at": "2026-12-14T01:39:41+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Over 35% of India tech workers want severance parity with US staff: know your layoff rights before you sign an offer",
+        "category": "jobs_careers",
+        "angle": "Before accepting an offer, check four things: notice period buyout terms, severance or retrenchment clauses, bond or clawback terms, and whether the company is a global firm with different India terms. Explain what to ask HR in writing and where to find the clauses in the offer letter.",
+        "why_now": "A new survey reported by The Indian Express found over 35% of India tech workers want severance parity with US staff at global firms. It follows recent coverage of weaker India layoff terms, so the survey gives a fresh angle: protect yourself at the offer stage.",
+        "evergreen": false,
+        "search_queries": [
+          "over 35% India tech workers severance parity US staff Indian Express survey",
+          "India tech employees layoff severance terms global firms survey 2026",
+          "Industrial Disputes Act retrenchment compensation IT employees India"
+        ],
+        "source_titles": [
+          "Over 35% India tech workers want severance parity with US staff at global firms - The Indian Express"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONU1faWl5cmIwV3pUSTVkdE1GMVBSUW03S0F1UE1tdWxyWElzRVNwUzJlR25VMWRKSFA5cDNGSzJQV20tZEpTYlNiV3JIM21XWW9aYjJhTWs4Yzk3YmRuUVEzLUdwcWRMSDhXQVA4YlRsdzhOR3Z5Y1BmdTlEaTRHZmhwSjIxaGQwZWI4MHFkTkJ3bDhtTG8zLUVIRi0zd3NsMG1mT3F0dUV3VDF0eDU1QkNNTnhQRjA3cHBaSFVwZ2I3dXFtaWZLWEZQSGZIWnRXam1EM1N0Y1nSAd8BQVVfeXFMTUlNeUVPclJjbVA2VE9sQUM4blVRS3ZEaDVNNElDai1ybG5jcklyYjlnaE9UN1VqN0Z6WlY4T1ZmZ090amZJNzdXTmtuQkNuZ1BoQVJNTjY4dEtYY0UxeVBGcTRRUjhLMC02UzZoMFgtV1h4dmlFMV9UZXNUa3ZSQVFUWWp3OGk4UkxkQzNUQ3M4NzY4a3VuNHF0VnZTOWJuOXFrdi0yWVJJd1dueWJWems3ME9qbThLWEFkblVXLXVnaHBrUjFoTkFBWHk2VEFWSnYwVGFPYlkxWlY3U2FRbw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Read this before signing",
+        "hook_type": "contrarian",
+        "script": "Signing that offer letter without reading it is bullshit, and it'll cost your ass. Check four things first. Number four: global firm? A Blind survey says about thirty-five percent of Indian tech workers want severance equal to US staff. Nearly seventy percent never got India terms. Ask HR in writing. Number three: bond or clawback. Joining bonus fine print is pure crap. Get the rupee amount. Number two: retrenchment clause. Look under termination. Blank means you're screwed, damn. And number one: notice buyout. Who can pay it, you or them? Get it in the email, not on a call. Verbal promises are fucking worthless. Follow Neural Pulse, before HR says we're family again.",
+        "card": {
+          "top": "TOP 4 THINGS",
+          "mid": "TO CHECK BEFORE YOU",
+          "big": "SIGN THE OFFER"
+        },
+        "beats": [
+          {
+            "start": "Signing that offer",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer about to sign a giant offer letter with a huge pen, a sinister cartoon HR person grinning behind a desk, bright office, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number four: global",
+            "label": "#4",
+            "image_prompt": "Cartoon globe split in two, one half with big bags of cash for US staff, the other half with a tiny coin for Indian staff, a confused cartoon engineer comparing them, no text or logos"
+          },
+          {
+            "start": "Number three: bond",
+            "label": "#3",
+            "image_prompt": "Cartoon engineer chained by the ankle to a heavy iron ball shaped like a money bag, tiny fine print scrolls stretching across the floor, no text or logos"
+          },
+          {
+            "start": "Number two: retrenchment",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer with a magnifying glass staring at a completely blank page of a contract, a cobweb and a tumbleweed on it, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon calendar with a long notice period countdown, a sweaty engineer and a smug manager both tugging a bag of money between them, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon HR person at a podium hugging a cardboard box of a laid-off employee with a fake smile, confetti and a sad engineer waving goodbye, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "ass",
+          "crap",
+          "screwed",
+          "damn",
+          "fucking",
+          "seventy"
+        ],
+        "hot_words": [
+          "thirty-five",
+          "seventy",
+          "writing",
+          "bond",
+          "clawback",
+          "retrenchment",
+          "notice",
+          "email"
+        ],
+        "description": "Before you accept a tech offer in India, check four things: whether the company is global with different India terms, any bond or clawback, the retrenchment or severance clause, and the notice period buyout. A Blind survey found about 35% of Indian tech workers want severance equal to US staff. Get answers from HR in writing.",
+        "hashtags": [
+          "#shorts",
+          "#techjobs",
+          "#layoffs",
+          "#india",
+          "#offerletter",
+          "#careertips"
+        ],
+        "caption": "Read the offer letter before it reads you. Four clauses to check and get in writing. #layoffs #techjobs #india #offerletter",
+        "sources": [
+          {
+            "title": "ThePrint: US firms, Indian staff, layoffs, severance parity survey",
+            "url": "https://theprint.in/feature/us-firms-indian-staff-layoffs-workers-severance-parity-survey/3123155/"
+          },
+          {
+            "title": "VARINDIA: India's Tech Workers Demand Severance Parity with US Peers",
+            "url": "https://www.varindia.com/news/India’s-Tech-Workers-Demand-Severance-Parity-with-US-Peers"
+          }
+        ],
+        "fact_check": [
+          "About 35% of surveyed Indian tech professionals named severance parity with US colleagues as their top demand. The coverage says exactly 35%, not over 35%, so the script says about thirty-five -> ThePrint, VARINDIA (reporting a Blind survey)",
+          "Nearly 70% said their employers never communicated India-specific severance terms, or shared only global or US policies. The script says never got India terms -> VARINDIA, ThePrint",
+          "Checklist advice (bond or clawback, retrenchment clause, notice buyout, get it in writing) is practical opinion, not a sourced statistic. I did not verify the primary Blind report or the current legal status of the Industrial Disputes Act, so the script makes no legal-rights claims."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 248,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
