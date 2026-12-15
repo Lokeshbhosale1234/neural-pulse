@@ -34122,7 +34122,7 @@
     {
       "id": "695fec9a",
       "created_at": "2026-12-15T01:39:36+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your laptop's own sensors can leak what you type: how side-channel attacks work and how to protect yourself",
         "category": "coding_skills",
@@ -34245,11 +34245,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "medium",
-        "slot": "21:00",
+        "slot": "12:30",
         "category": "coding_skills"
       },
       "telegram_message_id": 293,
-      "publish_after": null,
+      "publish_after": "2026-12-19T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
