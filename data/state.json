@@ -33982,6 +33982,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "5100e5b3",
+      "created_at": "2026-12-15T01:32:49+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI-assisted cheating is breaking campus recruitment: how online tests and interviews are changing and how to prove real skill",
+        "category": "jobs_careers",
+        "angle": "Recruiters are redesigning hiring because of AI-assisted cheating. They are adding proctored rounds, live coding and follow-up probing questions. Students should practise explaining their own code out loud, know every line of their projects, and be ready for live problem-solving rounds. That is what separates honest candidates in the new process.",
+        "why_now": "Mint Explainer is covering how AI-assisted cheating is changing campus recruitment as placement season runs.",
+        "evergreen": false,
+        "search_queries": [
+          "AI-assisted cheating campus recruitment India Mint Explainer",
+          "companies proctored coding rounds AI cheating India placements 2026",
+          "live coding interview format change AI cheating"
+        ],
+        "source_titles": [
+          "Mint Explainer | How is AI-assisted cheating changing campus recruitment? - Livemint",
+          "What Candidate Data Shows About Software Engineer Interviews at AI Companies - DevOps.com"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQkVhNW94aG1FU0s1X0FreWdfRWx0SnR3RUtfdE1FX3V4Vkw1YWVGUVJ6N093dUlTSm5qOFVRb0NDM0RxV3lWQldFMjc0R3RDU21jRnotWjYzLUtHbXM3cnVpV2tEY2pWaUJOSDR2dnRXdU9veElQb0F1Q3M4aUxvNWxPYl9sWGJva2F0NWlsTGU1dFRMNWVpNGxCY0RqS2RBXzhVamhDdEo0NlhSeTZTRnhLeWtGNjdsWDFjbk13M0VyYzdaaXFCWDZBdlhMQUZGdDUxSlhoNkdxN0xXSHZLdDlaUEQtX1ZmRm54RNIB8gFBVV95cUxNWHFGeWtEQS1UdlBGMEpQMzhBdzhHS0ZselI1SVhrdl95SExtWjZ5dzFxeDItaHExV1AtUmdEWEdXWHFUOHZsOUt4Y1F4WkYyWi1OZGxqVlpra0JabDExRFpaV2JJWHJYcnJjV1c1eGhPc0M2QTN5ckFodW1RQUYtYVZQRV93Q1Q5b3ZTZXU3a1FveU9zcGptSDczcnRsZUtCc0FrYldrMHlidERoaG1wYXY0aHBONlloVEpOMlpMRFQwdGVrdl9jck5hYWV3bGxmODdjZ01TUG5yZDEzb2M0SUIyVy15Zmx0RS0zS1NlWFhxUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXNPRGM3TFRNNDN0cXRYRzJGUkRFdG5mUUxBQlpUMnJNUjk3bXVVVkZKczlsa0xIS3RNajlPYXZxZ2h6dVZPNXl0c2E5eFgxWTIyNkxaWEQ2WERENi1Wbm12ZHo2LThEN2I2Rzk1aHV3RXZBOHJJbEdITS1JSEY4U1U5TFZPeldFWXdPZUx5WC1rOUtiN1FPbmtsaw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your ChatGPT trick is dead",
+        "hook_type": "question",
+        "script": "Top three ways recruiters are catching your ChatGPT-cheating ass. Number three: proctored tests. Mint reports IITs set up testing venues with biometric entry and restricted WiFi to block AI tools. Your second phone is not a plan. It's bullshit. Number two: in-person rounds. Sundar Pichai said Google will bring back at least one in-person round for technical roles. Your hidden earpiece just got fucked. And number one: follow-up questions. Recruiters are going live, because candidates leaning on AI struggle to explain their own answers. Why did you use a hash map? Silence. Damn. So practise explaining your code out loud. Know every line of your projects. Be ready to solve problems live, with no copilot whispering. Honest candidates win, and that's one hell of a plot twist. Follow Neural Pulse, before HR asks you to explain your own resume.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "RECRUITERS CATCH YOUR",
+          "big": "AI CHEATING"
+        },
+        "beats": [
+          {
+            "start": "Top three ways",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian college student in a dark hostel room, laptop glowing with a chatbot window, sweating, a giant magnifying glass hovering over him, comedic style"
+          },
+          {
+            "start": "Number three: proctored tests",
+            "label": "#3",
+            "image_prompt": "Cartoon exam hall entrance with a biometric fingerprint scanner and a big no-WiFi symbol, a student holding a second phone behind his back looking guilty, no text"
+          },
+          {
+            "start": "Number two: in-person rounds",
+            "label": "#2",
+            "image_prompt": "Cartoon interview room with a stern interviewer across a table and a student with a tiny earpiece falling out of his ear, comedic panic, no text or logos"
+          },
+          {
+            "start": "And number one: follow-up",
+            "label": "#1",
+            "image_prompt": "Cartoon interviewer pointing at a whiteboard with a hash map doodle, candidate frozen in silence with tumbleweed rolling past, comedic style"
+          },
+          {
+            "start": "So practise explaining your",
+            "label": "",
+            "image_prompt": "Cartoon confident Indian student talking out loud to a rubber duck at his desk, code on screen, thumbs up, warm lighting"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR person holding a resume with a smug smile while a nervous student sweats, comedic style, no text"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "bullshit",
+          "fucked",
+          "Damn",
+          "hell",
+          "Silence"
+        ],
+        "hot_words": [
+          "proctored",
+          "biometric",
+          "in-person",
+          "follow-up",
+          "explain",
+          "every",
+          "live",
+          "honest"
+        ],
+        "description": "Recruiters are redesigning hiring because AI-assisted cheating keeps breaking online tests: proctored venues, in-person rounds and live follow-up questions. Here is how to prove your skill by explaining your own code out loud and being ready for live problem-solving.",
+        "hashtags": [
+          "#shorts",
+          "#placements",
+          "#coding",
+          "#campushiring",
+          "#AI",
+          "#NeuralPulse"
+        ],
+        "caption": "Copy-paste careers are over. Learn your own code, explain it out loud, and win the live round. #placements #coding #AI #NeuralPulse",
+        "sources": [
+          {
+            "title": "Firms deploy AI proctoring in India to curb campus cheating (NewsBytes)",
+            "url": "https://www.newsbytesapp.com/news/business/firms-deploy-ai-proctoring-in-india-to-curb-campus-cheating/tldr"
+          },
+          {
+            "title": "Indian recruiters use AI proctoring to curb campus hiring cheating (NewsBytes)",
+            "url": "https://www.newsbytesapp.com/news/science/indian-recruiters-use-ai-proctoring-to-curb-campus-hiring-cheating/tldr"
+          },
+          {
+            "title": "Candidates using AI? No thanks, say IIT recruiters (Mint via Magzter)",
+            "url": "https://www.magzter.com/nl/stories/newspaper/Mint-New-Delhi/CANDIDATES-USING-AI-NO-THANKS-SAY-IIT-RECRUITERS"
+          },
+          {
+            "title": "Major Companies Including Google and McKinsey Are Bringing Back In-Person Job Interviews to Combat AI Cheating (Entrepreneur)",
+            "url": "https://www.entrepreneur.com/business-news/google-mckinsey-reintroduce-in-person-interviews-due-to-ai/496041"
+          }
+        ],
+        "fact_check": [
+          "IITs set up testing venues with biometric entry and restricted WiFi to block AI tools in online tests -> Mint (via search summary of the Magzter listing). I did not read the full article, so check it before posting.",
+          "Sundar Pichai said Google will introduce at least one in-person round for technical roles -> Entrepreneur and Latestly (June 2025 podcast)",
+          "Recruiters are shifting to live interviews because candidates who lean on AI struggle to explain their answers -> NewsBytes"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 291,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
