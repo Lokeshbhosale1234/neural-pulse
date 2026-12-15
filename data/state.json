@@ -34118,6 +34118,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "695fec9a",
+      "created_at": "2026-12-15T01:39:36+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your laptop's own sensors can leak what you type: how side-channel attacks work and how to protect yourself",
+        "category": "coding_skills",
+        "angle": "Side-channel attacks use unexpected signals such as motion sensors, timing or power to recover secrets. Students should learn the basic idea, why 'it's just a sensor' is not a safe assumption, and habits that help: keep the OS updated, limit app permissions, use a password manager and 2FA, and treat security as part of how you write code. Security fundamentals are a strong career differentiator.",
+        "why_now": "A MacBook motion-sensor keystroke-reading research item reached 174 points on Hacker News, alongside several hack stories. It makes a good hook for a durable explainer.",
+        "evergreen": true,
+        "search_queries": [
+          "MacBook motion sensor keystroke reading research",
+          "what is a side-channel attack explained",
+          "accelerometer keylogging laptop research"
+        ],
+        "source_titles": [
+          "MacBooks can feel what you type: read keystrokes from the built-in motion sensor (174 pts)",
+          "I got hacked and now treat local security with more care (166 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your laptop is snitching on you",
+        "hook_type": "news_flash",
+        "script": "Your laptop is snitching on your typing. Top three side-channel leaks, no hacker in your room needed. Number three: timing. Sloppy, crap code that takes slightly longer for a correct guess can leak a secret. Your login is leaking like a damn tap. Number two: sound. Researchers identified MacBook Pro keystrokes from audio with ninety-five percent accuracy, using a phone or a Zoom call. Your keyboard is shouting your password. Hell. And number one: motion. In twenty eleven, Georgia Tech turned a phone's accelerometer into a keyboard spy, recovering words with up to eighty percent accuracy. So \"it's just a sensor\" is bullshit. Update your OS, limit app permissions, use a password manager and two-factor, and write secure code, or get fucked in the audit, ass. Follow Neural Pulse, before your laptop fan leaks your Netflix password.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "YOUR LAPTOP LEAKS",
+          "big": "YOUR PASSWORD"
+        },
+        "beats": [
+          {
+            "start": "Your laptop is",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer staring suspiciously at a laptop that has a tiny cartoon informer face with sunglasses whispering into a walkie-talkie, hostel desk, cartoon style, no text"
+          },
+          {
+            "start": "Number three: timing.",
+            "label": "#3",
+            "image_prompt": "Cartoon stopwatch next to a leaking water tap shaped like a padlock, a sweaty cartoon login box dripping drops, cartoon style, no text"
+          },
+          {
+            "start": "Number two: sound.",
+            "label": "#2",
+            "image_prompt": "Cartoon laptop keyboard with big sound waves coming out, a smartphone and a video-call window listening with big cartoon ears, cartoon style, no text"
+          },
+          {
+            "start": "And number one: motion.",
+            "label": "#1",
+            "image_prompt": "Cartoon phone lying next to a keyboard, tiny vibration lines on the desk, phone wearing a detective hat and magnifying glass, cartoon style, no text"
+          },
+          {
+            "start": "So \"it's just a",
+            "label": "",
+            "image_prompt": "Cartoon engineer shielding his laptop with a giant shield, icons of a key, a lock and a phone orbiting around him, cartoon style, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon laptop fan spinning and blowing out little floating password-key icons and a popcorn bucket, engineer facepalming, cartoon style, no text"
+          }
+        ],
+        "shock_words": [
+          "snitching",
+          "damn",
+          "Hell",
+          "bullshit",
+          "fucked",
+          "ass",
+          "crap",
+          "ninety-five"
+        ],
+        "hot_words": [
+          "side-channel",
+          "timing",
+          "sound",
+          "motion",
+          "accelerometer",
+          "ninety-five",
+          "eighty",
+          "two-factor"
+        ],
+        "description": "Your laptop and phone leak more than you think. Side-channel attacks use timing, sound and motion to recover secrets, and published research shows how well it can work. Learn the basics and the habits that keep you safe.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#sidechannel",
+          "#coding",
+          "#btech",
+          "#infosec"
+        ],
+        "caption": "Your laptop is snitching on your typing. 🤫 Update your OS, limit permissions, use 2FA and a password manager. #cybersecurity #btech #coding #shorts",
+        "sources": [
+          {
+            "title": "Side-channel attack (timing, power, EM)",
+            "url": "https://en.wikipedia.org/wiki/Side-channel_attack"
+          },
+          {
+            "title": "Georgia Tech: iPhones Can Turn Into spiPhones",
+            "url": "https://www.darkreading.com/mobile-security/georgia-tech-iphones-can-turn-into-spiphones"
+          },
+          {
+            "title": "Georgia Tech news release on spiPhone (2011)",
+            "url": "https://www.sciencedaily.com/releases/2011/10/111018131345.htm"
+          },
+          {
+            "title": "Security alert: the sound of your MacBook keys could reveal what you're typing",
+            "url": "https://www.imore.com/mac/macbook-pro/security-alert-the-sound-of-your-macbook-keys-could-be-enough-to-reveal-what-youre-typing"
+          },
+          {
+            "title": "Fortune: AI listening to keyboard typing (2023)",
+            "url": "https://fortune.com/2023/08/08/artificial-intelligence-listen-keyboard-typing-steal-sensitive-information-cybersecurity-research/amp/"
+          }
+        ],
+        "fact_check": [
+          "Side-channel attacks recover secrets from timing, power or electromagnetic leakage rather than breaking the math -> Wikipedia / IEEE overview",
+          "Timing variations in cryptographic operations can reveal secret keys -> Wikipedia side-channel article",
+          "Researchers identified MacBook Pro keystrokes from audio at about 95% accuracy using a phone or Zoom recording -> iMore, Fortune",
+          "Georgia Tech (2011) used a phone accelerometer next to a keyboard to recover words with up to about 80% accuracy using a ~58,000-word dictionary -> Dark Reading, ScienceDaily. The researchers noted it was a short-range, low-risk attack at the time."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 293,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
