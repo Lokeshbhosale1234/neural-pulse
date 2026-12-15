@@ -33986,7 +33986,7 @@
     {
       "id": "5100e5b3",
       "created_at": "2026-12-15T01:32:49+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why AI-assisted cheating is breaking campus recruitment: how online tests and interviews are changing and how to prove real skill",
         "category": "jobs_careers",
@@ -34109,7 +34109,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 291,
-      "publish_after": null,
+      "publish_after": "2026-12-19T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
