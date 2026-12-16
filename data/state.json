@@ -38140,6 +38140,136 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "58a3ae34",
+      "created_at": "2026-12-16T12:45:53+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI coding tools cut junior developer hiring 40%: Revelio Labs data and how freshers can still stand out",
+        "category": "jobs_careers",
+        "angle": "Entry-level dev roles are shrinking fastest, so freshers should build proof of work: shipped projects, code review skills, and the ability to debug and own AI-generated code, rather than just knowing syntax. Pair this with the FICCI figure of only 17–18 million formal entry-level jobs for 55 million youth.",
+        "why_now": "Revelio Labs data and the FICCI youth jobs report are both in today's trending news, alongside reports that India's engineering placements are suffering.",
+        "evergreen": false,
+        "search_queries": [
+          "Revelio Labs AI coding tools junior developer hiring 40%",
+          "FICCI report 17-18 million formal entry-level jobs 55 million youth",
+          "India engineering students placements AI Livemint"
+        ],
+        "source_titles": [
+          "AI Coding Tools Cut Junior Developer Hiring 40% - Revelio Labs",
+          "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report - ANI News",
+          "India's engineering students face a Claude-created problem as placements suffer - Livemint"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnJhZEF3Y2ZCcmFVN2kyVWJ2cm1QSHdYMDNGSHhaQjBJcV9xVmZHWXYtMkxhVnRFa1A4T1NFYUhLdnpjR0lIOEtfSnRuRnZTd25zVkFWU1V2ak84YjNxVGpqQm9Mc1hQRGN1NGlrZ2ZoX0ZNUDFqY2l2RHRPenRtWURnc0lUcmszWHNLeWxwVDJWNUpDV2Y3QndKQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3Vwa1A2aVJTQXFMdXVkamVvMm02U2lKZDAtNktaR3ZVQ3VLVHcySzNtUDlTVXI2czNkekdTTjh4bV9zVFByX2RJZDhHbGZyRVNPeTZRUVo5dWdhMjQxV3RyUV80RE03cGJ5Um9BelVMZUZkUUliWHQzUFA2WUtjNXp0UFRjWWtuZExZSmhrTHZBNWRfVmtReEhEeG90UXFqeU1UUVY5OS1FQW5ETzhvT3NDSUZWcnBsbzdKYV9fdFNYV01teEo4cWgwRFFPYnpKdU5KVm5pYXk?oc=5",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSko5UGxuc3BwRnVBZmRraWhkY0Q5RThKWWxLZ2pkNi1FT1VHSkNRS3ZVS2hQZzNtanFvRnJUSkJsVTV2MVNOdmotOWVTakVJVmlHbHRtUHZRSy12ejBPcE52NFJHSFN5OTVkbk5SUGlpY2JuY3hDZFN4QTVESnIyWmw1SXkzZ2tmbk5HSmVoNnloRDBDWXFuenlybE5IRWUxMWxFa1lvMzU2RDJFU2hUY2d1VU9yZjA4bUJqUk1sLXpvVUZFbDhr0gHMAUFVX3lxTFAtdW9tT2l6UFlianV0d1l2V1d3d2VaaFNSV2hvRlRPWFh3ZFBQdWNFbXVaR2h5QXhOcGxidnJmQ19JQ2xSREZpZVd5MUo3NnVnM1hDZ1RHWWpGQ2RveDFFeFUxdkJHeExEVS1OT1VqcUgxTDJfMUlOdUlwcGhhdDVBMVVtYVVRSkdkQXZxdEdCTE1TV3R1YmdBSTlCSUVRcGpKQ1E2YTJRczVETXNkLXlzaUw2Zk1DVDhMU3FRSko3RTRrblIzVEFEdHdCUw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Freshers, your syntax is dead",
+        "hook_type": "news_flash",
+        "script": "Your degree just walked into the worst job market in years, ass first. Three things freshers must know. Number three: Revelio Labs found entry-level jobs most exposed to AI are down over forty percent. If you only know syntax, you're a slower autocomplete. Damn. Number two: FICCI says fifty-five million young Indians are chasing just seventeen to eighteen million formal entry-level jobs. That's musical chairs, and someone stole the chairs. Absolute shit math. And number one: build proof of work. Ship real projects. Learn code review. Debug what AI writes, because when Copilot breaks production, you own that bullshit, not the bot. Be the fucking adult in the pull request. Follow Neural Pulse, before HR asks for five years of experience in a tool launched last week.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "FRESHERS MUST KNOW BEFORE",
+          "big": "AI TAKES YOUR JOB"
+        },
+        "beats": [
+          {
+            "start": "Your degree just",
+            "label": "",
+            "image_prompt": "Cartoon fresh graduate in a cap and gown walking into a gloomy empty office lobby, a giant robot arm at the reception desk waving them away, tired expression, flat colorful cartoon style"
+          },
+          {
+            "start": "Number three: Revelio Labs",
+            "label": "#3",
+            "image_prompt": "Cartoon junior developer sitting at a laptop while a glowing robot autocomplete cursor types faster than them, a steep red downward arrow graph on the wall behind, sarcastic mood"
+          },
+          {
+            "start": "Number two: FICCI says",
+            "label": "#2",
+            "image_prompt": "Cartoon musical chairs game with a huge crowd of young Indian students in a circle and only a handful of chairs left in the middle, one chair being carried away by a smug cartoon suit, chaotic comedy"
+          },
+          {
+            "start": "And number one: build",
+            "label": "#1",
+            "image_prompt": "Cartoon developer proudly holding a trophy labeled with a shipped app, a laptop showing a pull request with red bug icons, a sheepish robot standing beside them blamed for a fire in the server room"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR person holding a job posting scroll that stretches to the floor demanding five years of experience for a brand new gadget, tired engineer facepalming, office background"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Damn",
+          "shit",
+          "bullshit",
+          "fucking",
+          "forty",
+          "stole"
+        ],
+        "hot_words": [
+          "Revelio",
+          "forty",
+          "FICCI",
+          "fifty-five",
+          "seventeen",
+          "proof",
+          "debug",
+          "own"
+        ],
+        "description": "Revelio Labs data shows entry-level jobs most exposed to AI are down over 40%, and a new FICCI report says India has only 17-18 million formal entry-level jobs for 55 million youth. Here's how freshers can stand out: ship projects, learn code review, and own the AI code you debug.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#coding",
+          "#AI",
+          "#careers",
+          "#India"
+        ],
+        "caption": "Syntax alone won't get you hired anymore. Ship projects, review code, own your bugs. #freshers #AI #coding #IndiaJobs #NeuralPulse",
+        "sources": [
+          {
+            "title": "Revelio Labs: Is AI responsible for the rise in entry-level unemployment?",
+            "url": "https://www.reveliolabs.com/news/business/is-ai-responsible-for-the-rise-in-entry-level-unemployment/"
+          },
+          {
+            "title": "Only 17-18 million formal entry-level jobs available for 55 million youth: FICCI report (ANI)",
+            "url": "https://www.aninews.in/news/business/only-17821118-million-formal-entry-level-jobs-available-for-55-million-youth-ficci-report20261216132909/"
+          },
+          {
+            "title": "Techloy: why entry level tech jobs are disappearing",
+            "url": "https://www.techloy.com/why-entry-level-tech-jobs-disappearing/"
+          }
+        ],
+        "fact_check": [
+          "Highly AI-exposed entry-level jobs have declined by over 40% (more than other exposure categories) -> Revelio Labs analysis, also cited by Techloy. Note: this is occupation-level AI exposure, not specifically developer roles or coding tools, so the script says 'entry-level jobs most exposed to AI' and not 'junior dev hiring fell 40%'.",
+          "Only 17-18 million formal entry-level jobs for about 55 million youth -> FICCI-Anudip Foundation report, via ANI, 16 Dec 2026",
+          "MIT working paper using Revelio data found Copilot adoption reduced hiring mainly for junior workers in code-heavy roles, shifting demand to experienced workers -> MIT economics working paper (Nov 2026). Used only to support the proof-of-work angle, not quoted as a number."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 311,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
