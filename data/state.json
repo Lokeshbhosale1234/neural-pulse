@@ -36204,9 +36204,9 @@
       },
       "telegram_message_id": 227,
       "publish_after": "2026-12-16T18:30+05:30",
-      "youtube_id": "qh2fMyXwBXU",
-      "instagram_id": "18111946217647298",
-      "published_at": "2026-12-16T13:13:36+00:00",
+      "youtube_id": "J7H_pWizxTE",
+      "instagram_id": "18406953490163987",
+      "published_at": "2026-12-16T13:21:31+00:00",
       "metrics": {},
       "metrics_history": [],
       "score": null,
@@ -38831,7 +38831,7 @@
     {
       "id": "abbd88da",
       "created_at": "2026-12-16T12:57:10+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why ChatGPT and other AI models can't count the letters in a word: tokens explained",
         "category": "ai_tools",
@@ -38951,7 +38951,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 313,
-      "publish_after": null,
+      "publish_after": "2026-12-20T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
