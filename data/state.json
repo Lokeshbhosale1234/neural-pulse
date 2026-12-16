@@ -38270,6 +38270,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "abbd88da",
+      "created_at": "2026-12-16T12:57:10+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why ChatGPT and other AI models can't count the letters in a word: tokens explained",
+        "category": "ai_tools",
+        "angle": "LLMs read text as chunks called tokens, not individual letters, so they fail at counting letters and exact character tasks. Students can work around it by asking the model to write code, spell the word out letter by letter, or use a tool. This also shows when not to trust AI output blindly.",
+        "why_now": "Evergreen explainer. It fits the ongoing GPT-6.3 Astra and Gemini Decision 2 model launches, and it builds the skill of knowing where AI fails.",
+        "evergreen": true,
+        "search_queries": [
+          "why LLMs cannot count letters in a word tokenization",
+          "how tokenization works in large language models",
+          "strawberry letter counting problem LLM explained"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why ChatGPT can't count",
+        "hook_type": "news_flash",
+        "script": "Ask ChatGPT how many R's are in strawberry. Watch it sweat. Top three reasons AI can't count letters, you damn genius. Number three: it reads tokens, not letters. Chunks like straw and berry. It never sees the R's. Blind as my ass. Number two: it predicts chunks, not spelling. Letter counting is a side quest nobody trained it for, hell. Total bullshit. And number one: the fix. Ask it to spell the word letter by letter, or write code. Python counts better than this pissed-off autocomplete. Never trust AI blindly, or you're fucked. Follow Neural Pulse, before your chatbot tells you your name has seven R's.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "AI CAN'T COUNT LETTERS",
+          "big": "STRAWBERRY"
+        },
+        "beats": [
+          {
+            "start": "Ask ChatGPT how",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk smirking at a laptop, a sweating cartoon robot on the screen staring at a giant strawberry, flat colourful cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: it",
+            "label": "#3",
+            "image_prompt": "Cartoon strawberry sliced into two big chunks like puzzle blocks, a blindfolded robot holding them, tiny letters floating out of reach, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: it",
+            "label": "#2",
+            "image_prompt": "Cartoon robot at a school desk with a huge autocomplete-style prediction bubble full of word blocks, ignoring a notebook of letters on the floor, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer high-fiving a friendly snake holding a magnifying glass over a spelled-out word, letters lined up in neat boxes, cartoon style, no text or logos"
+          },
+          {
+            "start": "Never trust AI",
+            "label": "",
+            "image_prompt": "Cartoon engineer facepalming as a smug robot confidently holds a wrong answer on a big sign-less board, flames in the background, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer pointing at the viewer while a confused chatbot robot counts on its fingers with a name tag blank, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "sweat",
+          "damn",
+          "ass",
+          "hell",
+          "bullshit",
+          "pissed",
+          "fucked"
+        ],
+        "hot_words": [
+          "tokens",
+          "strawberry",
+          "letters",
+          "chunks",
+          "code",
+          "Python",
+          "trust"
+        ],
+        "description": "ChatGPT and other LLMs read text as tokens (chunks), not individual letters, which is a big reason they flub letter counting. Quick fixes: ask for letter-by-letter spelling, or have the model write code. And never trust AI output blindly.",
+        "hashtags": [
+          "#shorts",
+          "#ai",
+          "#chatgpt",
+          "#llm",
+          "#coding",
+          "#techindia"
+        ],
+        "caption": "ChatGPT can write your essay but can't count the R's in strawberry. Tokens, explained. #ai #chatgpt #llm #coding #techindia",
+        "sources": [
+          {
+            "title": "Why Do Large Language Models (LLMs) Struggle to Count Letters?",
+            "url": "https://arxiv.org/abs/2412.18626"
+          },
+          {
+            "title": "TechCrunch: Why AI can't spell strawberry",
+            "url": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry"
+          },
+          {
+            "title": "Microsoft Learn: Understanding tokens",
+            "url": "https://learn.microsoft.com/dotnet/ai/conceptual/understanding-tokens"
+          },
+          {
+            "title": "Sebastian Raschka: Tokenization (BPE)",
+            "url": "https://sebastianraschka.com/faq/docs/tokenization-bpe.html"
+          }
+        ],
+        "fact_check": [
+          "LLMs process text as tokens (chunks), not individual letters -> Microsoft Learn, arXiv 2412.18626",
+          "Strawberry can be split into chunks like 'straw' and 'berry' so the model may not see the individual R's -> arXiv 2412.18626 / TechCrunch (exact split varies by tokenizer)",
+          "GPT-style models use byte-pair encoding subword tokenization -> Sebastian Raschka",
+          "Having the model list or spell out the letters first helps -> arXiv 2412.18626 and related primer",
+          "Caveat: researchers debate how much of the failure is tokenization vs the counting task itself -> arXiv 2410.19730; the video presents tokenization as the main commonly cited reason",
+          "Writing code to count is a reliable workaround -> common-sense tool use; not a cited claim"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 313,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
