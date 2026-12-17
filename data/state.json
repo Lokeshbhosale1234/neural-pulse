@@ -41445,6 +41445,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "36484950",
+      "created_at": "2026-12-17T07:46:42+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why a 'silent hiring freeze' hurts freshers more than layoffs: how to spot it and what to do",
+        "category": "jobs_careers",
+        "angle": "Companies quietly stop backfilling and posting entry-level roles instead of announcing layoffs. Freshers can spot the signs (old postings, few openings, long silences after interviews). They should target companies and teams that are still hiring, such as GCCs and AI-adjacent roles, and ask recruiters directly about headcount before investing in a process.",
+        "why_now": "WSJ's 'silent hiring freeze' piece and NDTV Profit's report that AI jobs are up 81% while IT hiring stays flat are both circulating. The evergreen explainer also fits the current job-market mood.",
+        "evergreen": true,
+        "search_queries": [
+          "silent hiring freeze AI WSJ entry-level",
+          "AI jobs up 81% two years IT hiring flat India NDTV Profit",
+          "how to tell if a company has a hiring freeze job seekers"
+        ],
+        "source_titles": [
+          "The Real AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze - WSJ",
+          "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like - NDTV Profit"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUQySlV3ZmdMMldHR3NscktyZzVfZFp6NWY4TExxb2dkbU1aX0QyM1NiTENSUnBFN2M1OWtzS1FfWlZIV2JOb1pna0pQTXExUWVTU1J1S0c5WHNDU0w2Y2Zmek1HRnFhSzU5d1FhZ1RPaDk1UVQ4VFpXMEc1QkEtby13NG5ESUpNXy1vZzhEWUwtbTVGS044TjQ2Wk9rMU45VktObkxRbXRMY3Z1U1ZXckg3U2VfemxkSEFNOGRuVnNVWThsUkdkQ0g4a21zODhBb1E00gHbAUFVX3lxTE05SFZWaUJHd1RscEFmWTNRbWZaLVpzN1h6aXZyOGJsT1MzNlBQaEFkc0VCUnhJMnFMYjB2bVBxNW55YWpaQ3UyTV8yOEVlQTJfZ1BOTTBvaHAtNGtJRTZ2UGpWRnVTdzVMNE03SkdNMlpSSEw2NWlvXzBESmFhRjBEWW1SbFo4c0pINVR3ZkdUT1M5SV9rMHVuNE1kdWVpaUlLSHJ1MFVLc2tCTk1UNC1obW5ic0JHX2tXRlFBclNwNjVFdUU4VHl3STlpWW5HZFJzckxjdDJIQVpPZw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Silent freeze is killing freshers",
+        "hook_type": "news_flash",
+        "script": "Your interview went great. Then three weeks of silence. That's not ghosting, that's a silent hiring freeze. Top three signs, so you stop waiting like an ass. Number three: old postings. The job's been open for months and nobody's hired. It's a zombie listing, and your hope is the damn snack. Number two: few openings. US platform Handshake saw fifteen percent fewer entry-level listings than last year, with about thirty percent more applications per job. Companies skip layoffs and just stop hiring. Cheap, quiet, bullshit. And number one: silence after interviews. Ask the recruiter straight: is this headcount actually open? Then chase GCCs and AI roles. Naukri says AI hiring in IT rose sixteen percent while overall IT listings fell three. Wasting six rounds on a frozen role is fucking painful. Follow Neural Pulse, before HR says we'll get back to you, and the hell never happens.",
+        "card": {
+          "top": "TOP 3 SIGNS",
+          "mid": "YOUR DREAM COMPANY IS",
+          "big": "SILENTLY FROZEN"
+        },
+        "beats": [
+          {
+            "start": "Your interview went",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian college graduate staring at a phone and a wall clock showing weeks passing, cobwebs on the phone, dark dramatic office-lobby background"
+          },
+          {
+            "start": "Number three: old postings.",
+            "label": "#3",
+            "image_prompt": "Cartoon zombie job poster rising from a grave on a computer screen, dusty calendar pages flying, a sad intern holding a snack"
+          },
+          {
+            "start": "Number two: few openings.",
+            "label": "#2",
+            "image_prompt": "Cartoon giant crowd of fresh graduates squeezing toward one tiny door in a glass office building, a boss sipping chai calmly behind the glass"
+          },
+          {
+            "start": "And number one: silence",
+            "label": "#1",
+            "image_prompt": "Cartoon recruiter sweating behind a desk while a confident young developer points at a big headcount question mark sign, modern GCC office with AI robots in the background"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon offer letter wrapped in ice cubes inside a freezer, tired Indian engineer shrugging next to it"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "bullshit",
+          "fucking",
+          "hell",
+          "silence",
+          "fifteen"
+        ],
+        "hot_words": [
+          "silent",
+          "freeze",
+          "headcount",
+          "GCCs",
+          "AI",
+          "fifteen",
+          "sixteen",
+          "recruiter"
+        ],
+        "description": "Companies often skip layoffs and quietly stop hiring freshers instead. Here are three signs of a silent hiring freeze and what to ask recruiters before you waste months on a frozen role.",
+        "hashtags": [
+          "#shorts",
+          "#hiring",
+          "#freshers",
+          "#techjobs",
+          "#india",
+          "#careers"
+        ],
+        "caption": "Not ghosted, frozen. Ask about headcount before round one. #freshers #techjobs #hiringfreeze #india",
+        "sources": [
+          {
+            "title": "Futurism: AI entry-level job grads (Handshake data)",
+            "url": "https://futurism.com/ai-entry-level-job-grads"
+          },
+          {
+            "title": "TechRepublic: AI Jobs Rise 16% in India's IT Sector as Overall Listings Fall",
+            "url": "https://techrepublic.com/article/news-india-ai-hiring-outpaces-it-recruitment-apac"
+          },
+          {
+            "title": "Deel: labor economists on AI and the hiring freeze",
+            "url": "https://www.deel.com/deel-works/labor-economists-ai-hiring-freeze/"
+          },
+          {
+            "title": "Seek: What is a hiring freeze",
+            "url": "https://nz.seek.com/career-advice/article/what-is-a-hiring-freeze-definition-and-examples"
+          }
+        ],
+        "fact_check": [
+          "Handshake had about 15% fewer entry-level listings than last academic year, with applications per job up about 30% -> Futurism",
+          "AI hiring in India's IT sector rose 16% while overall IT listings fell 3% (Naukri JobSpeak) -> TechRepublic. The search snippet didn't give the year, so check it before posting.",
+          "Silence after interviews and stalled timelines are signs of a freeze, and asking the recruiter directly is the best check -> Seek and other career guides",
+          "The '81% in two years' NDTV Profit figure could not be verified, so it is not used",
+          "Economists dispute whether AI or macro uncertainty drives the freeze -> Deel, so the script doesn't blame AI"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 340,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
