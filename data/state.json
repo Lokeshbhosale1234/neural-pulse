@@ -41310,6 +41310,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "01501852",
+      "created_at": "2026-12-17T07:38:44+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI is flipping campus hiring: NIT software developer roles down ~50% while data analyst hiring rises",
+        "category": "jobs_careers",
+        "angle": "Traditional CSE-only roles are shrinking at some NITs while data analyst roles grow. Students should add SQL, Python, data visualization and a small analytics project to their portfolio before placement season, instead of relying on DSA alone.",
+        "why_now": "Education Times and Shiksha reported NIT 2026-27 placement trends this week. Livemint is also covering how AI is hurting engineering placements.",
+        "evergreen": false,
+        "search_queries": [
+          "NIT placements 2026-27 software developer roles down data analyst",
+          "NIT placement trends 2026-27 Shiksha CSE hiring decline",
+          "engineering placements AI impact India Livemint"
+        ],
+        "source_titles": [
+          "NIT Placements 2026-27: Software developer roles down about 50% at some campuses as data analyst hiring rises - Education Times",
+          "NIT Placements 2026-27: Software Hiring Decline for Traditional CSE Roles, Data Analyst in Demand - Shiksha.com",
+          "India's engineering students face a Claude-created problem as placements suffer - Livemint"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdmpJU2ZXbGFPSEs2cE5ZTmN4ekw4NzdyZFNZRFJrdzczODF5dFJXek1aZjJoYncwRzZMX1VveVo0YjczR01RSy1Qdmk5TGJuZ3BVZVBONzV6Q2ZSbEpFb3FWUGpYbC1MbWxNUGYxdGtWUGZXUHlHaklaVnpSTWZFWS1SdENCSXFZekRaVVBWeGR1Sk1mLXFtWXZYeDVXeGExemtndmI0NklxM2t1N2pKZ1JiR1BSLWlSZU9uYTBBaHZvdnJZaHVNV2VvWnBUb3psWUlPWlVFd0EzZ1QwZFV3VGpVYmhMS1h1YTlyWU5qUHM3ZWZiQUpzVFk4cWtPZ9IBgwJBVV95cUxOclRlTkJndXcyRGJfVklrdDZGRDZySHl4UkdWZ2tqdGxudTBrSkZGZU1yM3lhdENCVFNRQjdLNGozdVlfYUZKYXhTZ2hzMFJpNzRoTnZXc0VNNnhrLUZhYTZJQ1VTcmlKTGRqVmJPSzFpOWFlS0p5NEQybmZ4UGdoWEg0QmdoZFNnQUlNWGtpaEhiT21UU09NeHlVYV9RNXRzenQ0YnNCN09DUG5vMlV4c0lObHYwdy1BNkdkY2dtMDhLYTBoV2U1N2dHSXRJamtURDF4UzJmZmhOVGFOckF3RldKNmxHczBfX1ZWSF91TjhVbnZNZFYwdEQwWHIxYnVsWm1j?oc=5",
+          "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNkOEo3MXJBMEl5VHhBNXE1U1hSRzAzMnFyT0k1U0l0TGgxemhCOWdDYTducVNVZTBmUkY3YWpicTB5V0ltMlZZSDJuX2pjYXVrQWxPcGhTWlpmSDkyMWV4ejRxVEhQdVRreHF5b3lTOFdhRzQ1MzdTeHo0ZlE1dF9YTldQLTFHSGJuWEhZTFU2M2tfcGVZakE1TXlEUWl0NzdmYzdORUtGSWdTQnAtWEdwSzdjYlFjVGtrZjQ3MmEzaHpLMHI4R2ZmejhxMDBTaVREQno4OFFxZk13YTR3N01QRXQ?oc=5",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSko5UGxuc3BwRnVBZmRraWhkY0Q5RThKWWxLZ2pkNi1FT1VHSkNRS3ZVS2hQZzNtanFvRnJUSkJsVTV2MVNOdmotOWVTakVJVmlHbHRtUHZRSy12ejBPcE52NFJHSFN5OTVkbk5SUGlpY2JuY3hDZFN4QTVESnIyWmw1SXkzZ2tmbk5HSmVoNnloRDBDWXFuenlybE5IRWUxMWxFa1lvMzU2RDJFU2hUY2d1VU9yZjA4bUJqUk1sLXpvVUZFbDhr0gHMAUFVX3lxTFAtdW9tT2l6UFlianV0d1l2V1d3d2VaaFNSV2hvRlRPWFh3ZFBQdWNFbXVaR2h5QXhOcGxidnJmQ19JQ2xSREZpZVd5MUo3NnVnM1hDZ1RHWWpGQ2RveDFFeFUxdkJHeExEVS1OT1VqcUgxTDJfMUlOdUlwcGhhdDVBMVVtYVVRSkdkQXZxdEdCTE1TV3R1YmdBSTlCSUVRcGpKQ1E2YTJRczVETXNkLXlzaUw2Zk1DVDhMU3FRSko3RTRrblIzVEFEdHdCUw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your DSA grind isn't enough",
+        "hook_type": "contrarian",
+        "script": "Your DSA grind just got a plot twist. Top three things NIT placements are screaming at your ass. Number three: the drop. Shiksha reports software developer roles are down around fifty percent at many NITs. NIT Durgapur's placement cell told Mint the same. Your LeetCode streak is fucked. Number two: the cause. Reports blame AI tools eating entry-level coding work. The intern was a chatbot all along. Damn. And number one: data analysts. At NIT Rourkela, reportedly a quarter of CSE offers are data analyst roles. So learn SQL, Python, data visualization, and build one small analytics project. Boring as hell? Yes. Useless bullshit? No. Follow Neural Pulse, before a chatbot takes your job and your crap hostel Maggi.",
+        "card": {
+          "top": "TOP 3 SIGNS",
+          "mid": "NIT PLACEMENTS ARE",
+          "big": "CHANGING"
+        },
+        "beats": [
+          {
+            "start": "Your DSA grind",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a hostel room staring at a laptop full of endless code puzzles, empty chai cups and a energy drink pile, dramatic spotlight, no text or logos"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon bar chart of job openings crashing off a cliff like a rollercoaster while tiny cartoon students in college hoodies watch in horror, campus building in background, no text or logos"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "Cartoon friendly robot chatbot wearing an intern lanyard typing code at a desk while a stunned human developer holds a coffee mug, office setting, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon students celebrating around a glowing dashboard with colorful charts and graphs on a big screen, placement hall banner vibes, confetti, no text or logos"
+          },
+          {
+            "start": "So learn SQL,",
+            "label": "",
+            "image_prompt": "Cartoon laptop on a hostel desk showing a simple analytics dashboard being built, notebooks, a plate of Maggi noodles beside it, cozy night lighting, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon robot chatbot running away with a plate of instant noodles and a laptop bag while a tired developer shouts after it, hostel corridor, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "fucked",
+          "chatbot",
+          "Damn",
+          "hell",
+          "bullshit",
+          "crap",
+          "fifty"
+        ],
+        "hot_words": [
+          "fifty",
+          "NITs",
+          "Durgapur",
+          "AI",
+          "data",
+          "SQL",
+          "Python",
+          "analytics",
+          "project"
+        ],
+        "description": "Shiksha reports software developer roles are down around 50% at many NITs, while data analyst offers are showing up. Here's what to add to your portfolio before placement season: SQL, Python, data visualization and one small analytics project.",
+        "hashtags": [
+          "#shorts",
+          "#NITplacements",
+          "#DataAnalyst",
+          "#CSE",
+          "#Placements2027",
+          "#NeuralPulse"
+        ],
+        "caption": "NIT software roles are reportedly down ~50% while data analyst offers rise. Add SQL, Python, dataviz and one project before placements. 🔥 #NITplacements #DataAnalyst #CSE #NeuralPulse",
+        "sources": [
+          {
+            "title": "NIT Placements 2026-27: Software Hiring Decline for Traditional CSE Roles, Data Analyst in Demand (Shiksha)",
+            "url": "https://www.shiksha.com/news/engineering-nit-placements-2026-27-software-hiring-decline-for-traditional-cse-roles-data-analyst-in-demand-blogId-249486"
+          },
+          {
+            "title": "AI tools slash entry-level software hiring at India's top engineering colleges (Briev)",
+            "url": "https://briev.ai/story/ai-tools-slash-entry-level-software-hiring-at-india-02c2a542"
+          }
+        ],
+        "fact_check": [
+          "Software developer / traditional CSE roles down around 50% across many NITs -> Shiksha headline and summary (search result; full page returned 403, so I couldn't read it directly)",
+          "NIT Durgapur placement official told Mint software and frontend developer roles are down about 50% year on year -> Briev report relaying Mint (secondary; I couldn't open Mint or Briev directly)",
+          "Reports attribute the drop to AI tools hitting entry-level software work -> Shiksha and Briev via search summaries",
+          "At NIT Rourkela about a quarter of CSE offers so far are data analyst roles -> Shiksha via search summary (scripted as 'reportedly'; not independently confirmed)",
+          "Caveat: the 50% figure is firmly attributed only to Durgapur. The all-NITs framing is Shiksha's, so the script says 'many NITs' and cites Shiksha. Please check the Shiksha and Mint pages by hand before publishing."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 338,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
