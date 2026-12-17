@@ -40171,7 +40171,7 @@
     {
       "id": "68580b5f",
       "created_at": "2026-12-17T01:40:35+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why 'Allow' vs 'Don't Allow' isn't the full story: how app permissions really work on your phone and how to audit them",
         "category": "coding_skills",
@@ -40286,11 +40286,11 @@
       "choices": {
         "hook_type": "question",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "coding_skills"
       },
       "telegram_message_id": 328,
-      "publish_after": null,
+      "publish_after": "2026-12-20T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
