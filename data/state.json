@@ -40167,6 +40167,138 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "68580b5f",
+      "created_at": "2026-12-17T01:40:35+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'Allow' vs 'Don't Allow' isn't the full story: how app permissions really work on your phone and how to audit them",
+        "category": "coding_skills",
+        "angle": "Explain how mobile permission systems work (runtime permissions, OS-level checks, what an app can still do after you deny one). Then give a 2-minute audit: check Privacy Dashboard or Permission Manager, revoke unused camera, mic and location access, and treat permission-handling bugs as a lesson for devs building apps.",
+        "why_now": "A Hacker News post (318 points) claims tapping 'Don't Allow' did not stop an app from accessing the camera on iOS, which has people asking how permissions work.",
+        "evergreen": true,
+        "search_queries": [
+          "iOS Don't Allow did not stop app accessing camera",
+          "how Android and iOS runtime app permissions work",
+          "how to audit app permissions on Android and iPhone"
+        ],
+        "source_titles": [
+          "Tapping Don't Allow did not stop an app from accessing camera in iOS (318 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your torch app is spying",
+        "hook_type": "question",
+        "script": "Your torch app wants your location. Seriously. Here are three permission facts that'll piss you off. Number three: iPhone shows an orange dot when an app uses your mic, green for camera. Swipe into Control Center and it names the app. Flashlight app in there? Delete that shit. Number two: App Privacy Report shows how often apps touched your location, camera and mic in the past seven days. Turn it on first, it only logs afterwards. Your food app is nosy as hell. And number one: Android auto-resets permissions on apps you haven't used for a few months. Nice, but open Permission Manager yourself and revoke camera, mic and location. Two minutes. Do it, damn it. Devs, learn from this: handle denied permissions gracefully instead of nagging users like a toddler. Follow Neural Pulse, before your calculator asks for your fucking location.",
+        "card": {
+          "top": "TOP 3 PERMISSION FACTS",
+          "mid": "YOUR PHONE HIDES FROM YOU",
+          "big": "AUDIT NOW"
+        },
+        "beats": [
+          {
+            "start": "Your torch app",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer holding a phone showing a glowing flashlight icon, with a giant creepy eye peeking out of the phone, dark room, comic style"
+          },
+          {
+            "start": "Number three: iPhone shows",
+            "label": "#3",
+            "image_prompt": "Cartoon smartphone with a glowing orange dot and a green dot in the corner, a suspicious flashlight app character in a trench coat caught sneaking, comic style"
+          },
+          {
+            "start": "Number two: App Privacy",
+            "label": "#2",
+            "image_prompt": "Cartoon food delivery app mascot with binoculars and a notebook, spying through a window at a student's room, comic style"
+          },
+          {
+            "start": "And number one: Android",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer in a hurry flipping toggle switches off on a giant phone screen, with a stopwatch showing two minutes, comic style"
+          },
+          {
+            "start": "Devs, learn from",
+            "label": "",
+            "image_prompt": "Cartoon developer at a laptop facing a toddler-shaped popup begging and crying for permission, office desk chaos, comic style"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon calculator with suspicious eyes holding a tiny map pin, tired engineer facepalming beside it, comic style"
+          }
+        ],
+        "shock_words": [
+          "location",
+          "piss",
+          "shit",
+          "hell",
+          "damn",
+          "fucking",
+          "orange",
+          "Delete"
+        ],
+        "hot_words": [
+          "permission",
+          "orange",
+          "green",
+          "Control Center",
+          "seven",
+          "Permission Manager",
+          "revoke",
+          "two minutes"
+        ],
+        "description": "Tapping Allow or Don't Allow is only the start. Here is what iPhone's indicators and App Privacy Report show you, why Android's auto-reset helps but isn't enough, and how to run a two-minute permission audit. Devs get a lesson on handling denied permissions.",
+        "hashtags": [
+          "#shorts",
+          "#privacy",
+          "#android",
+          "#iphone",
+          "#developers",
+          "#techindia"
+        ],
+        "caption": "Your torch app does not need your location. Audit your permissions in two minutes. #privacy #android #iphone #developers #techindia",
+        "sources": [
+          {
+            "title": "About the orange and green indicators in your iPhone status bar (Apple)",
+            "url": "https://support.apple.com/108331"
+          },
+          {
+            "title": "About App Privacy Report (Apple)",
+            "url": "https://support.apple.com/102188"
+          },
+          {
+            "title": "Making permissions auto reset available (Android Developers Blog)",
+            "url": "https://android-developers.googleblog.com/2021/09/making-permissions-auto-reset-available.html"
+          }
+        ],
+        "fact_check": [
+          "iPhone shows an orange indicator when an app uses the mic and a green one when it uses the camera (or camera and mic). Control Center names the app -> Apple support 108331",
+          "App Privacy Report shows how many times and when apps accessed location, camera, mic and other sensors in the past seven days. It only starts collecting once turned on -> Apple support 102188",
+          "Android auto-reset clears runtime permissions for apps unused for a few months -> Android Developers Blog, Sept 2021",
+          "Revoke access on iPhone via Settings > Privacy & Security > Camera or Microphone -> Apple support 108331 and search results",
+          "Not verified, so left out of the script: Android Privacy Dashboard time window, and any claim that iOS 'Don't Allow' fails to block camera access. Searches found no confirmed report of that. Only an MDM restriction bug in an iOS 26.1 beta, later reported fixed in the final release."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 328,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
