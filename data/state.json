@@ -40024,6 +40024,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "23df04d3",
+      "created_at": "2026-12-17T01:32:54+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why Accenture's hiring reversal hit 50+ IIT students with Rs 22-23 lakh offers: what to do when an offer isn't safe",
+        "category": "jobs_careers",
+        "angle": "Offers can be pulled even after selection. Keep a backup pipeline, read the offer letter's cancellation and onboarding clauses, keep applying until you have a joining date, and build proof-of-work skills so one reversal doesn't leave you with nothing.",
+        "why_now": "The Times of India reports that Accenture's reversal hit 50+ IIT students selected for Rs 22-23 lakh jobs, and IITs are scrambling to find them other roles.",
+        "evergreen": false,
+        "search_queries": [
+          "Accenture IIT students offers reversal Rs 22-23 lakh",
+          "Accenture hiring reversal IIT placements December 2026",
+          "what to do if a job offer is rescinded India freshers"
+        ],
+        "source_titles": [
+          "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f - The Times of India"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiywNBVV95cUxNR3NyVEhCemM3U2pWMzU3cmI2cHpSTUotLXNqYnhBcERsc2FNRVVFY0ZDNXc3ejlmUVdwR0lTbWJGT3NFVVQ5b09pc1FzdDJWd0xIQ0xsbjI0b2FYZDZzaUtGOWUxdUVzOUdiM2ppUUEyakw1U2FLa21ZZFVBc21iRTZOXzdGRWpmR0RWQVZ0eVR0azdsWkJZNzFFb1hnaDBBcE9RT2NQTGJFUmRaZEc1SXlxWGwxbVdVdVNGcVNNTmRNajduNUVITnBFMnlhbk11R04zdW5wT0R2M3laQXZSTThpenRkc3VzaVo1a0hxSDdfUUtmX25Ra1FNbFV1QXFKR1ZwdWdFZ2haaWhiZDFGdVJCd1Utc1hJbHpOdnZ6dVg0UEQydUlZNU9zX2NScFNuVUJxSGxOSGhmY2tRTk1YdEplT1B5OC1kZGFNbGNlaFdQdmd5N0hzalA4ZHVOQXJfTEdIeTBETGtNd2ZtNTFELUJOMmNnRlZjYkZ5M1A1R1VoclJQeElCLWpGSHkxSnNiajBKeXJ5c0FRd3lTODhLTVpkTGNJbmZEYVRBbmtPc3lZZF9mb0R0aWRZNXpVNTV4NXNqeU9GQ1R3LTTSAdADQVVfeXFMTkQ2SjZzczVQV0dTdGhtNGVqdG16Z0Q0QjBmb1JvdDQxRWZPa2I4a2dxZThnSXJLMGVvbEJ1Zk1TYTQ1Wjl3NWdvdm9pTDZMTG82VDRNSXFCTFB6Y0hOZ2V0aU5QM2o2WUJYLVRsUlhBOXRQSVdTZWxnWHFfLUhUTkpmdXlvYlJneHBpNzFkZ3h5RkJsWDNHR09NTjJuRER0c0dyZ0FHb04tcFJ6UjlKT0M2VDdaWTZpV0JCVFdvd3Rzc293VjlDSnY2dkY4eGN6d3c4MDdOdVFKbnp2WElFbTNoUkpOUkNWQjJwdXU5MVhZbTVmUXV3bGVPRW1PQTA2My1UeGJIRFBOWU5td01MdDdkbHNCQ29HQWJ0ckp2anJuaW5oRFdsb1ZIZUUzcWRWUFUyM1M5RVRhYVZ1THFULXZxUFJtYWdpcm1yX2RRTS1OcnRxRUZDTWZfOW1LRlJicG9UZERyZUxRTXBteVJ6QVRhM3E2MVR3b3Z5U0dVZGRWU0R5VlpQSEpiREpxd1pLbGNBY25KeEN2aEZWZXpHM1ctdmo2YkpCU2hrc08wM1dqMzQ2XzlGdXI2LXRaWlJ3MzFkazIySUg2UXNwNy1CMHE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your offer isn't safe yet",
+        "hook_type": "mistake",
+        "script": "Your dream offer can vanish after you're selected. Ask the IIT kids. Top four lessons, before this shit happens to your ass. Reports say Accenture pulled about eighty selections across over ten IITs, worth twenty-two to twenty-three lakh, over suspected cheating in online tests. Around fifty students reportedly have no job now. Number four: selected is not joined. Some reportedly had no formal letters yet. A congratulations mail is just a damn mood. Number three: read the cancellation and onboarding clauses. Boring as hell, but cheaper than crying. Number two: keep applying until you have a joining date. Loyalty to a maybe is bullshit. And number one: build proof of work. Real projects, so one reversal doesn't leave you fucking jobless. Follow Neural Pulse, before your offer gets ghosted harder than your ex.",
+        "card": {
+          "top": "TOP 4 LESSONS",
+          "mid": "FROM ACCENTURE PULLING",
+          "big": "IIT OFFERS"
+        },
+        "beats": [
+          {
+            "start": "Your dream offer",
+            "label": "",
+            "image_prompt": "A cartoon fresh graduate in a convocation gown happily holding a glowing golden offer letter that is dissolving into smoke, shocked face, campus background, cartoon style"
+          },
+          {
+            "start": "Reports say Accenture",
+            "label": "",
+            "image_prompt": "A giant cartoon corporate hand with a red stamp crossing out a long stack of job selection papers while tiny cartoon students look up in dismay, cartoon style"
+          },
+          {
+            "start": "Number four: selected",
+            "label": "#4",
+            "image_prompt": "A cartoon student proudly wearing a 'selected' sash and a party hat, standing on a cracking floor above a pit, confetti falling, cartoon style"
+          },
+          {
+            "start": "Number three: read",
+            "label": "#3",
+            "image_prompt": "A cartoon tired student reading an enormous endless scroll of tiny legal print with a magnifying glass and coffee, desk piled with paper, cartoon style"
+          },
+          {
+            "start": "Number two: keep",
+            "label": "#2",
+            "image_prompt": "A cartoon student juggling many laptops showing job application forms while a calendar with a circled joining date glows in the background, cartoon style"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "A cartoon developer proudly showing a wall of finished glowing project cards and a code repository trophy, confident pose, cartoon style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "A cartoon offer letter with a ghost face floating away while a sad cartoon ex waves goodbye in the distance, cartoon style"
+          }
+        ],
+        "shock_words": [
+          "vanish",
+          "shit",
+          "ass",
+          "damn",
+          "hell",
+          "bullshit",
+          "fucking",
+          "ghosted"
+        ],
+        "hot_words": [
+          "Accenture",
+          "eighty",
+          "fifty",
+          "lakh",
+          "clauses",
+          "joining",
+          "proof",
+          "backup"
+        ],
+        "description": "Reports say Accenture withdrew about 80 IIT selections for Rs 22-23 lakh roles over suspected assessment malpractice, leaving around 50 students jobless. Here are four survival lessons: selected is not joined, read your clauses, keep applying, and build proof of work. Details are from media reports and Accenture has not publicly explained the decision.",
+        "hashtags": [
+          "#shorts",
+          "#placements",
+          "#IIT",
+          "#Accenture",
+          "#careeradvice",
+          "#freshers"
+        ],
+        "caption": "Selected is not joined. Keep your backup pipeline alive. 😮‍💨 #placements #IIT #Accenture #freshers #shorts",
+        "sources": [
+          {
+            "title": "Accenture Withdraws 80 Job Offers Across 10 IITs, 50 Students Left Without Jobs (OneIndia)",
+            "url": "https://www.oneindia.com/business/accenture-withdraws-80-job-offers-across-10-iits-50-students-left-without-jobs-8288589.html"
+          },
+          {
+            "title": "Accenture pulls plug on IIT Elite role selections over suspected unfair means (Business Today)",
+            "url": "https://www.businesstoday.in/jobs/story/accenture-pulls-plug-on-iit-elite-role-selections-over-suspected-unfair-means-during-assessments-report-572946-2026-12-13"
+          },
+          {
+            "title": "Accenture withdraws some IIT students' selections: what is known and what to do next (NRI Globe)",
+            "url": "https://nriglobe.com/jobs/accenture-withdraws-iit-selections-elite-technology-engineer/"
+          },
+          {
+            "title": "Accenture Withdraws Job Offers For IIT Grads (OdishaBytes)",
+            "url": "https://odishabytes.com/accenture-withdraws-job-offers-for-iit-grads-around-50-left-without-jobs/amp/"
+          }
+        ],
+        "fact_check": [
+          "About 80 selections withdrawn across more than 10 IITs -> OneIndia, Business Today (reported, mostly tracing to one Economic Times report)",
+          "Roles were Elite Technology Engineer at about Rs 22-23 lakh -> OneIndia, Business Today",
+          "Reason is suspected unfair means in online assessments; Accenture has not publicly explained it -> Business Today, search summaries",
+          "About 50 students reportedly left without jobs, as about 30 had other offers -> OneIndia, OdishaBytes",
+          "Some students reportedly had not received formal offer letters yet -> NRI Globe and other reports"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 326,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
