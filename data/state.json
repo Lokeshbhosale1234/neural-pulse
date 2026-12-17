@@ -41449,7 +41449,7 @@
     {
       "id": "36484950",
       "created_at": "2026-12-17T07:46:42+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why a 'silent hiring freeze' hurts freshers more than layoffs: how to spot it and what to do",
         "category": "jobs_careers",
@@ -41569,7 +41569,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 340,
-      "publish_after": null,
+      "publish_after": "2026-12-21T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
