@@ -40028,7 +40028,7 @@
     {
       "id": "23df04d3",
       "created_at": "2026-12-17T01:32:54+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why Accenture's hiring reversal hit 50+ IIT students with Rs 22-23 lakh offers: what to do when an offer isn't safe",
         "category": "jobs_careers",
@@ -40158,7 +40158,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 326,
-      "publish_after": null,
+      "publish_after": "2026-12-20T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
