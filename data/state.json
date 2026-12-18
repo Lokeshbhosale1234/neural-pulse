@@ -44067,6 +44067,147 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "a870e37d",
+      "created_at": "2026-12-18T07:08:17+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'it works on my machine' fails in interviews: how to explain your projects so recruiters believe you built them",
+        "category": "coding_skills",
+        "angle": "With AI-assisted cheating and AI-written code common, interviewers now probe project depth. Learn a simple 4-part structure: the problem, the design choices and trade-offs, one bug you fixed, and what you'd change. Practise explaining it out loud. This is the fastest way to prove you understand your code, not just that you generated it.",
+        "why_now": "Campus hiring is shifting and software roles are shrinking at NITs and IITs. Freshers need a way to stand out in project and technical rounds.",
+        "evergreen": true,
+        "search_queries": [
+          "how to explain projects in technical interview freshers",
+          "common project-based interview questions for freshers software engineer",
+          "how interviewers test whether you understand your own code"
+        ],
+        "source_titles": [
+          "NIT Placements 2026-27: Software developer roles down about 50% at some campuses as data analyst hiring rises",
+          "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow - Livemint"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNXWVlNMF9SQVV6VUxpRUsyS0V4c0lBWHhmRUxiOHBVN3Z5d21iclI0bWhaM2pZdFQtRlowY1k2WFNTbl9pUG9mZDQyQnpVZ3kxQm91SnpSLVpBbmpwcmw3dVlOX2NlTnpxMHFZWW9OU1phM1VOQm0zNW9mTHJ2QnNHTERNbVhTYXhuZHcxaWhfc1ZUcWoya2l4Ym16UUw2cVFlZGswSzdmUlNUclJnUkNlaGVZNW8wa0FtajdrcGpETVpINGVfLTNLZ3NiT2J10gHWAUFVX3lxTE5kSzc1b1l0RUVaTVVpRjdhakZBaTRmMWpUYW11SGV2WldPUjlFVUtrbUJhc3hwd1l6dVZjdGQ5ZTR4a09mVjdOX0I4Vk95cGJoNU1jaTdMZUhjX2V5WkJ2aU5KbXlNNUxZWXZoaHl0Z1lON1BOLTRhWDJSVnk1TVdqMnB4TC1pS1FFd0hySE9VQ1c0VUR6VzBadWpGTnBQUFdSSE9HMnY4U2Zpc2tNTUlKODBGQVYxcmZHdGtPSWhwRGNfbzRHNHVhRVB3ZkRGdVotaVNPYXc?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Prove you built it",
+        "hook_type": "news_flash",
+        "script": "Your project works on your machine. Great. The interviewer still thinks you cheated your ass off. Top four ways to prove you built it. Number four: the problem. One sentence. Who hurt, and why. 'I made a MERN app' is not a problem, it's bullshit. Number three: trade-offs. Why Postgres, not Mongo? 'ChatGPT said so' is a damn career funeral. Number two: one bug you fixed. Name it, find it, fix it. Nobody invents that pain, hell, it's hard to fake. And number one: what you'd change. Admit the hack. Honest regret beats a perfect lie. Some interviewers now pause after AI-generated code and ask what it does. Practise out loud, or freeze like a crashed laptop and get fucking rejected. Follow Neural Pulse, before a chatbot gets your job and your crap projects.",
+        "card": {
+          "top": "TOP 4 WAYS",
+          "mid": "TO PROVE YOU ACTUALLY",
+          "big": "BUILT IT"
+        },
+        "beats": [
+          {
+            "start": "Your project works",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a cramped interview room, laptop showing a green 'works' screen, a suspicious interviewer squinting at him with a magnifying glass, comedic style"
+          },
+          {
+            "start": "Number four: the problem",
+            "label": "#4",
+            "image_prompt": "Cartoon student holding a giant vague cloud labelled with random tech gear icons while a recruiter looks confused, a tiny sad person with a problem bubble below, funny style"
+          },
+          {
+            "start": "Number three: trade-offs",
+            "label": "#3",
+            "image_prompt": "Cartoon weighing scale with a database cylinder on each side, a nervous student sweating while a robot whispers answers into his ear, comedic style"
+          },
+          {
+            "start": "Number two: one",
+            "label": "#2",
+            "image_prompt": "Cartoon exhausted developer at 3 AM chasing a giant glowing bug with a flyswatter, coffee cups everywhere, funny style"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon developer confessing at a booth to a calm interviewer, holding a duct-taped messy code scroll, interviewer nodding approvingly, comedic style"
+          },
+          {
+            "start": "Some interviewers now",
+            "label": "",
+            "image_prompt": "Cartoon interviewer pressing a big pause button on a screen full of generated code, candidate frozen like a crashed laptop with a spinning wheel above his head, funny style"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon smug chatbot robot sitting at the engineer's desk wearing his ID badge, the engineer holding a box of belongings in the doorway, comedic style"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "bullshit",
+          "damn",
+          "hell",
+          "fucking",
+          "crap",
+          "cheated"
+        ],
+        "hot_words": [
+          "problem",
+          "trade-offs",
+          "bug",
+          "change",
+          "out loud",
+          "AI-generated",
+          "built"
+        ],
+        "description": "Interviewers increasingly probe whether you understand your project, not just whether it runs. Use a simple four-part structure: the problem, design choices and trade-offs, one bug you fixed, and what you'd change. Practise it out loud before your next interview.",
+        "hashtags": [
+          "#shorts",
+          "#interviewtips",
+          "#coding",
+          "#freshers",
+          "#softwareengineer",
+          "#placements"
+        ],
+        "caption": "Works on your machine isn't enough. Problem, trade-offs, one bug, what you'd change. Practise it out loud. #interviewtips #freshers #coding #placements",
+        "sources": [
+          {
+            "title": "Tips for Using AI Tools in Technical Interviews: Today's interviews are about critical thinking, not completion (WashU McKelvey)",
+            "url": "https://mckelveyconnect.washu.edu/blog/2026/05/13/tips-for-using-ai-tools-in-technical-interviews-todays-interviews-are-about-critical-thinking-not-completion/"
+          },
+          {
+            "title": "Meta now lets you use AI in coding interviews (DEV Community)",
+            "url": "https://dev.to/klement_gunndu/meta-now-lets-you-use-ai-in-coding-interviews-most-candidates-use-it-wrong-5156"
+          },
+          {
+            "title": "How to explain project in interview as a fresher? (TalentSprint)",
+            "url": "https://talentsprint.com/blog/how-to-explain-project-in-interview-fresher"
+          },
+          {
+            "title": "How to Explain a Project in an Interview (PlacementPreparation)",
+            "url": "https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/"
+          }
+        ],
+        "fact_check": [
+          "Interviewers pause after AI-generated code and ask what it does (one guide cites Canva; script says only 'some interviewers', a practitioner report not a study) -> dev.to Meta/AI interview article",
+          "Interviewers probe your own project understanding, design choices and what you'd change -> TalentSprint and PlacementPreparation guides",
+          "The four-part structure (problem, trade-offs, one bug, what you'd change) is the channel's recommended framework, not a sourced standard; the bug advice is not from a source",
+          "The provided Google News lead could not be opened, so it was not used"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 356,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
