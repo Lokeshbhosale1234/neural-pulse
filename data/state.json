@@ -4443,7 +4443,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 110,
-        "updated_at": "2026-12-18T03:32:23+00:00",
+        "updated_at": "2026-12-18T09:55:00+00:00",
         "yt_views": 48,
         "yt_likes": 0,
         "yt_comments": 0
@@ -4766,6 +4766,18 @@
           "ig_shares": 0,
           "ig_reach": 110,
           "updated_at": "2026-12-18T03:32:23+00:00",
+          "yt_views": 48,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 122,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 110,
+          "updated_at": "2026-12-18T09:55:00+00:00",
           "yt_views": 48,
           "yt_likes": 0,
           "yt_comments": 0
@@ -5479,7 +5491,7 @@
         "ig_saves": 0,
         "ig_shares": 1,
         "ig_reach": 89,
-        "updated_at": "2026-12-18T03:32:25+00:00",
+        "updated_at": "2026-12-18T09:55:02+00:00",
         "yt_views": 24,
         "yt_likes": 0,
         "yt_comments": 0
@@ -5802,6 +5814,18 @@
           "ig_shares": 1,
           "ig_reach": 89,
           "updated_at": "2026-12-18T03:32:25+00:00",
+          "yt_views": 24,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 107,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 1,
+          "ig_reach": 89,
+          "updated_at": "2026-12-18T09:55:02+00:00",
           "yt_views": 24,
           "yt_likes": 0,
           "yt_comments": 0
@@ -7714,7 +7738,7 @@
         "ig_saves": 10,
         "ig_shares": 16,
         "ig_reach": 1196,
-        "updated_at": "2026-12-18T03:32:29+00:00"
+        "updated_at": "2026-12-18T09:55:03+00:00"
       },
       "metrics_history": [
         {
@@ -8016,6 +8040,18 @@
           "ig_shares": 16,
           "ig_reach": 1196,
           "updated_at": "2026-12-18T03:32:29+00:00"
+        },
+        {
+          "yt_views": 174,
+          "yt_likes": 1,
+          "yt_comments": 0,
+          "ig_views": 1372,
+          "ig_likes": 15,
+          "ig_comments": 0,
+          "ig_saves": 10,
+          "ig_shares": 16,
+          "ig_reach": 1196,
+          "updated_at": "2026-12-18T09:55:03+00:00"
         }
       ],
       "score": 0.935,
@@ -8886,7 +8922,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 102,
-        "updated_at": "2026-12-18T03:32:30+00:00"
+        "updated_at": "2026-12-18T09:55:05+00:00"
       },
       "metrics_history": [
         {
@@ -9188,6 +9224,18 @@
           "ig_shares": 0,
           "ig_reach": 102,
           "updated_at": "2026-12-18T03:32:30+00:00"
+        },
+        {
+          "yt_views": 20,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 114,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 102,
+          "updated_at": "2026-12-18T09:55:05+00:00"
         }
       ],
       "score": 0.475,
@@ -10646,7 +10694,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 76,
-        "updated_at": "2026-12-18T03:32:32+00:00"
+        "updated_at": "2026-12-18T09:55:06+00:00"
       },
       "metrics_history": [
         {
@@ -10924,6 +10972,18 @@
           "ig_shares": 0,
           "ig_reach": 76,
           "updated_at": "2026-12-18T03:32:32+00:00"
+        },
+        {
+          "yt_views": 29,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 88,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 76,
+          "updated_at": "2026-12-18T09:55:06+00:00"
         }
       ],
       "score": 0.384,
@@ -11594,7 +11654,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 94,
-        "updated_at": "2026-12-18T03:32:35+00:00"
+        "updated_at": "2026-12-18T09:55:08+00:00"
       },
       "metrics_history": [
         {
@@ -11872,6 +11932,18 @@
           "ig_shares": 0,
           "ig_reach": 94,
           "updated_at": "2026-12-18T03:32:35+00:00"
+        },
+        {
+          "yt_views": 148,
+          "yt_likes": 1,
+          "yt_comments": 0,
+          "ig_views": 106,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 94,
+          "updated_at": "2026-12-18T09:55:08+00:00"
         }
       ],
       "score": 0.571,
@@ -12813,7 +12885,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 106,
-        "updated_at": "2026-12-18T03:32:38+00:00"
+        "updated_at": "2026-12-18T09:55:09+00:00"
       },
       "metrics_history": [
         {
@@ -13067,6 +13139,18 @@
           "ig_shares": 0,
           "ig_reach": 106,
           "updated_at": "2026-12-18T03:32:38+00:00"
+        },
+        {
+          "yt_views": 11,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 119,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 106,
+          "updated_at": "2026-12-18T09:55:09+00:00"
         }
       ],
       "score": 0.518,
@@ -13804,7 +13888,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 99,
-        "updated_at": "2026-12-18T03:32:40+00:00"
+        "updated_at": "2026-12-18T09:55:10+00:00"
       },
       "metrics_history": [
         {
@@ -14070,6 +14154,18 @@
           "ig_shares": 0,
           "ig_reach": 99,
           "updated_at": "2026-12-18T03:32:40+00:00"
+        },
+        {
+          "yt_views": 254,
+          "yt_likes": 3,
+          "yt_comments": 0,
+          "ig_views": 114,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 99,
+          "updated_at": "2026-12-18T09:55:10+00:00"
         }
       ],
       "score": 0.704,
@@ -14778,7 +14874,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 107,
-        "updated_at": "2026-12-18T03:32:41+00:00"
+        "updated_at": "2026-12-18T09:55:11+00:00"
       },
       "metrics_history": [
         {
@@ -14978,6 +15074,15 @@
           "ig_shares": 0,
           "ig_reach": 107,
           "updated_at": "2026-12-18T03:32:41+00:00"
+        },
+        {
+          "ig_views": 125,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 107,
+          "updated_at": "2026-12-18T09:55:11+00:00"
         }
       ],
       "score": 0.397,
@@ -15787,7 +15892,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 21,
-        "updated_at": "2026-12-18T03:32:41+00:00"
+        "updated_at": "2026-12-18T09:55:12+00:00"
       },
       "metrics_history": [
         {
@@ -15969,6 +16074,15 @@
           "ig_shares": 0,
           "ig_reach": 21,
           "updated_at": "2026-12-18T03:32:41+00:00"
+        },
+        {
+          "ig_views": 23,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 21,
+          "updated_at": "2026-12-18T09:55:12+00:00"
         }
       ],
       "score": 0.188,
@@ -16676,7 +16790,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 50,
-        "updated_at": "2026-12-18T03:32:43+00:00"
+        "updated_at": "2026-12-18T09:55:13+00:00"
       },
       "metrics_history": [
         {
@@ -16918,6 +17032,18 @@
           "ig_shares": 0,
           "ig_reach": 50,
           "updated_at": "2026-12-18T03:32:43+00:00"
+        },
+        {
+          "yt_views": 119,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 58,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 50,
+          "updated_at": "2026-12-18T09:55:13+00:00"
         }
       ],
       "score": 0.491,
@@ -17850,7 +17976,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 25,
-        "updated_at": "2026-12-18T03:32:45+00:00"
+        "updated_at": "2026-12-18T09:55:15+00:00"
       },
       "metrics_history": [
         {
@@ -18080,6 +18206,18 @@
           "ig_shares": 0,
           "ig_reach": 25,
           "updated_at": "2026-12-18T03:32:45+00:00"
+        },
+        {
+          "yt_views": 10,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 26,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 25,
+          "updated_at": "2026-12-18T09:55:15+00:00"
         }
       ],
       "score": 0.228,
@@ -18786,7 +18924,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 105,
-        "updated_at": "2026-12-18T03:32:46+00:00"
+        "updated_at": "2026-12-18T09:55:15+00:00"
       },
       "metrics_history": [
         {
@@ -18950,6 +19088,15 @@
           "ig_shares": 0,
           "ig_reach": 105,
           "updated_at": "2026-12-18T03:32:46+00:00"
+        },
+        {
+          "ig_views": 122,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 105,
+          "updated_at": "2026-12-18T09:55:15+00:00"
         }
       ],
       "score": 0.428,
@@ -19679,7 +19826,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 16,
-        "updated_at": "2026-12-18T03:32:48+00:00",
+        "updated_at": "2026-12-18T09:55:17+00:00",
         "yt_views": 30,
         "yt_likes": 0,
         "yt_comments": 0
@@ -19891,6 +20038,18 @@
           "ig_shares": 0,
           "ig_reach": 16,
           "updated_at": "2026-12-18T03:32:48+00:00",
+          "yt_views": 30,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 18,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 16,
+          "updated_at": "2026-12-18T09:55:17+00:00",
           "yt_views": 30,
           "yt_likes": 0,
           "yt_comments": 0
@@ -20774,7 +20933,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 61,
-        "updated_at": "2026-12-18T03:32:49+00:00",
+        "updated_at": "2026-12-18T09:55:19+00:00",
         "yt_views": 88,
         "yt_likes": 0,
         "yt_comments": 0
@@ -20986,6 +21145,18 @@
           "ig_shares": 0,
           "ig_reach": 61,
           "updated_at": "2026-12-18T03:32:49+00:00",
+          "yt_views": 88,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 66,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 61,
+          "updated_at": "2026-12-18T09:55:19+00:00",
           "yt_views": 88,
           "yt_likes": 0,
           "yt_comments": 0
@@ -21689,7 +21860,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 15,
-        "updated_at": "2026-12-18T03:32:51+00:00"
+        "updated_at": "2026-12-18T09:55:20+00:00"
       },
       "metrics_history": [
         {
@@ -21883,6 +22054,18 @@
           "ig_shares": 0,
           "ig_reach": 15,
           "updated_at": "2026-12-18T03:32:51+00:00"
+        },
+        {
+          "yt_views": 196,
+          "yt_likes": 1,
+          "yt_comments": 0,
+          "ig_views": 19,
+          "ig_likes": 0,
+          "ig_comments": 1,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 15,
+          "updated_at": "2026-12-18T09:55:20+00:00"
         }
       ],
       "score": 0.556,
@@ -22602,7 +22785,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 83,
-        "updated_at": "2026-12-18T03:32:52+00:00"
+        "updated_at": "2026-12-18T09:55:21+00:00"
       },
       "metrics_history": [
         {
@@ -22748,6 +22931,15 @@
           "ig_shares": 0,
           "ig_reach": 83,
           "updated_at": "2026-12-18T03:32:52+00:00"
+        },
+        {
+          "ig_views": 88,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 83,
+          "updated_at": "2026-12-18T09:55:21+00:00"
         }
       ],
       "score": 0.582,
@@ -23403,7 +23595,7 @@
       "instagram_id": "17922568800521530",
       "published_at": "2026-12-10T13:16:47+00:00",
       "metrics": {
-        "yt_views": 70,
+        "yt_views": 71,
         "yt_likes": 0,
         "yt_comments": 0,
         "ig_views": 66,
@@ -23412,7 +23604,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 58,
-        "updated_at": "2026-12-18T03:32:54+00:00"
+        "updated_at": "2026-12-18T09:55:22+00:00"
       },
       "metrics_history": [
         {
@@ -23606,6 +23798,18 @@
           "ig_shares": 0,
           "ig_reach": 58,
           "updated_at": "2026-12-18T03:32:54+00:00"
+        },
+        {
+          "yt_views": 71,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 66,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 58,
+          "updated_at": "2026-12-18T09:55:22+00:00"
         }
       ],
       "score": 0.431,
@@ -24273,7 +24477,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 92,
-        "updated_at": "2026-12-18T03:32:55+00:00"
+        "updated_at": "2026-12-18T09:55:23+00:00"
       },
       "metrics_history": [
         {
@@ -24401,6 +24605,15 @@
           "ig_shares": 0,
           "ig_reach": 92,
           "updated_at": "2026-12-18T03:32:55+00:00"
+        },
+        {
+          "ig_views": 96,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 92,
+          "updated_at": "2026-12-18T09:55:23+00:00"
         }
       ],
       "score": 0.45,
@@ -25916,8 +26129,8 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 88,
-        "updated_at": "2026-12-18T03:32:56+00:00",
-        "yt_views": 110,
+        "updated_at": "2026-12-18T09:55:25+00:00",
+        "yt_views": 113,
         "yt_likes": 2,
         "yt_comments": 0
       },
@@ -26057,6 +26270,18 @@
           "ig_reach": 88,
           "updated_at": "2026-12-18T03:32:56+00:00",
           "yt_views": 110,
+          "yt_likes": 2,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 92,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 88,
+          "updated_at": "2026-12-18T09:55:25+00:00",
+          "yt_views": 113,
           "yt_likes": 2,
           "yt_comments": 0
         }
@@ -27008,7 +27233,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 11,
-        "updated_at": "2026-12-18T03:32:59+00:00",
+        "updated_at": "2026-12-18T09:55:26+00:00",
         "yt_views": 12,
         "yt_likes": 0,
         "yt_comments": 0
@@ -27130,6 +27355,18 @@
           "ig_shares": 0,
           "ig_reach": 11,
           "updated_at": "2026-12-18T03:32:59+00:00",
+          "yt_views": 12,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 12,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 11,
+          "updated_at": "2026-12-18T09:55:26+00:00",
           "yt_views": 12,
           "yt_likes": 0,
           "yt_comments": 0
@@ -27949,7 +28186,7 @@
         "ig_saves": 1,
         "ig_shares": 0,
         "ig_reach": 56,
-        "updated_at": "2026-12-18T03:33:00+00:00"
+        "updated_at": "2026-12-18T09:55:27+00:00"
       },
       "metrics_history": [
         {
@@ -28059,6 +28296,15 @@
           "ig_shares": 0,
           "ig_reach": 56,
           "updated_at": "2026-12-18T03:33:00+00:00"
+        },
+        {
+          "ig_views": 67,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 1,
+          "ig_shares": 0,
+          "ig_reach": 56,
+          "updated_at": "2026-12-18T09:55:27+00:00"
         }
       ],
       "score": 0.547,
@@ -28942,7 +29188,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 89,
-        "updated_at": "2026-12-18T03:33:01+00:00"
+        "updated_at": "2026-12-18T09:55:28+00:00"
       },
       "metrics_history": [
         {
@@ -29052,6 +29298,15 @@
           "ig_shares": 0,
           "ig_reach": 89,
           "updated_at": "2026-12-18T03:33:01+00:00"
+        },
+        {
+          "ig_views": 90,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 89,
+          "updated_at": "2026-12-18T09:55:28+00:00"
         }
       ],
       "score": 0.448,
@@ -29914,8 +30169,8 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 5,
-        "updated_at": "2026-12-18T03:33:02+00:00",
-        "yt_views": 699,
+        "updated_at": "2026-12-18T09:55:29+00:00",
+        "yt_views": 701,
         "yt_likes": 14,
         "yt_comments": 1
       },
@@ -30019,6 +30274,18 @@
           "ig_reach": 5,
           "updated_at": "2026-12-18T03:33:02+00:00",
           "yt_views": 699,
+          "yt_likes": 14,
+          "yt_comments": 1
+        },
+        {
+          "ig_views": 9,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 5,
+          "updated_at": "2026-12-18T09:55:29+00:00",
+          "yt_views": 701,
           "yt_likes": 14,
           "yt_comments": 1
         }
@@ -30880,7 +31147,7 @@
       "instagram_id": "17890114719504866",
       "published_at": "2026-12-13T07:08:21+00:00",
       "metrics": {
-        "updated_at": "2026-12-18T03:33:03+00:00",
+        "updated_at": "2026-12-18T09:55:30+00:00",
         "ig_views": 110,
         "ig_likes": 0,
         "ig_comments": 0,
@@ -30960,6 +31227,15 @@
         },
         {
           "updated_at": "2026-12-18T03:33:03+00:00",
+          "ig_views": 110,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 1,
+          "ig_shares": 0,
+          "ig_reach": 103
+        },
+        {
+          "updated_at": "2026-12-18T09:55:30+00:00",
           "ig_views": 110,
           "ig_likes": 0,
           "ig_comments": 0,
@@ -31864,7 +32140,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 7,
-        "updated_at": "2026-12-18T03:33:05+00:00",
+        "updated_at": "2026-12-18T09:55:31+00:00",
         "yt_views": 43,
         "yt_likes": 0,
         "yt_comments": 0
@@ -31968,6 +32244,18 @@
           "ig_shares": 0,
           "ig_reach": 7,
           "updated_at": "2026-12-18T03:33:05+00:00",
+          "yt_views": 43,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 7,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 7,
+          "updated_at": "2026-12-18T09:55:31+00:00",
           "yt_views": 43,
           "yt_likes": 0,
           "yt_comments": 0
@@ -32620,7 +32908,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 11,
-        "updated_at": "2026-12-18T03:33:07+00:00",
+        "updated_at": "2026-12-18T09:55:32+00:00",
         "yt_views": 9,
         "yt_likes": 0,
         "yt_comments": 0
@@ -32706,6 +32994,18 @@
           "ig_shares": 0,
           "ig_reach": 11,
           "updated_at": "2026-12-18T03:33:07+00:00",
+          "yt_views": 9,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 12,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 11,
+          "updated_at": "2026-12-18T09:55:32+00:00",
           "yt_views": 9,
           "yt_likes": 0,
           "yt_comments": 0
@@ -33515,10 +33815,10 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 7,
-        "updated_at": "2026-12-18T03:33:09+00:00",
+        "updated_at": "2026-12-18T09:55:34+00:00",
         "yt_views": 311,
         "yt_likes": 0,
-        "yt_comments": 0
+        "yt_comments": 1
       },
       "metrics_history": [
         {
@@ -33604,6 +33904,18 @@
           "yt_views": 311,
           "yt_likes": 0,
           "yt_comments": 0
+        },
+        {
+          "ig_views": 8,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 7,
+          "updated_at": "2026-12-18T09:55:34+00:00",
+          "yt_views": 311,
+          "yt_likes": 0,
+          "yt_comments": 1
         }
       ],
       "score": 0.649,
@@ -34293,7 +34605,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 8,
-        "updated_at": "2026-12-18T03:33:10+00:00"
+        "updated_at": "2026-12-18T09:55:34+00:00"
       },
       "metrics_history": [
         {
@@ -34367,6 +34679,15 @@
           "ig_shares": 0,
           "ig_reach": 8,
           "updated_at": "2026-12-18T03:33:10+00:00"
+        },
+        {
+          "ig_views": 9,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 8,
+          "updated_at": "2026-12-18T09:55:34+00:00"
         }
       ],
       "score": 0.2,
@@ -35024,7 +35345,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 27,
-        "updated_at": "2026-12-18T03:33:10+00:00"
+        "updated_at": "2026-12-18T09:55:35+00:00"
       },
       "metrics_history": [
         {
@@ -35080,10 +35401,19 @@
           "ig_shares": 0,
           "ig_reach": 27,
           "updated_at": "2026-12-18T03:33:10+00:00"
+        },
+        {
+          "ig_views": 29,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 27,
+          "updated_at": "2026-12-18T09:55:35+00:00"
         }
       ],
-      "score": null,
-      "scored": false,
+      "score": 0.282,
+      "scored": true,
       "notes": [
         "YouTube: No connected YouTube account owns channel UCdPZSQKZPx4HjLdt9cTonFQ (checked ['ca_OjK0euyu1pvx', 'ca_ILigkfS_yDRR']). Refusing to upload so the video can't land on another channel."
       ],
@@ -35874,7 +36204,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 77,
-        "updated_at": "2026-12-18T03:33:12+00:00",
+        "updated_at": "2026-12-18T09:55:36+00:00",
         "yt_views": 15,
         "yt_likes": 0,
         "yt_comments": 0
@@ -35942,6 +36272,18 @@
           "ig_shares": 0,
           "ig_reach": 77,
           "updated_at": "2026-12-18T03:33:12+00:00",
+          "yt_views": 15,
+          "yt_likes": 0,
+          "yt_comments": 0
+        },
+        {
+          "ig_views": 82,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 77,
+          "updated_at": "2026-12-18T09:55:36+00:00",
           "yt_views": 15,
           "yt_likes": 0,
           "yt_comments": 0
@@ -36812,7 +37154,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 34,
-        "updated_at": "2026-12-18T03:33:13+00:00"
+        "updated_at": "2026-12-18T09:55:37+00:00"
       },
       "metrics_history": [
         {
@@ -36868,6 +37210,15 @@
           "ig_shares": 0,
           "ig_reach": 34,
           "updated_at": "2026-12-18T03:33:13+00:00"
+        },
+        {
+          "ig_views": 37,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 34,
+          "updated_at": "2026-12-18T09:55:37+00:00"
         }
       ],
       "score": null,
@@ -37639,7 +37990,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 9,
-        "updated_at": "2026-12-18T03:33:14+00:00"
+        "updated_at": "2026-12-18T09:55:38+00:00"
       },
       "metrics_history": [
         {
@@ -37668,6 +38019,15 @@
           "ig_shares": 0,
           "ig_reach": 9,
           "updated_at": "2026-12-18T03:33:14+00:00"
+        },
+        {
+          "ig_views": 9,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 9,
+          "updated_at": "2026-12-18T09:55:38+00:00"
         }
       ],
       "score": null,
@@ -38412,7 +38772,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 3,
-        "updated_at": "2026-12-18T03:33:17+00:00"
+        "updated_at": "2026-12-18T09:55:39+00:00"
       },
       "metrics_history": [
         {
@@ -38462,6 +38822,18 @@
           "ig_shares": 0,
           "ig_reach": 3,
           "updated_at": "2026-12-18T03:33:17+00:00"
+        },
+        {
+          "yt_views": 0,
+          "yt_likes": 0,
+          "yt_comments": 0,
+          "ig_views": 3,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 3,
+          "updated_at": "2026-12-18T09:55:39+00:00"
         }
       ],
       "score": null,
@@ -39164,7 +39536,7 @@
         "ig_saves": 1,
         "ig_shares": 0,
         "ig_reach": 41,
-        "updated_at": "2026-12-18T03:33:18+00:00"
+        "updated_at": "2026-12-18T09:55:40+00:00"
       },
       "metrics_history": [
         {
@@ -39202,6 +39574,15 @@
           "ig_shares": 0,
           "ig_reach": 41,
           "updated_at": "2026-12-18T03:33:18+00:00"
+        },
+        {
+          "ig_views": 48,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 1,
+          "ig_shares": 0,
+          "ig_reach": 41,
+          "updated_at": "2026-12-18T09:55:40+00:00"
         }
       ],
       "score": null,
@@ -40039,13 +40420,16 @@
       "instagram_id": "18391564354233272",
       "published_at": "2026-12-17T13:07:41+00:00",
       "metrics": {
-        "ig_views": 123,
+        "ig_views": 124,
         "ig_likes": 0,
         "ig_comments": 0,
         "ig_saves": 0,
         "ig_shares": 0,
-        "ig_reach": 109,
-        "updated_at": "2026-12-18T03:33:20+00:00"
+        "ig_reach": 110,
+        "updated_at": "2026-12-18T09:55:42+00:00",
+        "yt_views": 10,
+        "yt_likes": 0,
+        "yt_comments": 0
       },
       "metrics_history": [
         {
@@ -40056,6 +40440,18 @@
           "ig_shares": 0,
           "ig_reach": 109,
           "updated_at": "2026-12-18T03:33:20+00:00"
+        },
+        {
+          "ig_views": 124,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 110,
+          "updated_at": "2026-12-18T09:55:42+00:00",
+          "yt_views": 10,
+          "yt_likes": 0,
+          "yt_comments": 0
         }
       ],
       "score": null,
@@ -40843,13 +41239,16 @@
       "instagram_id": "18114734318307145",
       "published_at": "2026-12-17T15:37:46+00:00",
       "metrics": {
-        "ig_views": 35,
-        "ig_likes": 0,
+        "ig_views": 127,
+        "ig_likes": 1,
         "ig_comments": 0,
         "ig_saves": 0,
         "ig_shares": 0,
-        "ig_reach": 32,
-        "updated_at": "2026-12-18T03:33:22+00:00"
+        "ig_reach": 119,
+        "updated_at": "2026-12-18T09:55:43+00:00",
+        "yt_views": 12,
+        "yt_likes": 0,
+        "yt_comments": 0
       },
       "metrics_history": [
         {
@@ -40860,6 +41259,18 @@
           "ig_shares": 0,
           "ig_reach": 32,
           "updated_at": "2026-12-18T03:33:22+00:00"
+        },
+        {
+          "ig_views": 127,
+          "ig_likes": 1,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 119,
+          "updated_at": "2026-12-18T09:55:43+00:00",
+          "yt_views": 12,
+          "yt_likes": 0,
+          "yt_comments": 0
         }
       ],
       "score": null,
@@ -41561,7 +41972,7 @@
         "ig_saves": 0,
         "ig_shares": 0,
         "ig_reach": 104,
-        "updated_at": "2026-12-18T03:33:22+00:00"
+        "updated_at": "2026-12-18T09:55:44+00:00"
       },
       "metrics_history": [
         {
@@ -41581,6 +41992,15 @@
           "ig_shares": 0,
           "ig_reach": 104,
           "updated_at": "2026-12-18T03:33:22+00:00"
+        },
+        {
+          "ig_views": 119,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 104,
+          "updated_at": "2026-12-18T09:55:44+00:00"
         }
       ],
       "score": null,
@@ -42430,8 +42850,26 @@
       "youtube_id": null,
       "instagram_id": "18062709647803520",
       "published_at": "2026-12-18T07:31:28+00:00",
-      "metrics": {},
-      "metrics_history": [],
+      "metrics": {
+        "ig_views": 12,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_saves": 0,
+        "ig_shares": 0,
+        "ig_reach": 11,
+        "updated_at": "2026-12-18T09:55:45+00:00"
+      },
+      "metrics_history": [
+        {
+          "ig_views": 12,
+          "ig_likes": 0,
+          "ig_comments": 0,
+          "ig_saves": 0,
+          "ig_shares": 0,
+          "ig_reach": 11,
+          "updated_at": "2026-12-18T09:55:45+00:00"
+        }
+      ],
       "score": null,
       "scored": false,
       "notes": [
