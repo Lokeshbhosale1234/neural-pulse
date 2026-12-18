@@ -43939,6 +43939,134 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "4c07b09c",
+      "created_at": "2026-12-18T06:59:54+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why Bengaluru's AI workforce is 1.7x San Francisco's at one-sixth the cost: what it means for your career",
+        "category": "india_tech",
+        "angle": "A new report says Bengaluru has about 1.7 times San Francisco's AI workforce at roughly one-sixth the cost. That explains why global firms keep moving AI work to India, as in the IBM Costa Rica case. Students should build skills that make them the high-value hire in that talent pool: applied AI, system design and shipping real projects. Cost advantage alone won't protect a role.",
+        "why_now": "The Bengaluru report is trending in Indian business media today. It connects to the wave of GCC expansion and the global roles moving to India.",
+        "evergreen": false,
+        "search_queries": [
+          "Bengaluru AI workforce 1.7 times San Francisco one-sixth cost report",
+          "Bengaluru AI talent report San Francisco cost comparison 2026",
+          "India GCC AI talent cost advantage report December 2026"
+        ],
+        "source_titles": [
+          "Bengaluru's AI workforce 1.7 times San Francisco's at one-sixth the cost: Report - Mathrubhumi English",
+          "Global firms are expanding in India, so why are GCC jobs disappearing? - Business Today"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUJZN0dwbklGOFZfY0ZJMl9TQTh1MUhrYnQxdm1CMS1RbDFZYXZMQTdQb0NvRElRVmQ2b3pXcjFVb1dRcVVQX1I1d1RFR2VKSThaZE8tODAxbzBiNFVINFI5X1Q2eEd0Nk4yd016bDZFR0IzNkUybUEzR2dGak80MGZ3dUIxLWRFWEY4ZGdNOFdpbkxDYldEZE5uc3MyWW9YXzd6Y2ZCdDJXMEFyUnllQtIBtgFBVV95cUxOSy1oOFN5N1NBb0Q5MGtlMS1YME4yVTNyZHIwZ3YwSVdtZm9NdTJCVmpPRVRyNlcyWm1HT2pqNXZWUnkzVDFOZEljOEJWR2dXVW5DM3dtbWFWZHpMZzlTZEhoR3JzekZCNHR5Sk5sVGFScnNjQ2RDWkMzMmx3ZDNwSUwtZktpb01qTmV2LThUUjh4RkcwSFlPckJueUFoV0VLWFZkVXF1UmFCWFNRT3NnRTNvV1NiQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekhVdVBoRTI0UEN0MUZkNlcxbWVBWFhMOFdjMGx1TGJlczRZT0YtZ0N5S18waU9oWXphaG5ZdU5PTzhjM040MzUtLVpuSC1KVGdTTDg5cHo4SGllenRIWlh3SFUxSWV6UGxHSEs2Vm9KeFV4Q3dhZTBrWk9mSTc3M3ZhU2dxZTVuMzlfbFFDeWU4QUFnZFBpbVZiRF9uSHVrYmpUYTRvX29ITXgwQzFPeWlRMFpaSGZxR28tMW04amZvTWhyQ3BoZFNVOEl5UDN4YnZv0gHYAUFVX3lxTE5GRVZTRHppbWcteWRkdWRfdWgzamJZUUUzZWhLc1RpMGhKSFA2am9ka1p4b1hRUnZTVTJ0SGhhc2VfanptVmFFUzNzeW00b2VTeGdpRmxwZUluNGMwakVsLXk0X1RxTjBndnJYNWZTR3BxeThEbm1jc1doMzVRa3FkMW9ETktBQy1fek9HWDZFUnhkSlhleVRPSEZoUS1kRWZQTWMwVzhGc3JuaU9fM0FDQ2RpelF0OEd4dlIwWEtqLTQxNnhLSnZPUWsycjNyLTlBaTlIc3hzOA?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Cheap talent is coming",
+        "hook_type": "question",
+        "script": "A Bengaluru AI engineer costs one-sixth of a San Francisco one. Guess whose ass companies like more. Top three things. Number three: CBRE says Bengaluru has about one hundred seventy thousand AI professionals. The Bay Area has about ninety-seven thousand. That's one point seven times more people at roughly one-sixth the pay. Damn. Number two: IBM reportedly may move some Costa Rica work to India. IBM hasn't confirmed it, but companies chase cheap talent like me chasing free biryani. Hell. And number one: cheap won't save you. A to-do app resume is bullshit. Learn applied AI and system design, and ship real projects, not shit tutorials. Otherwise you're fucking replaceable. Follow Neural Pulse, before HR calls your salary a rounding error.",
+        "card": {
+          "top": "TOP 3 FACTS",
+          "mid": "BENGALURU AI TALENT IS",
+          "big": "1/6 THE COST"
+        },
+        "beats": [
+          {
+            "start": "A Bengaluru AI",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a desk, with a giant price tag on a Bengaluru skyline on one side and a huge gold price tag over a foggy bridge city on the other, a tiny sixth-sized tag on the Bengaluru side, funny corporate style"
+          },
+          {
+            "start": "Number three: CBRE says",
+            "label": "#3",
+            "image_prompt": "Cartoon crowd of laptop-toting developers filling a big Bengaluru tech park, dwarfing a small group of developers on a foggy bridge, comic exaggerated scale"
+          },
+          {
+            "start": "Number two: IBM reportedly",
+            "label": "#2",
+            "image_prompt": "Cartoon corporate manager pushing a rolling office chair with a laptop across a world map from a tropical country to India, sweating cartoon coworkers waving goodbye, no logos"
+          },
+          {
+            "start": "And number one: cheap",
+            "label": "#1",
+            "image_prompt": "Cartoon developer holding a glowing shipped project badge, standing out in a lineup of identical grey clones all holding to-do app signs, spotlight on the real one"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon HR person holding a tiny paycheck labeled with a rounding error magnifier, tired engineer shrugging next to them, office background"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Damn",
+          "Hell",
+          "bullshit",
+          "shit",
+          "fucking",
+          "one-sixth"
+        ],
+        "hot_words": [
+          "Bengaluru",
+          "one-sixth",
+          "CBRE",
+          "IBM",
+          "applied",
+          "system",
+          "design",
+          "projects"
+        ],
+        "description": "CBRE's Global Tech Talent Guidebook reportedly puts Bengaluru at about 170,100 AI professionals versus about 97,500 in the San Francisco Bay Area, at roughly one-sixth of the pay. Companies chase that, and IBM reportedly may move some Costa Rica work to India (unconfirmed). Here's how to be the high-value hire.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#Bengaluru",
+          "#careers",
+          "#developers",
+          "#India"
+        ],
+        "caption": "Cheap alone won't save your job. Build applied AI, system design and real projects. #AI #Bengaluru #careers #developers #India",
+        "sources": [
+          {
+            "title": "Swarajya: India leads with world's largest AI talent pool (CBRE figures)",
+            "url": "https://swarajyamag.com/news-brief/india-leads-us-and-china-with-worlds-largest-ai-talent-pool-of-729-lakh-professionals"
+          },
+          {
+            "title": "Business Standard: Bengaluru among top 12 global tech hubs (CBRE)",
+            "url": "https://www.business-standard.com/industry/news/bengaluru-tech-workforce-crosses-1-mn-ranks-among-top-12-global-hubs-cbre-125052700463_1.html"
+          },
+          {
+            "title": "IBM reportedly cuts 230 jobs, operations may shift to India",
+            "url": "https://www.sightsinplus.com/news/layoffs/ibm-reportedly-cuts-230-jobs-operations-may-shift-to-india/"
+          }
+        ],
+        "fact_check": [
+          "Bengaluru has about 170,100 AI professionals vs about 97,500 in the SF Bay Area (about 1.7x), with pay about one-sixth of SF's -> CBRE Global Tech Talent Guidebook 2025, as reported by Swarajya. The 1.7x and one-sixth figures appeared in only one outlet in my search, and I did not find the original CBRE report.",
+          "IBM reportedly may shift some Costa Rica work (WFM and Global Administration teams, about 230 jobs) to India; IBM has not confirmed -> sightsinplus.com, which rests on employee accounts. This is one outlet's report, so the script says 'reportedly'.",
+          "The two Google News lead links were not opened. The facts above come from the web searches."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 354,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
