@@ -43217,6 +43217,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "c63534e6",
+      "created_at": "2026-12-18T01:33:53+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'fresher' resumes with projects beat resumes with certificates: how to build a GitHub profile recruiters actually open",
+        "category": "coding_skills",
+        "angle": "Recruiters spend seconds on a GitHub profile. Pin 3 projects with a clear README, a live demo link, commit history and a short 'what I built and why' note. This shows real skill without needing a referral.",
+        "why_now": "Campus software roles are shrinking at NITs and IITs, and AI skills now appear in 1 of 4 job ads. Visible proof of work is the main way to stand out.",
+        "evergreen": true,
+        "search_queries": [
+          "what recruiters look for in GitHub profile freshers",
+          "GitHub profile README tips for developers hiring",
+          "portfolio projects vs certificates hiring India"
+        ],
+        "source_titles": [
+          "NIT Placements 2026-27: Software developer roles down about 50% at some campuses as data analyst hiring rises",
+          "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your resume dies in 7 seconds",
+        "hook_type": "contrarian",
+        "script": "A recruiter gives your resume about seven seconds. Your certificates won't save your ass. Here are four things your GitHub needs. Number four: pins. GitHub lets you pin up to six repos. Pin three good ones. Not twelve forks of someone else's crap. Number three: a README. Say what you built and why, in a few lines. Nobody's decoding your mystery folder, damn it. Number two: a live demo link. If a recruiter has to install your project, they'll close the tab. Bullshit effort gets bullshit callbacks. And number one: commit history. Real commits over weeks show you built it, not copied it in one night. Fake green squares? Reviewers notice. Then you're fucked. No referral needed, just proof. Follow Neural Pulse, before your fifth Udemy certificate gets you nothing.",
+        "card": {
+          "top": "TOP 4 THINGS",
+          "mid": "YOUR GITHUB NEEDS",
+          "big": "NOT CERTIFICATES"
+        },
+        "beats": [
+          {
+            "start": "A recruiter gives",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a cramped office staring at a giant stopwatch, a stack of certificates fluttering behind him, a bored recruiter silhouette with a coffee mug"
+          },
+          {
+            "start": "Number four: pins.",
+            "label": "#4",
+            "image_prompt": "Cartoon GitHub-style profile page as a corkboard with three shiny pushpins in glowing project cards, a messy pile of duplicate forked cards being swept into a bin"
+          },
+          {
+            "start": "Number three: a README.",
+            "label": "#3",
+            "image_prompt": "Cartoon confused recruiter lost in a maze of messy folders, holding a flashlight, while a neat glowing README scroll shows the way"
+          },
+          {
+            "start": "Number two: a live",
+            "label": "#2",
+            "image_prompt": "Cartoon recruiter slamming a laptop shut in front of a huge 'install this first' pile of cables and error pop-ups, next to a clean laptop showing a working website with a big play button"
+          },
+          {
+            "start": "And number one: commit",
+            "label": "#1",
+            "image_prompt": "Cartoon calendar wall with weeks of small green squares growing like a garden, a sweaty student hiding a single giant one-night green blob behind his back, a suspicious detective reviewer with a magnifying glass"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon Indian developer sadly holding a tall pile of certificates that turns into confetti, while a recruiter happily clicks a pinned project"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "crap",
+          "damn",
+          "Bullshit",
+          "fucked",
+          "seven",
+          "certificate"
+        ],
+        "hot_words": [
+          "seven",
+          "pins",
+          "three",
+          "README",
+          "live",
+          "demo",
+          "commit",
+          "history",
+          "referral",
+          "proof"
+        ],
+        "description": "Recruiters skim fast, so your GitHub has to work in seconds. Pin three projects, write a clear README with a what-I-built-and-why note, add a live demo, and show real commit history. Proof beats certificates, no referral needed.",
+        "hashtags": [
+          "#shorts",
+          "#github",
+          "#freshers",
+          "#coding",
+          "#placements",
+          "#india"
+        ],
+        "caption": "Certificates don't open doors, proof does. Pin 3 projects, README, live demo, real commits. #github #freshers #coding #placements #india",
+        "sources": [
+          {
+            "title": "TheLadders eye-tracking study (resume screening time, ~6s in 2012, ~7.4s in 2018)",
+            "url": "https://www.hrdive.com/news/eye-tracking-study-shows-recruiters-look-at-resumes-for-74-seconds/541582/"
+          },
+          {
+            "title": "GitHub Docs: Pinning items to your profile",
+            "url": "https://docs.github.com/en/enterprise-server@3.17/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+          },
+          {
+            "title": "GitHub Docs: Using your GitHub profile to enhance your resume",
+            "url": "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+          },
+          {
+            "title": "GitHub Profile for Freshers, How to Impress Recruiters",
+            "url": "https://jobrise.io/blog/github-profile-freshers"
+          },
+          {
+            "title": "What Hiring Managers Look for on GitHub",
+            "url": "https://underdog.io/blog/what-hiring-managers-look-for-on-github"
+          }
+        ],
+        "fact_check": [
+          "Recruiters spend about 7.4 seconds on an initial resume screen -> HR Dive / TheLadders 2018 eye-tracking study (small sample of 30 recruiters, vendor-run)",
+          "GitHub lets you pin up to six repositories and gists combined -> GitHub Docs, pinning items to your profile",
+          "Pinned repos, README and a live demo link are what screeners check for freshers -> Jobrise and Underdog guides (career blogs, indicative not hard research)",
+          "Experienced reviewers see through faked commits -> career guide sources (opinion-based advice, not a measured statistic)",
+          "Recommending three pinned projects is the channel's angle, not a GitHub rule; sources suggest roughly 2 to 5 polished repos"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 347,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
