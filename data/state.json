@@ -43359,6 +43359,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "00ddb86b",
+      "created_at": "2026-12-18T01:40:46+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "IBM cuts 230 jobs in Costa Rica in a 10-minute call, with roles moving to India: what it means for Indian engineers",
+        "category": "jobs_careers",
+        "angle": "The roles are moving to India, so this is hiring pressure that favours Indian talent with the right skills, not only layoff news. Check which skills IBM India and other GCCs are hiring for, and keep your resume and skills current for offshore-shifted roles.",
+        "why_now": "Multiple outlets (The Federal, India Today, NDTV, Jagran Josh) reported it in the last day or two. The reports say 230 employees were told on a 10-minute Teams call, and the work is shifting to India and AI.",
+        "evergreen": false,
+        "search_queries": [
+          "IBM Costa Rica 230 layoffs roles moving to India",
+          "IBM India hiring 2026 roles AI",
+          "IBM layoffs Costa Rica Teams call report"
+        ],
+        "source_titles": [
+          "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report - The Federal",
+          "IBM layoffs: Why the tech giant laid off 230 employees in 10 minutes - India Today",
+          "IBM lays off 230 employees in Costa Rica, informs staff through 10-minute Teams call - SME Futures"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREdTR2REMWVhY1FZNlJ5NEdORFpLUE9NS2R5eUNsN2hOUUhtTkkzS09fWThUX1BMdzlEdGJBZTVjeVpySkVKS0RyMzBQdkMyZGtkLVpGVTdNTUF4N2U1SWlWb090MVVZTVFOaU51VjV1cDg3c0VSNlhlbjRjSGpMVk81SUwzRldhMUVmRS1QLVNhNkFkUmtHRV9lbi1wU2s5Vk13VXE3SUU1UUxwanFZYmhKY1RXSWZmWHY0SVlxZVZiZmhtdjFDT2MxU3REQ2dF0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+          "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSmRDaHd1WjRpakFkeWtIeW1JNEdKRTE0RllIZmJ5M0x1b1NjMkxpQVVDanhaeHREd0Rxb0Y2cVNpdzFzR21TUFpPdC1PWW9wdmU4eUdhaEpucm1iS2NRS2JlVWlvY2lXUjAzQw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "IBM's layoff is your job",
+        "hook_type": "question",
+        "script": "Top three things IBM's Costa Rica layoffs are screaming at your ass. Number three: the cut. Local outlet Observador reports IBM dismissed two hundred thirty people from two units, after a mandatory Teams invite. Nothing says loyalty like a calendar link. Shitty way to end a career. Number two: the destination. Reports say the work is moving to India. So this isn't only layoff news. It's hiring pressure, and it's your damn turn. Number one: the skills. Some staff say AI cut their duties by up to forty percent. IBM India is listing AI and data roles in Bangalore. Your old resume is bullshit for that. Update it, or get fucked by the shortlist. Check what GCCs are hiring for, then fix your skills. Follow Neural Pulse, before HR invites you to a Teams call.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "IBM'S LAYOFFS TELL",
+          "big": "INDIAN DEVS"
+        },
+        "beats": [
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Tired cartoon Indian software engineer at a messy desk pointing angrily at the viewer, a giant glowing world map behind him with an arrow flying from Central America to India, cartoon style, no text"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon office workers staring in shock at laptops showing a video call invite, a tiny calendar icon wearing a suit and holding a pink slip, flat cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "Cartoon cargo plane carrying glowing office desks and laptops from a tropical country to a busy Indian tech city skyline, smiling engineers waving below, no text or logos"
+          },
+          {
+            "start": "Number one: the",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer holding a crumpled old resume on fire while a shiny new resume with AI robot and data charts floats beside him, office in Bangalore style, no text"
+          },
+          {
+            "start": "Check what GCCs",
+            "label": "",
+            "image_prompt": "Cartoon engineer with a laptop and magnifying glass scanning a wall of job listings in a modern glass office tower, determined face, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon engineer sweating at a laptop as a giant video call invite pops up with an HR cartoon silhouette, comic panic, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Shitty",
+          "damn",
+          "bullshit",
+          "fucked",
+          "forty",
+          "India"
+        ],
+        "hot_words": [
+          "IBM",
+          "India",
+          "two hundred thirty",
+          "Teams",
+          "AI",
+          "resume",
+          "GCCs",
+          "skills"
+        ],
+        "description": "Local reports say IBM dismissed about 230 people in Costa Rica, with the work reportedly moving to India. Here's why that matters for Indian students and early-career devs, and what to do about your skills and resume. IBM has not publicly confirmed these details.",
+        "hashtags": [
+          "#shorts",
+          "#IBM",
+          "#layoffs",
+          "#techjobs",
+          "#India",
+          "#developers"
+        ],
+        "caption": "IBM's Costa Rica layoffs reportedly mean work moving to India. Update your skills before the shortlist does it for you. #IBM #layoffs #techjobs #India #developers",
+        "sources": [
+          {
+            "title": "Observador.cr: IBM despide 230 personas de dos unidades de negocio en Costa Rica",
+            "url": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+          },
+          {
+            "title": "La Teja: IBM habría despedido a unos 200 empleados",
+            "url": "https://www.lateja.cr/nacional/ibm-habria-despedido-a-unos-200-empleados-en/SJ4SQXNEX5HIZEBILPJ7X4HARE/story/"
+          },
+          {
+            "title": "The Register: IBM US cuts may run deeper than feared, jobs heading to India",
+            "url": "https://www.theregister.com/2025/03/27/ibm_cuts_jobs_in_us/"
+          },
+          {
+            "title": "CareerIndia: IBM, IIT Bombay, IISc AI research roles",
+            "url": "https://www.careerindia.com/news/ibm-iit-bombay-iisc-ai-collaboration-2026-research-roles-internships-011-66487.html"
+          }
+        ],
+        "fact_check": [
+          "IBM dismissed 230 people from two business units in Costa Rica -> Observador.cr (based on affected employees, not an IBM statement)",
+          "Staff got an invite to a mandatory Teams meeting before the cuts -> Observador.cr",
+          "Work reportedly moving to India -> La Teja and Observador.cr reporting; IBM has not confirmed it",
+          "Some affected staff said duties were cut by up to 40% because of AI -> Observador.cr",
+          "IBM lists AI and data roles in Bangalore -> job listings and aggregators (The Muse, careerindia); confirm on IBM's careers page",
+          "NOT VERIFIED and left out: the claim that the call lasted 10 minutes"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 349,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
