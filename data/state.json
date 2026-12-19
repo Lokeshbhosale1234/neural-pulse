@@ -46684,7 +46684,7 @@
     {
       "id": "4afb6e73",
       "created_at": "2026-12-19T01:37:30+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why LLM context windows and tokens cost money: how to cut your AI API bill as a student",
         "category": "coding_skills",
@@ -46814,7 +46814,7 @@
         "category": "coding_skills"
       },
       "telegram_message_id": 375,
-      "publish_after": null,
+      "publish_after": "2026-12-23T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
