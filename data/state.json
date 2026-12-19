@@ -47397,6 +47397,154 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "89438afe",
+      "created_at": "2026-12-19T06:54:26+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Anthropic's Rattle language is built to verify AI code, but Hacker News found 3 bugs in its 'verified' parser: what formal verification really means",
+        "category": "coding_skills",
+        "angle": "Explain in simple terms what 'formally verified' code means (proving code matches a spec, not that it is bug-free), why a verified parser can still have bugs when the spec or the unverified parts are wrong, and why learning to test and review AI-written code matters more than trusting any label. Give students a starting point: try Dafny or Lean for a small project.",
+        "why_now": "Anthropic launched Rattle this week and a 412-point Hacker News thread on three bugs in its parser is trending. Indian dev outlets are covering the launch, so students are likely to hear about it.",
+        "evergreen": false,
+        "search_queries": [
+          "Anthropic Rattle programming language verified x86",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "Rattle vs Rust formal verification Dafny Lean"
+        ],
+        "source_titles": [
+          "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code - Analytics India Magazine",
+          "Three bugs in Anthropic's verified Rattle parser (412 pts)",
+          "Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes - HackerNoon",
+          "Formal software verification, Verus, Dafny, Lean, F* and Rocq compared - Pasquale Pillitteri"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1FlMHNUVTMxVm1PMERtZW93MFNXbTNrQUtycWk3ZDZGdDJDNEcxRU1GaUdoZEZ3cFdHcXlmVkFyMkFPWW9fZzExNWFxdFg5Y29zcm5MYmZfTE16NURmNzlhaXNfY2hYU2h2ejhKYUhrWnFlMjBOT2JwSGp0eFRIb1VGNElwc1F5bjJWUVpsX3JqTE90Tm94QlV1SEgwNVM0blhBcWhSYjJoamE3RWZOS2llRXJYc0dYSWc?oc=5",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM01iOEpDU3p5RWY0NngyUEhrVl9YTW9TbEVYaEJXazQ2RHJaMWE3X19nWVNQWUt6VUZvMHVyOWNUWF9lUzNJMUlmWXZ3MXBNMkJRTjVXdGdwZDBHRzlGMGhiLU1VcU10NXk0WUZVMWw3RzRNdVdrZnhYNGNQLW5XMG9tSnFHeW1yUkZmdWxaZUY1UWZyME5COHZoempYbVJPOENham93ZHkzb3JmdjhjZE5UdlNLZw?oc=5",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnpHcmxqdUhzMnhISk5GZDluZy1zOWV5cF9vU0hfeGRPWEQydjZGRzlBTE5BN3p0dDhXUktQYVRVTno3VDN6a0hpOV9hclpVOS1oY0pjeFBKOFJGNlZNNVNMeEdWQXUydU1KeV9JZDRIejVrVDdjMU1nVGxqbHBhRno2NzFxaDZqZzBXclc0MHg?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Verified code can still have bugs",
+        "hook_type": "mistake",
+        "script": "Your code is formally verified? Congrats. It can still be total bullshit. Anthropic just released Rattle, a research language built to prove AI-written code correct. Right after launch, a researcher found three bugs in its verified parser. Verified doesn't mean bug-free. It means the code matches a spec. And a spec is just something a tired human wrote. Here, the parser matched its spec perfectly. But the spec said something slightly different from what the authors meant. Perfect proof, fucked spec. Also, the front end is trusted, not proved. Damn, big asterisk. No label saves your ass. Learn to test and review AI code, or debug at three AM, pissed as hell. Start small: try Dafny or Lean. Prove something tiny, then break it. Follow Neural Pulse, before your AI proves two plus two is fish.",
+        "card": {
+          "top": "VERIFIED CODE",
+          "mid": "STILL HAD",
+          "big": "THREE BUGS"
+        },
+        "beats": [
+          {
+            "start": "Your code is",
+            "label": "",
+            "image_prompt": "A tired cartoon Indian software engineer at a messy desk holding a shiny gold 'verified' badge ribbon while a laptop behind him leaks cartoon bugs and smoke, dramatic office lighting"
+          },
+          {
+            "start": "Anthropic just released",
+            "label": "",
+            "image_prompt": "Cartoon robot hands presenting a glowing new programming language scroll on a stage, crowd of skeptical cartoon developers with raised eyebrows holding magnifying glasses"
+          },
+          {
+            "start": "Verified doesn't mean",
+            "label": "",
+            "image_prompt": "Cartoon checklist document labelled with squiggles being stamped 'approved' by a giant rubber stamp, while a tiny bug walks out of the paper holding a suitcase"
+          },
+          {
+            "start": "Here, the parser",
+            "label": "",
+            "image_prompt": "Cartoon blueprint with a crooked line drawn wrongly, a perfect robot building exactly the crooked design, a confused architect facepalming"
+          },
+          {
+            "start": "Also, the front",
+            "label": "",
+            "image_prompt": "Cartoon bridge of solid steel with one missing plank in the middle labeled with a giant asterisk shape, tiny developer peeking over the gap sweating"
+          },
+          {
+            "start": "No label saves",
+            "label": "",
+            "image_prompt": "Cartoon student with laptop testing code, fixing bugs with a giant magnifying glass and a coffee cup at night, determined and sleepy, Dafny-style puzzle pieces floating"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon sarcastic Indian engineer pointing at the viewer, behind him a chalkboard where a robot has written an equation that equals a fish"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "three",
+          "fucked",
+          "Damn",
+          "ass",
+          "pissed",
+          "hell",
+          "asterisk"
+        ],
+        "hot_words": [
+          "verified",
+          "spec",
+          "bugs",
+          "Rattle",
+          "Dafny",
+          "Lean",
+          "test",
+          "trusted"
+        ],
+        "description": "Anthropic's new Rattle language is built to prove AI-written code correct, yet a researcher found three bugs in its verified parser. Here's what formal verification really means (code matches a spec, not bug-free), and why testing and reviewing AI code matters more than any label. Want to learn it? Try Dafny or Lean.",
+        "hashtags": [
+          "#shorts",
+          "#programming",
+          "#AI",
+          "#coding",
+          "#Anthropic",
+          "#developers"
+        ],
+        "caption": "Verified doesn't mean bug-free. Learn to test AI code, and try Dafny or Lean. #shorts #coding #AI #Anthropic #developers",
+        "sources": [
+          {
+            "title": "Three bugs found in Anthropic's verified Rattle parser",
+            "url": "https://hyper.ai/en/stories/96e52740c4eada10714a025ed982ea7b"
+          },
+          {
+            "title": "Anthropic Rattle: Don't Read the Code, Prove It",
+            "url": "https://vanja.io/anthropic-rattle/"
+          },
+          {
+            "title": "Researcher reports three bugs in Anthropic's formally verified Rattle parser",
+            "url": "https://thefactum.ai/articles/361de7ce-07ef-48a0-a2b2-954993ddf6bb"
+          },
+          {
+            "title": "Anthropic Releases Rattle, Verified Rust-Like Systems Language",
+            "url": "https://aiweekly.co/alerts/anthropic-opens-rattle-a-rust-like-dependently-typed-language-with-verified-x86"
+          }
+        ],
+        "fact_check": [
+          "Rattle is an Anthropic research-preview language built for proving AI-written code correct -> aiweekly.co, vanja.io",
+          "A researcher found three bugs in Rattle's verified parser shortly after release -> hyper.ai, thefactum.ai, vanja.io",
+          "The parser matches its spec exactly, but the spec says something slightly different from what the authors probably meant -> vanja.io",
+          "The front end that turns Rattle source into the intermediate language is trusted, not proved -> vanja.io",
+          "Caveat: the bug-finder is described as a researcher in the sources. I could not confirm the Hacker News origin, so the script does not claim it."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 382,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
