@@ -46545,6 +46545,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "d9660798",
+      "created_at": "2026-12-19T01:32:03+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Google's Gemini Helium: 2x faster coding at $1.50/$7.50 per million tokens. How devs can use cheap, fast models",
+        "category": "ai_tools",
+        "angle": "Cheaper, faster models change what students can build for free or low cost. Use a fast low-cost model for high-volume tasks like tests, refactors and agents, and keep a pricier model for hard reasoning. Add one small project built on it to your portfolio.",
+        "why_now": "Google launched Gemini Helium today. It was the top Hacker News story at 610 points and was covered by CNBC, VentureBeat and The Economic Times, amid a pricing war with OpenAI and Anthropic.",
+        "evergreen": false,
+        "search_queries": [
+          "Gemini Helium launch pricing $1.50 $7.50 per million tokens",
+          "Gemini Helium 251 tokens per second 40% fewer tokens coding benchmark",
+          "Gemini Helium availability free tier India developers"
+        ],
+        "source_titles": [
+          "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second - VentureBeat",
+          "Google Gemini Helium launched: New AI model promises 2x faster coding, 40% fewer tokens - The Economic Times",
+          "Gemini Helium (610 pts)"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5",
+          "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUVmcUhJVmxPbkV3ZS1hb2drSk5uR3dCcnBFUnZDREpjd0E2aTF3VHdDSFJNTjlSeDhjWVFaZXFjQUU1UjNYT2o4dW4tUXJnRUNaRG82M3AtakxHdHMxR1RxQlZ2ZlNZRkszaF91dDE0SDNLZnhxWFZnQ1YyMmFjSDBCcl9BNjRjMDd6Um9EcHc4QmluOXE3TXRILUlQWXBrVXVqTHdaeGd3SEtlcU05UW96UlVNR1FEZU5ycjdldXhKNkVXQmpicEdQclpmdnB5Q1VCOTdPUGRIVzdBa2M2aTdFMlZEMlMtVTFv0gHwAUFVX3lxTE5KNVIzR29wY1JGSHZYRl95bzdzODBjTm9XMFFZdzdMbnhPRHUyZmM2OGFtZktraEw4dDFWSF9IRjI0dzFBTm5vc0E3WTRBY1FLMDdqVlk4QTVMUm1mV3pseVFHdVc5eDFIQndLcEFuUjgtQWRSd2NCWVB6MlRSZENDUktXbGlBYmIwa0M0aEVQNGhxX3NEWkhtMXdlT052eXZrMm5HUXdrMi1ucTlWR1l3c3JoUDRiN0cxYmVPVHNXbWdjc0RUV2dDSW01Z2g3bGVPSFFsNUFVREltZDl1WVVwaXZneUg3eThiUUN5VlZGeQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Cheap AI just got fast",
+        "hook_type": "shock_stat",
+        "script": "Your test suite is still handwritten, like some damn caveman. Top three reasons Google's new Gemini Helium matters. Number three: speed. Google says coding turns run up to two times faster at top thinking, with over forty percent fewer output tokens. Faster than your sprint planning, which is pure crap. Number two: price. One dollar fifty in, seven dollars fifty out, per million tokens. Use it for tests, refactors and agents. Keep the pricey model for hard reasoning, ass. And number one: build something. One tiny test-writing agent, on your portfolio. That beats another bullshit certificate. Follow Neural Pulse, before your boss replaces you with a fucking cheap model.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "GEMINI HELIUM IS",
+          "big": "CHEAP + FAST"
+        },
+        "beats": [
+          {
+            "start": "Your test suite",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian developer in a hostel room at night, writing unit tests by hand on a huge scroll like a caveman, stone tablet keyboard, cluttered desk, chai cups"
+          },
+          {
+            "start": "Number three: speed.",
+            "label": "#3",
+            "image_prompt": "Cartoon rocket-powered laptop zooming past a slow snail wearing a lanyard in a boring sprint planning meeting room, speed lines"
+          },
+          {
+            "start": "Number two: price.",
+            "label": "#2",
+            "image_prompt": "Cartoon piggy bank happily feeding coins into a tiny robot that is writing code, while a giant expensive golden robot sits idle in a glass case labeled only by a lock"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon college student proudly showing a glowing laptop with a small robot helper to an impressed recruiter at a desk, portfolio folder, confetti"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon boss in a tie handing a pink slip to a sad office chair while a smug tiny robot sits at the desk typing, office background"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "crap",
+          "ass",
+          "bullshit",
+          "fucking",
+          "forty",
+          "cheap"
+        ],
+        "hot_words": [
+          "Gemini",
+          "Helium",
+          "two",
+          "forty",
+          "dollar",
+          "tests",
+          "agents",
+          "portfolio"
+        ],
+        "description": "Google launched Gemini Helium on December 18, 2026. It claims coding turns up to 2x faster at top thinking, over 40% fewer output tokens, and $1.50/$7.50 per million tokens. Here's how students can use a cheap, fast model for tests, refactors and agents, and save the pricey model for hard reasoning.",
+        "hashtags": [
+          "#shorts",
+          "#gemini",
+          "#ai",
+          "#coding",
+          "#indiandevelopers",
+          "#techcareers"
+        ],
+        "caption": "Cheap, fast AI = your next portfolio project. Use it for tests and refactors, save the big model for hard problems. 🔥 #gemini #ai #coding #btech #developers",
+        "sources": [
+          {
+            "title": "Google on X: Gemini Helium rolling out globally",
+            "url": "https://x.com/Google/status/2133965791481454852"
+          },
+          {
+            "title": "Google launches Gemini Helium with 2x faster coding and over 40% fewer tokens (Windows Report)",
+            "url": "https://windowsreport.com/google-launches-gemini-helium-with-2x-faster-coding-and-over-40-fewer-tokens/"
+          },
+          {
+            "title": "Google Launches Gemini Helium to Replace Hydrogen (OODAloop)",
+            "url": "https://oodaloop.com/briefs/technology/google-launches-gemini-helium-to-replace-hydrogen-for-everyday-ai-and-coding/"
+          },
+          {
+            "title": "Google's Gemini Helium Replaces Hydrogen With 40% Fewer Output Tokens (AlphaSignal)",
+            "url": "https://alphasignal.ai/news/google-s-gemini-helium-replaces-hydrogen-with-40-fewer-output-tokens"
+          }
+        ],
+        "fact_check": [
+          "Gemini Helium launched Dec 18, 2026, replacing Hydrogen -> OODAloop, Google on X",
+          "Up to 2x faster coding turns at xhigh (top) thinking setting, per Google's internal tests -> Google on X / Windows Report",
+          "Over 40% fewer output tokens at default settings while matching Hydrogen's top intelligence score -> Windows Report, AlphaSignal",
+          "$1.50 per million input tokens, $7.50 per million output tokens -> OODAloop",
+          "Not claimed in the script: a free tier or India-specific access. The searches didn't confirm either. Independent coverage mostly repeats Google's own figures."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "21:00",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 373,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
