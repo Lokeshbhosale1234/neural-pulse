@@ -48091,7 +48091,7 @@
     {
       "id": "89438afe",
       "created_at": "2026-12-19T06:54:26+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Anthropic's Rattle language is built to verify AI code, but Hacker News found 3 bugs in its 'verified' parser: what formal verification really means",
         "category": "coding_skills",
@@ -48226,7 +48226,7 @@
         "category": "coding_skills"
       },
       "telegram_message_id": 382,
-      "publish_after": null,
+      "publish_after": "2026-12-24T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
