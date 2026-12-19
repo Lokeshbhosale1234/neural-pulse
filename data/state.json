@@ -47258,6 +47258,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "0a6fdf34",
+      "created_at": "2026-12-19T06:46:34+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'AI-proof' developer skills matter: the DevOps and engineering skills AI can't replace yet, and how to build them",
+        "category": "coding_skills",
+        "angle": "Break down which parts of software work (system design, debugging in production, reviewing and verifying code, incident response) AI still struggles with, and give a concrete 3-step plan for students to build a project that shows these skills before applying for jobs.",
+        "why_now": "Microsoft execs and the FT are saying the software engineer role is changing, and SD Times is asking which DevOps skills AI can and can't touch. Students are worried about which skills to invest in.",
+        "evergreen": true,
+        "search_queries": [
+          "DevOps skills AI can't replace SD Times",
+          "Microsoft executive should we call software engineers software engineers anymore",
+          "skills software developers need AI era 2027 India"
+        ],
+        "source_titles": [
+          "The DevOps skills AI can't touch (and the ones it already has) - SD Times",
+          "\"Should we call our software engineers software engineers anymore?\": A top Microsoft exec says AI has made the job unrecognizable in just a year - Windows Latest",
+          "How AI is warping the job market for software developers - Financial Times"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMijwJBVV95cUxPb1JIUUFyU010Nng2clV0YlFoUnhZUjlCTXM0SHoyOHc4cDZIbEN1bVdsdWwtOVNwMml2YTVPVFBIYmNQUG9HeE91Z0hhQ2xPOUQ1LS1kaW85SEJuOHg1MktqemlCbjh5Uk5UWDhXSEx2NE5TS24xNENONEluc01Lel9CVWQyd3owaG80MUpYTzFhQ0RneHlPUUJwa3NKZ01rNHBPblJXYWVFNklkTlF4NGNUdDl3ZjZvYXhPb0Z4eWtJUldkbll4QkdpSTVBSXAwV1BTUFJtRWtpSlZOa2pEVjN6R3hMR2FTZ29tNGQ4MzUzLUdRamp6RjQ5NHRBY0RYdFVhM2x5VkxHRU1oOGJV?oc=5",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhtbGNlLW1uTTUzaExyc1NMT0xwZGhIN3JoZURITUNPZ3podVd1clpJWlBMbU1hdUJ2V2RFbXJpYjBCMmJrcnFsWll0UXhTT1QwN19kU01BbG1MakU3aFJHS3l2VUtnM1RVX0ppUy1uRXV3RExILXJxYXd1SGtrUnRVMVI?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI can't take your pager",
+        "hook_type": "contrarian",
+        "script": "Your AI-written to-do app won't get you hired, and that's bullshit. Top three things AI still struggles with. Number three: reviewing code. Stack Overflow's twenty twenty-five survey says forty-six percent of developers distrust AI accuracy. Someone has to read that crap, genius. Number two: production debugging. AI doesn't know your stack or your logs. It guesses confidently, like your ass in a viva. And number one: incident response. Two a.m., servers down, all hell breaks loose. Someone owns that, and it's fucking you. So build one project: deploy the damn thing, break it, write the postmortem. Follow Neural Pulse, before your chatbot gets paged instead.",
+        "card": {
+          "top": "TOP 3 SKILLS",
+          "mid": "AI STILL STRUGGLES WITH",
+          "big": "YOUR JOB"
+        },
+        "beats": [
+          {
+            "start": "Your AI-written to-do",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer holding a glowing laptop showing a generic checklist app, a recruiter in the background yawning and stamping a big blank REJECTED-style stamp, office desk, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: reviewing code",
+            "label": "#3",
+            "image_prompt": "Cartoon engineer with a giant magnifying glass inspecting a huge messy scroll of code that a smiling robot proudly hands over, bug insects crawling out of it, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: production debugging",
+            "label": "#2",
+            "image_prompt": "Cartoon robot shrugging confidently in front of a wall of chaotic server logs and tangled cables, sweating engineer pointing at a red blinking server rack, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one: incident",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer in pajamas at two in the morning, bedside phone ringing with a red alarm, laptop showing burning servers, dark bedroom, cartoon style, no text or logos"
+          },
+          {
+            "start": "So build one project:",
+            "label": "",
+            "image_prompt": "Cartoon engineer proudly deploying a small app to the cloud, then a big red button labeled nothing being pressed, a notebook with a checklist beside them, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon chatbot robot in a hoodie holding a ringing pager looking terrified at 3 AM, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "crap",
+          "ass",
+          "hell",
+          "fucking",
+          "damn",
+          "distrust"
+        ],
+        "hot_words": [
+          "forty-six",
+          "reviewing",
+          "debugging",
+          "incident",
+          "postmortem",
+          "deploy",
+          "project",
+          "AI"
+        ],
+        "description": "AI writes code fast, but reviewing it, debugging production and owning incidents still need humans. Stack Overflow's 2025 developer survey found 46% of developers distrust AI accuracy. Build one deployed project with a postmortem to prove these skills.",
+        "hashtags": [
+          "#shorts",
+          "#devops",
+          "#aiproof",
+          "#developers",
+          "#indiatech",
+          "#coding"
+        ],
+        "caption": "AI can write the code. It can't take the 2 a.m. page. Deploy it, break it, write the postmortem. #devops #developers #indiatech #shorts",
+        "sources": [
+          {
+            "title": "Stack Overflow's 2025 Developer Survey Reveals Trust in AI at an All Time Low",
+            "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/"
+          },
+          {
+            "title": "SD Times: Stack Overflow: Developers' trust in AI outputs is worsening year over year",
+            "url": "https://sdtimes.com/softwaredev/stack-overflow-developers-trust-in-ai-outputs-is-worsening-year-over-year/"
+          },
+          {
+            "title": "PeopleCert: The DevOps career roadmap: staying relevant in an AI-powered future",
+            "url": "https://www.peoplecert.org/news-and-announcements/devops-career-roadmap-ai-future"
+          },
+          {
+            "title": "CareerExplorer: DevOps Developer AI impact",
+            "url": "https://www.careerexplorer.com/careers/devops-developer/ai-impact/"
+          }
+        ],
+        "fact_check": [
+          "46% of developers distrust the accuracy of AI tools (vs 33% who trust), up from 31% the year before -> Stack Overflow 2025 Developer Survey press release / SD Times",
+          "AI doesn't know your stack or org context; DevOps relies on system-level judgment and accountability for outages -> CareerExplorer, DevOps.com, PeopleCert (opinion-based career sources, not hard stats)",
+          "AI-generated code still needs testing and security scanning -> Forrester blog (via search summary; page not fetched)",
+          "NOT USED: the Microsoft 'should we call software engineers software engineers' claim. I couldn't verify it, so it is left out."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 380,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
