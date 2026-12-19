@@ -46549,7 +46549,7 @@
     {
       "id": "d9660798",
       "created_at": "2026-12-19T01:32:03+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Google's Gemini Helium: 2x faster coding at $1.50/$7.50 per million tokens. How devs can use cheap, fast models",
         "category": "ai_tools",
@@ -46671,7 +46671,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 373,
-      "publish_after": null,
+      "publish_after": "2026-12-23T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
