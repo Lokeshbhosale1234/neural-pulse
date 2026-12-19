@@ -46680,6 +46680,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "4afb6e73",
+      "created_at": "2026-12-19T01:37:30+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why LLM context windows and tokens cost money: how to cut your AI API bill as a student",
+        "category": "coding_skills",
+        "angle": "Explain input vs output tokens, why long prompts and chat history get re-sent every turn, and how caching, shorter prompts and cheaper models cut costs. Give three habits to keep side projects within free tiers, which recruiters notice.",
+        "why_now": "New low-cost models like Gemini Helium are making per-token pricing a hot topic, but the underlying mechanics stay useful for months.",
+        "evergreen": true,
+        "search_queries": [
+          "how LLM API token pricing works input vs output tokens",
+          "prompt caching reduce LLM API cost explained",
+          "free tier limits Gemini API OpenAI API students"
+        ],
+        "source_titles": [
+          "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
+          "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic - TradingView"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+          "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZF9ocHJCU3FSTFREdHhSS3MwMmxPWEZLTnQ0VGFkZFlQMW4ycVJfdE1hR0hEOGcxNEE2Z1dmREhVVC1yaVVxYzZSYktha1RWNFlVaHR5MHVwVDBJbU5kODk2QzRqV0RUNjZrVjFYVXE2NWZaaF81NENQQV84OVI4LU05LWdtX0NQZ3AydTJxbUFFdEtjalVCNXhCVThkVmtfRG8wSmYxMDRkQzhnVGFGM3hqem9nd3hFV3pReVpqM3BuclN2OTBSYlpWNUttUlF6eUwyS3E4VURnVzFSbUxLUkRWSzFfdEI1WEE?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your API bill is bullshit",
+        "hook_type": "mistake",
+        "script": "Your API bill just ate your canteen budget. Top three fixes, broke ass. Number three: watch your tokens. Providers bill input and output separately, and output usually costs more. Ask for short answers. Chatty AI is a damn money leak. Number two: stop resending the novel. APIs forget you, so your whole chat goes back every turn. Cache it. Anthropic cache reads cost one tenth of normal input. Your bill grows like bullshit. And number one: use the cheap model. Gemini even has a free tier, with lower limits. You don't need a genius to summarize a fucking PDF. Follow Neural Pulse, before your free tier gets pissed and ghosts you.",
+        "card": {
+          "top": "TOP 3 FIXES",
+          "mid": "FOR YOUR AI API BILL",
+          "big": "STAY FREE"
+        },
+        "beats": [
+          {
+            "start": "Your API bill",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian college student in a hostel room staring in horror at a giant glowing electricity-meter-style bill with coins flying out of a laptop, comedic panic, bright colors"
+          },
+          {
+            "start": "Number three: watch your",
+            "label": "#3",
+            "image_prompt": "Cartoon robot at a counter handing over a long paper receipt, a short pile of small tokens going in and a taller pile coming out, deadpan engineer watching, flat colorful style"
+          },
+          {
+            "start": "Number two: stop resending",
+            "label": "#2",
+            "image_prompt": "Cartoon student carrying a huge heavy stack of paper chat history back to a robot clerk again and again, sweating, clerk with blank forgetful face, funny office scene"
+          },
+          {
+            "start": "Cache it. Anthropic cache",
+            "label": "#2",
+            "image_prompt": "Cartoon piggy bank wearing a tiny discount tag at one tenth price, coins flowing in, robot happily shopping, bright comedic style"
+          },
+          {
+            "start": "And number one: use",
+            "label": "#1",
+            "image_prompt": "Cartoon small cheap scooter beating a giant luxury sports car in a race to a finish line labeled with a PDF icon, student cheering, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon free-tier ghost made of coupons with annoyed face walking out of a laptop door, tired Indian software engineer waving goodbye, comedic"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "bullshit",
+          "fucking",
+          "pissed",
+          "tokens",
+          "tenth"
+        ],
+        "hot_words": [
+          "input",
+          "output",
+          "tokens",
+          "cache",
+          "tenth",
+          "cheap",
+          "free",
+          "Gemini"
+        ],
+        "description": "Why do AI API calls cost money? Input and output tokens are billed separately, chat history gets resent every turn, and caching plus cheaper models cut the bill. Three habits to keep your side projects inside free tiers.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#LLM",
+          "#coding",
+          "#students",
+          "#india"
+        ],
+        "caption": "Your AI API bill doesn't have to eat your canteen budget. Short outputs, caching, cheap models. #AI #LLM #coding #students",
+        "sources": [
+          {
+            "title": "Anthropic: Prompt caching docs",
+            "url": "https://platform.claude.com/docs/build-with-claude/prompt-caching"
+          },
+          {
+            "title": "Anthropic: Pricing",
+            "url": "https://platform.claude.com/docs/about-claude/pricing"
+          },
+          {
+            "title": "Google: Gemini API pricing",
+            "url": "https://ai.google.dev/gemini-api/docs/pricing"
+          },
+          {
+            "title": "Google: Gemini API rate limits",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          },
+          {
+            "title": "G2: How Much Do AI APIs Cost? A 2026 Pricing Guide",
+            "url": "https://www.g2.com/articles/ai-api-pricing"
+          }
+        ],
+        "fact_check": [
+          "Providers bill input and output tokens at separate per-million rates, and output is usually pricier -> G2 pricing guide, Anthropic pricing page",
+          "Anthropic cache reads cost 0.1x the base input price -> Anthropic prompt caching docs and pricing page",
+          "Chat history is resent each turn because the API calls are stateless -> general API behavior (the search results did not state this directly, so check it against the provider docs before posting)",
+          "Gemini API has a free tier with lower rate limits than the paid tiers -> Google Gemini API rate limits and pricing pages",
+          "Note: I did not open the two Google News leads. The facts above come from the official docs and pricing pages."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 375,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
