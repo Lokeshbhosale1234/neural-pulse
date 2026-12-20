@@ -50859,6 +50859,132 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "56a70da5",
+      "created_at": "2026-12-20T07:00:33+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Fake job interview led to a 1Password breach: how recruiter scams target developers and how to spot them",
+        "category": "coding_skills",
+        "angle": "Attackers used a fake job interview to get a developer to run malicious code or software. Give students a checklist: never run a take-home repo outside a VM or container, verify the recruiter and company domain, and be wary of 'install this tool' interview steps.",
+        "why_now": "The story is trending on Hacker News (334 pts) and applies to every student applying for jobs and internships right now.",
+        "evergreen": false,
+        "search_queries": [
+          "1Password breach fake job interview Linux devices",
+          "fake job interview malware developers take-home test",
+          "1Password stops using Linux devices breach"
+        ],
+        "source_titles": [
+          "1Password to stop using Linux devices after fake job interview led to breach (334 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your interviewer might be hacking you",
+        "hook_type": "mistake",
+        "script": "That recruiter DM just asked you to run their code. Congrats, you might be the next breach. Top three red flags, before your laptop gets pwned. Number three: the take-home repo. 1Password says a fake recruiter sent a developer a live coding challenge, and it had malicious code. They ran it on a personal computer. Never run random repos outside a VM or container, you absolute legend. Number two: the damage. Attackers hopped to a work Linux machine, stole a token, and downloaded 1Password's source code. Vaults stayed encrypted. Their fix? Dropping corporate Linux devices. Imagine getting fucked by one interview. And number one: verify the recruiter. Check the company domain, the real careers page, and call it a scam if they say install this tool. No real company needs your ass to install shady software for round one. Follow Neural Pulse, before your next interview steals your damn laptop.",
+        "card": {
+          "top": "TOP 3 RED FLAGS",
+          "mid": "YOUR FAKE RECRUITER IS A",
+          "big": "HACKER"
+        },
+        "beats": [
+          {
+            "start": "That recruiter DM",
+            "label": "",
+            "image_prompt": "cartoon tired Indian software engineer staring at laptop where a smiling suspicious recruiter in a suit with a sly grin is sending a glowing package, dark room, chai cup"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "cartoon laptop with a code folder opening like a mousetrap with a skull-shaped bug crawling out, nervous developer sweating"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "cartoon hooded hacker sneaking through a pipe from a home laptop into an office computer with a penguin mascot, stealing a golden key, vault door still locked in background"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "cartoon developer holding a magnifying glass over a recruiter's email and a website address, big red flag waving, fake company building made of cardboard"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "cartoon exhausted engineer shrugging next to a laptop wearing a burglar mask, thumbs up, neon background"
+          }
+        ],
+        "shock_words": [
+          "breach",
+          "fucked",
+          "damn",
+          "ass",
+          "malicious",
+          "stole"
+        ],
+        "hot_words": [
+          "1Password",
+          "fake",
+          "recruiter",
+          "VM",
+          "container",
+          "domain",
+          "token",
+          "install"
+        ],
+        "description": "1Password says its November 2026 breach started with a fake recruiter and a malicious live coding challenge sent to a developer. Here is the checklist for students: use a VM or container, verify the recruiter and domain, and never install random tools for an interview.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#developers",
+          "#jobscams",
+          "#1password",
+          "#techindia"
+        ],
+        "caption": "A fake interview got 1Password breached. Run take-home code only in a VM, and verify every recruiter. #shorts #cybersecurity #developers",
+        "sources": [
+          {
+            "title": "1Password: Security incident root cause and remediation",
+            "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+          },
+          {
+            "title": "Fast Company on the 1Password breach",
+            "url": "https://fastcompany.com/91649530/w_32"
+          },
+          {
+            "title": "Elastic Security Labs: Contagious Interview",
+            "url": "https://www.elastic.co/security-labs/contagious-interview-malware-svg-steganography"
+          }
+        ],
+        "fact_check": [
+          "Attack began with a fake job interview where someone posed as a recruiter and contacted a developer -> 1Password root-cause post",
+          "Developer downloaded a live coding challenge on a personal computer that contained malicious code -> 1Password root-cause post",
+          "Attacker pivoted via SSH to a corporate Linux device, stole a token, and downloaded repositories with a stolen GitHub token -> 1Password root-cause post",
+          "No evidence vault data was accessed; encrypted vaults not taken -> 1Password root-cause post",
+          "1Password is fully deprecating internal use of Linux corporate devices -> 1Password root-cause post",
+          "Fake coding-interview lures are tied to the DPRK-linked Contagious Interview campaign; VM or container advice -> Elastic Security Labs, web search results"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 402,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
