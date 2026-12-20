@@ -50150,7 +50150,7 @@
     {
       "id": "05f39a93",
       "created_at": "2026-12-20T01:39:01+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why LLMs refuse harmless requests: how AI safety filters work and how to write prompts that don't get blocked",
         "category": "ai_tools",
@@ -50261,11 +50261,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "short",
-        "slot": "12:30",
+        "slot": "18:30",
         "category": "ai_tools"
       },
       "telegram_message_id": 395,
-      "publish_after": null,
+      "publish_after": "2026-12-24T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
