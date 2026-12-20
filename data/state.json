@@ -50718,6 +50718,147 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "233fd9aa",
+      "created_at": "2026-12-20T06:54:14+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI is hitting entry-level IT hiring first: the tasks AI now does and the skills that still get freshers hired",
+        "category": "jobs_careers",
+        "angle": "Break down which junior tasks (boilerplate coding, testing, support tickets) AI automates and which skills (debugging, system design basics, domain knowledge, shipping projects) keep a fresher valuable. Give a 3-step plan students can start this week.",
+        "why_now": "Fresh coverage from ET, TOI, NDTV Profit and Business Today says IT's entry-level pipeline is shrinking. The angle here is the task-level explanation, which recent topics haven't covered.",
+        "evergreen": true,
+        "search_queries": [
+          "which entry-level software tasks AI automates 2026",
+          "skills freshers need IT hiring AI India",
+          "entry-level IT jobs AI India report"
+        ],
+        "source_titles": [
+          "AI threatens the entry-level jobs that built India's IT middle class - The Economic Times",
+          "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door - NDTV Profit",
+          "How AI is warping the job market for software developers - Financial Times"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQmlaX0E2QjRLVGhwMjZHSDlMVGl1cURuYXI1S29wRjJHTlVjYWZjSTl4NTh3azJXZlh1a1RVYXk4eDVVeXQtY2tlY0tpdmJGd3NSX2lGa0lGNi1uS19URm9HdV85bzIxR2xpTlNPelo4aDJJeVMzMHp1YVBsV2dvOG5RTHplWGdzUmM1U0o3czVGMEF2dEFmSDU3d1plOFl5Q2luU3VleF9xYmVyMHk2S1NhUXRoNTlYQUhNZlB1MXZNSG1xLXZaUUZzNUlpYU5NLVZFTXVGQnlTRGt1a1HSAeMBQVVfeXFMUEZfbWs0Y1dFQWlfTklRM1cyLVp0bnpBbDcyU3EtbDZMdndYSGxKR1hob0JBVk9USTNaNVVjMnpuNl9XcVVOdVgyaE95ZzRWU0IwY0ZnWkw2NVFfMDdzZW9xSEcxZ3ZxTTY2VHBPY09uQ2E1aDBZaU5QWGthNFdWR2E1SkF2ZlFhdUFheS1kNmVHLWJHN0RZWHhVRjhWekN2dFd3WjZzTGlUNFI3b1d3NlJBNjhEUGdZbzlFcVdZUGk5WkpRQXc3MTE2aTUyV3hzcEdXV1djamxhZF9sNW5VTy1URU0?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhtbGNlLW1uTTUzaExyc1NMT0xwZGhIN3JoZURITUNPZ3podVd1clpJWlBMbU1hdUJ2V2RFbXJpYjBCMmJrcnFsWll0UXhTT1QwN19kU01BbG1MakU3aFJHS3l2VUtnM1RVX0ppUy1uRXV3RExILXJxYXd1SGtrUnRVMVI?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI ate your fresher job",
+        "hook_type": "question",
+        "script": "Where the hell did fresher jobs go? AI ate them. Top three reasons juniors get hit first, and how to survive. Number three: boilerplate. A Stanford study found workers aged twenty-two to twenty-five in AI-exposed jobs saw about a thirteen percent relative drop in employment. Your CRUD app is now autocomplete. Damn. Number two: volume. An ICRIER survey of six hundred fifty Indian IT firms says hiring slowed mainly at entry level. Mid and senior stayed stable. Freshers are the first ass on the chopping board. And number one: proof. TeamLease says employers are moving from degree screening to skills. Your CGPA is bullshit. A shipped project isn't. Your plan this week: one, debug AI's crap daily. Two, learn system design basics. Three, ship one project in a domain you know. Or you're fucked. Follow Neural Pulse, before AI joins your standup.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "AI HITS FRESHERS FIRST",
+          "big": "AND YOUR FIX"
+        },
+        "beats": [
+          {
+            "start": "Where the hell",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a desk looking at an empty chair labeled nothing, a giant friendly robot burping with crumbs of paper resumes around its mouth, office background, no text"
+          },
+          {
+            "start": "Number three: boilerplate.",
+            "label": "#3",
+            "image_prompt": "Cartoon robot typing code at lightning speed on a laptop while a fresher stares in disbelief, code scrolling on screen as colorful blobs, no text"
+          },
+          {
+            "start": "Number two: volume.",
+            "label": "#2",
+            "image_prompt": "Cartoon office building with a long queue of fresh graduates in caps and gowns outside the door while a few senior employees sit comfortably inside, a chopping block with a graduation cap on it, no text"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon student proudly holding a glowing laptop showing a working app while a crumpled mark sheet burns in a trash can, no text"
+          },
+          {
+            "start": "Your plan this",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer pointing at a whiteboard with three simple doodles: a bug, a block diagram, and a rocket launching, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon robot sitting at a standup meeting among developers holding a coffee mug, tired engineer facepalming, no text"
+          }
+        ],
+        "shock_words": [
+          "hell",
+          "ate",
+          "autocomplete",
+          "damn",
+          "ass",
+          "bullshit",
+          "crap",
+          "fucked"
+        ],
+        "hot_words": [
+          "thirteen",
+          "ICRIER",
+          "entry",
+          "TeamLease",
+          "skills",
+          "project",
+          "debug",
+          "system"
+        ],
+        "description": "AI is hitting entry-level IT hiring first. Here is what a Stanford study, an ICRIER survey of Indian IT firms and TeamLease say, plus a simple 3-step plan for freshers to start this week.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#ITJobs",
+          "#AI",
+          "#CareerAdvice",
+          "#India"
+        ],
+        "caption": "AI ate the easy work. Debug, learn system design basics, ship a project. Start this week. #freshers #ITjobs #AI #NeuralPulse",
+        "sources": [
+          {
+            "title": "Stanford study coverage - Axios",
+            "url": "https://www.axios.com/2025/08/26/ai-entry-level-jobs"
+          },
+          {
+            "title": "Stanford study coverage - Fortune",
+            "url": "https://fortune.com/2025/08/26/stanford-ai-entry-level-jobs-gen-z-erik-brynjolfsson/"
+          },
+          {
+            "title": "ICRIER study - India TV News",
+            "url": "https://www.indiatvnews.com/technology/news/entry-level-hiring-moderates-as-ai-adoption-reshapes-india-it-sector-icrier-study-2026-02-15-1030335"
+          },
+          {
+            "title": "TeamLease EdTech report - Careers360",
+            "url": "https://news.careers360.com/ai-data-digital-skills-fresher-hiring-degree-screening-proof-of-work-adaptability-teamlease-edtech-report-india"
+          }
+        ],
+        "fact_check": [
+          "Early-career workers in AI-exposed jobs saw roughly a 13% relative employment decline (Axios reports 16% for ages 22-25 since late 2022, a different measure) -> Stanford working paper (Brynjolfsson, Chandar, Chen) via Fortune/Axios/CBS. I did not open the original paper.",
+          "ICRIER surveyed 650 Indian IT firms, and hiring moderated mainly at entry level while mid and senior hiring stayed stable -> India TV News report on the ICRIER study",
+          "Employers are moving from degree-based screening to skills-first hiring -> TeamLease EdTech report via Careers360",
+          "Debugging, system design and projects are what employers want from freshers -> directional only, from commentary and training-provider blogs (Analytics India Magazine, TalentSprint). The plan steps are advice, not stated hiring data."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 400,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
