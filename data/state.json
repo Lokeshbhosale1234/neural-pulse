@@ -50146,6 +50146,134 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "05f39a93",
+      "created_at": "2026-12-20T01:39:01+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why LLMs refuse harmless requests: how AI safety filters work and how to write prompts that don't get blocked",
+        "category": "ai_tools",
+        "angle": "Explain in simple terms how safety classifiers and refusal training work, and why a model can wrongly flag code that looks 'sensitive' (for example biology-adjacent code). Then give students practical habits: add context about what the code is for, break the task into smaller steps, and keep a fallback model or tool. This is evergreen, and it ties into this week's Hacker News debate about an Opus 5.5 refusal bug.",
+        "why_now": "A Hacker News thread about a model refusing 'biology-adjacent' code has more than 1,000 points, so many developers are running into over-refusals.",
+        "evergreen": true,
+        "search_queries": [
+          "why do LLMs refuse benign requests over-refusal explained",
+          "how AI safety classifiers work refusal training",
+          "Tell HN Opus 5.5 refuses biology-adjacent code"
+        ],
+        "source_titles": [
+          "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code (1056 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why AI blocks your code",
+        "hook_type": "mistake",
+        "script": "Your AI just refused your code for being dangerous. It was a damn spreadsheet. Top three reasons models block harmless stuff. Number three: classifiers. Anthropic says Opus 5.5 ships with biology safeguards, and it admitted false positives are expected. It judges the topic, not your intent. Total bullshit, like a bouncer judging your shirt. Number two: training. Research shows harmless cues, like the word kill in a coding question, can trigger refusals. Dumb as hell. And number one: your habits. Say what the code is for, split big tasks into small steps, and keep a fallback model. Or you're fucked at midnight before submission. Follow Neural Pulse, before your chatbot calls your homework a bioweapon.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR AI REFUSES",
+          "big": "HARMLESS CODE"
+        },
+        "beats": [
+          {
+            "start": "Your AI just",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer staring at a laptop showing a giant red stop hand over a simple spreadsheet, hostel room at night, chai cup, no text"
+          },
+          {
+            "start": "Number three: classifiers.",
+            "label": "#3",
+            "image_prompt": "Cartoon robot bouncer in a club doorway blocking a nervous student in a lab coat t-shirt, velvet rope, comic style, no text"
+          },
+          {
+            "start": "Number two: training.",
+            "label": "#2",
+            "image_prompt": "Cartoon robot student in a classroom flinching at a chalkboard covered in harmless doodles, with a tiny alarm bell ringing over its head, no text"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer calmly cutting a big task into small slices like a pizza while two backup robots wait on a bench, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon chatbot robot holding a student's homework with a worried face and a tiny biohazard sticker, student facepalming, no text"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "bullshit",
+          "hell",
+          "fucked",
+          "bioweapon",
+          "dangerous"
+        ],
+        "hot_words": [
+          "refused",
+          "classifiers",
+          "false",
+          "kill",
+          "context",
+          "steps",
+          "fallback",
+          "bouncer"
+        ],
+        "description": "Why do LLMs refuse harmless code? Anthropic says Opus 5.5 ships with biology safeguards and admitted false positives are expected. Here are three habits to stop getting blocked: add context, split tasks, and keep a fallback model.",
+        "hashtags": [
+          "#shorts",
+          "#ai",
+          "#llm",
+          "#coding",
+          "#engineeringstudents",
+          "#claude"
+        ],
+        "caption": "Your AI called your spreadsheet dangerous. Add context, split the task, keep a backup model. 😮‍💨 #ai #llm #coding #shorts",
+        "sources": [
+          {
+            "title": "Claude Opus 5.5 (Anthropic)",
+            "url": "https://www.anthropic.com/news/claude-opus-5-5"
+          },
+          {
+            "title": "Improving Fable 5's biology safeguards (Anthropic)",
+            "url": "https://anthropic.com/news/improving-fable-5-s-biology-safeguards"
+          },
+          {
+            "title": "Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement",
+            "url": "https://arxiv.org/pdf/2603.03323"
+          },
+          {
+            "title": "Refusal triggers and over-refusal research",
+            "url": "https://arxiv.org/pdf/2501.16534v4"
+          }
+        ],
+        "fact_check": [
+          "Opus 5.5 ships with biology safeguards similar to Fable 5.x, and may fall back to a less capable model on dual-use requests -> Anthropic announcement and help centre, via search summary",
+          "Anthropic said a high number of false positives is expected near-term for biology requests -> Anthropic 'Improving Fable 5's biology safeguards'",
+          "Over-refusal can come from harmless cues, such as a benign programming question containing the word 'kill' -> arXiv over-refusal papers, via search summary",
+          "Not verified: I could not find the Hacker News thread itself, so the script makes no claims about it. The first-hand quotes and search summaries were not opened in full, so check the Anthropic pages before publishing."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 395,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
