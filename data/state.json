@@ -50016,6 +50016,136 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "85f758f2",
+      "created_at": "2026-12-20T01:33:11+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI is closing the entry-level IT door: campus jobs down up to 50%, and the skills that still get freshers hired",
+        "category": "jobs_careers",
+        "angle": "Reports this week (NDTV Profit, Times of India, Business Today) say entry-level IT campus hiring is down by as much as 50% because of AI. Students should shift from generic coding to AI-assisted delivery, shipped projects, and domain skills (data, cloud, testing/QA, security). They should also apply to GCCs and mid-size firms, not only the big IT service companies.",
+        "why_now": "Multiple Indian and global outlets are running the story right now, and it is the top concern for the Dec 2026 graduating batch.",
+        "evergreen": false,
+        "search_queries": [
+          "NDTV Profit up to 50% fewer campus jobs AI entry-level IT",
+          "India IT fresher hiring decline AI December 2026",
+          "Times of India no jobs after engineering AI IT hiring"
+        ],
+        "source_titles": [
+          "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door - NDTV Profit",
+          "No jobs after engineering? AI turns India's IT hiring dream into a nightmare - The Times of India",
+          "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story? - Business Today"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
+          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVF0T28tVTZnTG44NjVjWmxUQzVLVjl6RTRRenVHNnlnLTd6eVBvSTVqWURwdTJZZ0ltOGhZYlh3YzFJN1lNY1dnU0lIeEtXeXU0NEhXMExOV2lscFR6MzNVYWdsUERDNi1GUjZHZC1CUWZNb1BoT1FBU0RKTXBENmZNa0V2ejRJZ0VXMXVsYU4tV0ljT2xKdzRWeW5mUEs4aGQyckp3ajB3WDNPdk5qSjUzQW1jc1kwSjc3WDNVS1VteVRsMmp1NlNBZkNsZmU1WUhmejc2X0c0d9IB3wFBVV95cUxNNno4WHJXNWpqZDlmOGlucTZYNTQ1alQ5SC1vbnIzMnFpTnJNM1hZM00tamtZdkoyNElsQU0tY3dtR1NqNEI4VWlWTUdoRkNCUS1ncHpLeVdqalhaU1pXdl9tc1dPT1F4U1NHS1lZSlpTUFZ4bDdKRUVzRjB2c2tvREZlZFVlN1pCMzRYUmJkYkFqQ3FxS01lYjh3VXFEcjVpWUlsbDNBUVZqSmVlS2J2ZU51ZEJDMXNqaFVibWRUSmNvYkhoOW1jelJaN3UtSmp4bHJmOHU4dXhOaE1GSDJv?oc=5",
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3c0NVZZOWZVbzlDOWN4OVhZbVRYNWdDLTBJNEQtVzdIU2w3SEJxWlNUb3BaQVlZMGZYcEdmTnNjS3daN1hNa1dVMnl1VWlMYnZLUllyMEZwMDBjOXFQWGI3WDQtWWpfb1B1d1Q4NDNwZW1kTmlQYU10dFlqTzRmWUc5MkUzUVlIXzEyVHNKUEpGbEstUXB6T0QydmMwZi1wWU53SE4tNHNVYmVlQ25MSEoza1ZId3BXa3duRkVIbzhHRkl3Q0RMdndIamY1WFp0d3JMcS1tONIB3AFBVV95cUxQMFZyQThOOVNVUDJEUzJldTZtSXQ1TTlVSWZMcEZkSFdhR3VUZ2d6SWRRdkRpdDN0TlBuek9jbXBiZmhzT2lRWHNZcFRpVjI2NTA2ZnZIRi04MklneDZ6YVZoNzczcjAxR3J3X1ctWjNPVGdCbjdad0RPbkJpcFZSdkhYaXl6SW1VeWlVQlhCeVdjaUxHV2ZEaTJhZW5TcnRDd3ZPbUFsMmEwSHJsWS1HTFYycDdGdzBpeWc1RmFQYUUzSC1ieVRlNERxejBmRzQ2ZjJpRXlRWmlQTXQ4?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Freshers, the door is closing",
+        "hook_type": "mistake",
+        "script": "Your degree just walked into a hiring freeze, and nobody told your ass. Top three ways to not get screwed. Number three: campus IT hiring could drop up to fifty percent, reports say. Generic coding is AI's job now. Ship real projects with AI, damn it. Number two: learn data, cloud, testing or security. Stuff companies can't automate away. Boring shit, real salaries. Number one: stop begging only the big IT giants. GCCs grew from eight to eleven percent of fresher hiring. Apply there, and to mid-size firms. Or you're fucked by a bullshit queue. Follow Neural Pulse, before an AI writes your offer letter and rejects it too.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO SURVIVE THE FRESHER",
+          "big": "HIRING FREEZE"
+        },
+        "beats": [
+          {
+            "start": "Your degree just",
+            "label": "",
+            "image_prompt": "Cartoon college graduate in cap and gown standing in front of a giant frozen glass door covered in ice, a tiny sign hanging on it, snow falling, deadpan face, bright flat cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: campus IT",
+            "label": "#3",
+            "image_prompt": "Cartoon campus placement hall with a huge chart-shaped cliff, half the chairs empty, a robot arm typing code on a laptop while students watch worried, no text or logos"
+          },
+          {
+            "start": "Number two: learn data,",
+            "label": "#2",
+            "image_prompt": "Cartoon young developer proudly holding a shield made of cloud, padlock, magnifying glass and database icons, bug monsters bouncing off it, no text or logos"
+          },
+          {
+            "start": "Number one: stop begging",
+            "label": "#1",
+            "image_prompt": "Cartoon student ignoring a massive crowded queue outside a giant glass IT tower and walking into a smaller glowing office building with an open door, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon robot at a desk stamping a REJECTED-looking stamp on a paper offer letter with a smug grin, tired cartoon engineer facepalming beside it, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "fifty",
+          "damn",
+          "shit",
+          "fucked",
+          "bullshit",
+          "rejects"
+        ],
+        "hot_words": [
+          "fifty",
+          "AI",
+          "projects",
+          "data",
+          "cloud",
+          "security",
+          "GCCs",
+          "eleven"
+        ],
+        "description": "Campus IT hiring for freshers could fall by up to 50% this year, and AI is a big part of the story. Here's what to do about it: ship real projects with AI, build data, cloud, testing or security skills, and apply to GCCs and mid-size firms, not only the big IT giants.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#itjobs",
+          "#campusplacement",
+          "#ai",
+          "#indiatech"
+        ],
+        "caption": "Entry-level IT hiring is getting brutal. Ship projects, learn a domain, and look beyond the big IT giants. #freshers #itjobs #campusplacement #ai #neuralpulse",
+        "sources": [
+          {
+            "title": "TeamLease: Campus hiring for entry-level IT jobs could even be 50% less this year",
+            "url": "https://group.teamlease.com/tlmedias/campus-hiring-for-entry-level-it-jobs-could-even-be-50-less-this-year"
+          },
+          {
+            "title": "Business Today: AI, GCCs and a changing job market, India's fresher hiring is no longer just an IT story",
+            "url": "https://www.businesstoday.in/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06"
+          },
+          {
+            "title": "Business Today: Engineering hiring skips freshers as jobs shift beyond IT",
+            "url": "https://www.businesstoday.in/jobs/story/engineering-hiring-skips-freshers-as-jobs-shift-beyond-it-555575-2026-09-15"
+          }
+        ],
+        "fact_check": [
+          "Campus hiring for entry-level IT jobs could be up to 50% lower this year -> TeamLease headline. The page doesn't name who made the estimate or attribute it to AI. The script says 'could' and 'reports say'. The NDTV Profit, TOI and Business Today originals were not directly confirmed.",
+          "GCCs' share of fresher hiring rose from 8% to 11%, while traditional IT firms' share fell from 32% to 24% -> foundit data, as cited in the Business Today AI, GCCs and fresher hiring piece (Aug 2026). I only saw this through a search summary, not the full article.",
+          "Jobs are shifting beyond IT, with about two-thirds of engineering jobs outside IT -> Business Today, Sept 2026. Not used in the script."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 393,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
