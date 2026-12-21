@@ -53495,7 +53495,7 @@
     {
       "id": "fc21b4d7",
       "created_at": "2026-12-21T01:39:10+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why 'it's just a CVE' isn't enough: how vulnerabilities get found, scored and fixed, and how students can start in bug bounties",
         "category": "coding_skills",
@@ -53621,7 +53621,7 @@
         "category": "coding_skills"
       },
       "telegram_message_id": 421,
-      "publish_after": null,
+      "publish_after": "2026-12-26T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
