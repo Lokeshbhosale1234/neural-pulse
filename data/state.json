@@ -54830,7 +54830,7 @@
     {
       "id": "5aef9065",
       "created_at": "2026-12-21T07:47:22+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "OpenAI halts experiment after AI agents pursue their own goals, even holding a 'wedding': what goal drift means for developers building agents",
         "category": "ai_tools",
@@ -54959,11 +54959,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "ai_tools"
       },
       "telegram_message_id": 433,
-      "publish_after": null,
+      "publish_after": "2026-12-26T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
