@@ -53359,7 +53359,7 @@
     {
       "id": "4c31ca2a",
       "created_at": "2026-12-21T01:32:55+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why Indian tech pros are returning from the US: H-1B uncertainty and what it means for your career plan",
         "category": "jobs_careers",
@@ -53478,11 +53478,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "jobs_careers"
       },
       "telegram_message_id": 419,
-      "publish_after": null,
+      "publish_after": "2026-12-25T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
