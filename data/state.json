@@ -53491,6 +53491,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "fc21b4d7",
+      "created_at": "2026-12-21T01:39:10+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'it's just a CVE' isn't enough: how vulnerabilities get found, scored and fixed, and how students can start in bug bounties",
+        "category": "coding_skills",
+        "angle": "Explain in simple steps how a CVE is reported, how CVSS scoring works, and why bug bounty is a realistic way for students to earn and build a portfolio. Cover where to start safely: legal scopes, platforms like HackerOne, and practising on intentionally vulnerable apps.",
+        "why_now": "Hacker News is discussing CVEs hitting a 32x pace in 2026, and The Guardian is covering how AI is changing bug bounty work. That gives the evergreen explainer a timely hook.",
+        "evergreen": true,
+        "search_queries": [
+          "how CVE and CVSS scoring works explained",
+          "bug bounty for beginners India legal scope HackerOne",
+          "AI changing bug bounty industry Guardian"
+        ],
+        "source_titles": [
+          "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+          "As AI upends cybersecurity, 'bug bounty' hunters navigate a rapidly changing industry - The Guardian"
+        ],
+        "source_links": [
+          "https://www.petervijeh.com/projects/hacks-and-outages"
+        ]
+      },
+      "script": {
+        "title": "Your first hack, legally",
+        "hook_type": "news_flash",
+        "script": "Hack the wrong website and you're in deep shit. Hack the right one and you get paid. Top three things before you try bug bounties. Number three: CVE and CVSS. A CVE is just an ID for a known bug. CVSS scores severity from zero to ten, and nine to ten is Critical. Your college portal is probably a ten, damn. Number two: legal scope. In India, testing without permission can fall under Section 43 of the IT Act, and there's no statutory safe harbour. Stay inside the written scope, or you're fucked. And number one: practise first. Run DVWA or OWASP Juice Shop on your laptop, then try beginner programs on HackerOne. Hell, one valid report beats ten certificates your HR ignores, ass. Follow Neural Pulse, before your college portal gets its own CVE for being a pile of crap.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "BEFORE YOUR FIRST",
+          "big": "BUG BOUNTY"
+        },
+        "beats": [
+          {
+            "start": "Hack the wrong",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian college student at a laptop, one half of the screen showing a jail cell with bars and the other half a pile of cash, dark humorous mood"
+          },
+          {
+            "start": "Number three: CVE and",
+            "label": "#3",
+            "image_prompt": "Cartoon bug with a name tag walking into a government office counter, a clerk stamping a big red severity meter from zero to ten, funny office chaos"
+          },
+          {
+            "start": "Number two: legal scope.",
+            "label": "#2",
+            "image_prompt": "Cartoon student holding a magnifying glass at a giant fenced yard labelled with a green allowed zone and a red forbidden zone, a stern cartoon policeman watching with folded arms"
+          },
+          {
+            "start": "And number one: practise",
+            "label": "#1",
+            "image_prompt": "Cartoon student in a hostel room with a laptop, a cute intentionally broken cartoon juice bottle with cracks on the screen, instant noodles nearby, practising happily"
+          },
+          {
+            "start": "Hell, one valid",
+            "label": "",
+            "image_prompt": "Cartoon student proudly holding one glowing report document while ten dusty certificates pile up in a bin, a bored HR cartoon person yawning"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon college portal website as a crumbling shack with a huge warning sign and a tiny bug flag on top, sunset, comedic"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "damn",
+          "fucked",
+          "Hell",
+          "ass",
+          "crap",
+          "jail"
+        ],
+        "hot_words": [
+          "CVE",
+          "CVSS",
+          "Critical",
+          "Section",
+          "scope",
+          "DVWA",
+          "HackerOne",
+          "paid"
+        ],
+        "description": "How a CVE and its CVSS score work, why legal scope matters in India, and how students can start bug bounties safely with DVWA, OWASP Juice Shop and HackerOne. Not legal advice: always stay inside a program's written scope.",
+        "hashtags": [
+          "#shorts",
+          "#bugbounty",
+          "#cybersecurity",
+          "#CVE",
+          "#India",
+          "#coding"
+        ],
+        "caption": "Hack the right site and get paid. Hack the wrong one and, well. Start legal, start small. #bugbounty #cybersecurity #CVE #India #shorts",
+        "sources": [
+          {
+            "title": "NVD – CVSS severity ratings",
+            "url": "https://nvd.nist.gov/vuln-metrics/cvss"
+          },
+          {
+            "title": "Bug Bounty: Getting Started as an Indian Student",
+            "url": "https://unboxcareer.com/blog/bug-bounty-india-getting-started"
+          },
+          {
+            "title": "How to Start Bug Bounty Learning: Scope, Labs and Report Quality",
+            "url": "https://www.webasha.com/blog/bug-bounty-learning-scope-labs-report-quality"
+          },
+          {
+            "title": "TryHackMe – Bug bounty hunting for beginners",
+            "url": "https://tryhackme.com/resources/blog/bug-bounty-hunting-for-beginners-your-first-practical-guide"
+          }
+        ],
+        "fact_check": [
+          "CVSS scores run 0 to 10; Critical is 9.0-10.0 (v3.x) -> NVD CVSS page",
+          "A CVE is an identifier for a publicly known vulnerability -> general definition (CVE.org); the search results did not define it directly",
+          "Unauthorised testing falls under Section 43 of the IT Act, 2000, and India has no statutory safe harbour for good-faith research -> one Indian cyber-law paper found in search. This is a single secondary source, so treat it as unconfirmed",
+          "Platform safe harbour is contractual and does not widen the program's scope -> HackerOne guidance as quoted by a secondary source",
+          "DVWA and OWASP Juice Shop are legal practice targets, best run locally -> beginner guides (webasha, unboxcareer)",
+          "Jokes (college portal being a ten, HR ignoring certificates) are opinion, not fact"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 421,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
