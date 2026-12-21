@@ -54683,6 +54683,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "17ca9993",
+      "created_at": "2026-12-21T07:41:19+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI can't just 'remember' your whole codebase: how context, embeddings and retrieval really work in coding assistants",
+        "category": "ai_tools",
+        "angle": "Explain in simple terms why AI coding tools forget files or hallucinate APIs in big projects, and give 3 practical habits: give focused context, use a README/spec file, and ask for small diffs. Students can get better output from free tools straight away.",
+        "why_now": "Agentic AI mentions in software job ads have more than doubled this year, so knowing how to work with AI tools is now a hiring signal. The topic itself stays useful for months.",
+        "evergreen": true,
+        "search_queries": [
+          "how retrieval augmented generation works in AI coding assistants",
+          "why LLMs lose context in large codebases",
+          "best practices prompting AI coding tools large repositories"
+        ],
+        "source_titles": [
+          "Indeed data shows agentic AI mentions in software job ads more than doubled this year - Startup Fortune",
+          "Indeed: Agentic-AI Mentions in US/UK Software Jobs Hit 12.5% - AI Weekly"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkktWjBpOHdFaDdqZC15OFJ1V01YZERZcEtFeWI3d085bzh1YWhCT040YjVCYkdnb1FTbnNhVHNjZEJTaWl6bEU5NlJGV0dsVm93RzFCMDVYMmZQdTY3SHdya1ZXMVJCLTR6TVFXZExyR1ZOM21YWUo1WG5aaFNaSkN5SHM1N0t6NllZR1B5TmRCQ1AyWDhnaGNPNk40UWh2WGlVQUc1SE43UUxjX2hOMC1kVQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjQ5cFVKYm16UWtNRWh0SDhLWkhudmJmOU9Uamc1bDlncUFfSjRVemZMRXlGbXR6RjF0WmltbzFuSTkxYkpqajZRZkc4Y1lfbnBQVGQwRVY4SjA4UFJyZmotU1R6M240U2NKMGYwdF9qX1FXQi1FelZaeERpdVU4QlNCRVRwQW1mM25r?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Why your AI forgets code",
+        "hook_type": "mistake",
+        "script": "Your AI just invented a function that doesn't exist. Again. Three habits to save your ass. Number three: focus. It can't hold your whole repo, so it chops code into chunks, embeds them, and retrieves lookalikes. Lookalike, not exact. Hell of a gamble. Paste only relevant files, damn it. Number two: a README. Write your stack and rules once, no bullshit. Otherwise it forgets, like a pissed intern with no notes. And number one: small diffs. Long prompts bury the middle. Ask for one change at a time, because the whole app in one go is fucked. Follow Neural Pulse, before your AI imports a library called magic-fix-everything.",
+        "card": {
+          "top": "TOP 3 HABITS",
+          "mid": "WHEN YOUR AI CODER",
+          "big": "FORGETS"
+        },
+        "beats": [
+          {
+            "start": "Your AI just",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer at a messy desk staring at a laptop showing a red error screen, a ghostly fake function floating out of the screen like a ghost, chai cup, late night, no text"
+          },
+          {
+            "start": "Number three: focus",
+            "label": "#3",
+            "image_prompt": "Cartoon giant paper-shredder chopping a huge stack of code files into tiny confetti chunks, a confused robot picking lookalike pieces from the pile, no text"
+          },
+          {
+            "start": "Number two: a",
+            "label": "#2",
+            "image_prompt": "Cartoon sleepy intern robot with a blank notepad, while a tired engineer hands over a glowing single cheat-sheet scroll, office background, no text"
+          },
+          {
+            "start": "And number one: small",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer feeding a tiny bite-sized slice of code to a robot, next to a huge exploding pile of a whole app on fire, deadpan expression, no text"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon robot proudly importing a box labeled with a magic wand, sparkles and smoke, tired engineer facepalming in the background, no text"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "Hell",
+          "damn",
+          "bullshit",
+          "pissed",
+          "fucked",
+          "invented"
+        ],
+        "hot_words": [
+          "README",
+          "embeds",
+          "lookalikes",
+          "focus",
+          "small",
+          "diffs",
+          "middle",
+          "one change"
+        ],
+        "description": "Why AI coding tools forget files or invent APIs in big projects: they can't fit your whole repo in context, so they retrieve chunks via embeddings, and long prompts bury details in the middle. Three habits that help right away with free tools: focused context, a README/spec file, and small diffs.",
+        "hashtags": [
+          "#shorts",
+          "#coding",
+          "#ai",
+          "#programming",
+          "#collegelife",
+          "#developers"
+        ],
+        "caption": "Your AI isn't dumb, it just can't see your whole repo. Focus, README, small diffs. #coding #ai #programming #developers #shorts",
+        "sources": [
+          {
+            "title": "Building A Coding Assistant via the Retrieval-Augmented Language Model",
+            "url": "https://arxiv.org/pdf/2410.16229"
+          },
+          {
+            "title": "Sense and Sensitivity: Examining the Influence of Semantic Recall on Long Context Code Reasoning",
+            "url": "https://arxiv.org/html/2505.13353v2"
+          },
+          {
+            "title": "DevEval: Evaluating Code Generation in Practical Software Projects",
+            "url": "https://arxiv.org/pdf/2401.06401"
+          },
+          {
+            "title": "Prompt engineering - GitHub Copilot docs",
+            "url": "https://docs.github.com/copilot/concepts/prompt-engineering"
+          },
+          {
+            "title": "Best practices for using AI in VS Code",
+            "url": "https://code.visualstudio.com/docs/copilot/best-practices"
+          },
+          {
+            "title": "Base prompt library",
+            "url": "https://docs.base.org/get-started/prompt-library"
+          }
+        ],
+        "fact_check": [
+          "Whole projects are too big for the context window, so assistants retrieve only relevant pieces into the prompt -> arXiv 2410.16229 and the NVIDIA/Qodo search results",
+          "Code is split into smaller units (e.g. functions) and converted to embeddings for similarity search -> arXiv retrieval papers and NVIDIA Qodo blog",
+          "Models show a lost-in-the-middle effect: semantic understanding of code degrades when it sits mid-context -> arXiv 2505.13353",
+          "Break big tasks into small, simple tasks -> GitHub Copilot prompt engineering docs and VS Code best practices",
+          "A central project documentation file avoids re-explaining context in every prompt -> Base prompt library guide (similar AGENTS.md advice in the Qoder CLI docs)",
+          "Not verified and not claimed: how specific products like Copilot or Cursor work internally. The script says 'chops, embeds, retrieves' as the general approach. Jokes are opinion."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 431,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
