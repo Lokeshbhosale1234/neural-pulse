@@ -53355,6 +53355,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "4c31ca2a",
+      "created_at": "2026-12-21T01:32:55+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why Indian tech pros are returning from the US: H-1B uncertainty and what it means for your career plan",
+        "category": "jobs_careers",
+        "angle": "About 14,000 Indian tech professionals returned home in 2026 amid H-1B uncertainty. Students planning a US route should have a Plan B: build skills for GCC and global-remote roles in India, and check visa and salary rules before relying on a US offer.",
+        "why_now": "Multiple outlets (India Today, Times of India, ANI, Gulf News) reported the return figures this week. The story ties directly to student career decisions.",
+        "evergreen": false,
+        "search_queries": [
+          "Indian tech professionals returned from US 2026 H-1B 14,000",
+          "Livemint 15,100 Indian tech professionals returned from US",
+          "H-1B minimum salary rule India engineers"
+        ],
+        "source_titles": [
+          "Is Trump killing H-1B dream? Why nearly 14,000 Indian tech talent returned home in 2026 - India Today",
+          "Thousands of Indian tech professionals returned from US in 2026 amid H-1B visa uncertainty - The Times of India",
+          "15,100 Indian tech professionals returned from US in 2025, up 56%; what is prompting them to move back home? - Livemint"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZF85amVHZktDNmFuOWF5S1JJYWk0TEhlSUVoSGVmYmgtbU1BR3RWUWJkRWNod0FERkc2UVlJZ2FkT1RYd1lHTW9BUHUxa21SUk04Sm1fVFFtUW45aGROaTBqTUN6Z25PNURLY3ZNT0lpeTl1T3BzbmxObWdLbjVPUHVic2hfRVB4enpWakZGVkN5WjlBOURocDJ2Unl2RmtYS0ZaNGR4eGZhcW5EbEtaSmdTVHh0QU1JRWVhNE53OWcxejRn0gHKAUFVX3lxTE9fMTJhTFZjbHk2T01XTXRrOUFBVW5rNFJpdkpETVc3eV9XS0Y3UDZ1ZFBpUk1DcVBQR0lSa0NjZTdudGRHS1NvQ1Y4Q21ocnJ5NzZZMGtMVW9DOXZheFM4d3p1VzZ5VVpRQnhyMDRFdUxyR2Q1dkFTekFjUmFHOXdQaWVHT0hLVVJmV1NUSFdMbEZxUzBMZ2RvRGoxc3NUV3Z4MFh3bGtCamdzaHo2NEVkODZTTnZKNlpfN25oUUhJUVUzMnlhXzZqN3c?oc=5",
+          "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3hlTEh2OUhpTFV6bkNJTXpiMWJGNUs2eFNGdjhGQlpEdzJNclZtZktKNVpJdDJYOGZfX213c3NvR1Q1cWNHOTdHNnBRX2ozeFBFUFBGcVF6VTN0MlBEOE90M2daZDk3UUJDZy1FMzF4emtFbndTZ2J1X2NjSGZ2MEY0ZWFTamk3ZXpLaVUtVzZrWmJ6anl0YjlSSWNqLU1ERnVnQkpqMnlBQ1NLcFZNZkJkZzBjMG9RdGtXaTNuemtuQmhqNE42RXI2amVoNFZmdTYwblZPTmZOeUNsd0p2QnlJM2h6R2pBdW1OVGJCVGo2ZEVleFd6Tlhn0gH_AUFVX3lxTE1YcC1LR0NqcU9DOVNtZmVVbTZ5UUw5bzBSLUZ1cHFjY0YyY3VuQnp3SW4ySUhsbkhwS2lMZjFWMnNURmVuYndIWGJya2JLTDJFamZ3cU9IM3BpOHJlSXk3c2pXQUFtNlZWcFRBNjNwUUFneVJvN1NIc0N4azQyZTZ0U3RwbXF2Q1hsZjhYLXNpQUt3Rzh5eUNURmoxUG5WOFhzUGxJVzZLdzd6MXZFV0pBZDREcEk0eXFjLXVZQjhVc3NfaEduZ1ZBUkVsSEZ5VS1WZW05UlFrV0VHMG1LUEtXMGs0X0hFX05fcGNnQXVyZlk3YW5jamZybFdxT0ppMA?oc=5",
+          "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcUxXZnFXOTUxNWE3WnU4RHF1SkJZbEk2c216bWw1c0dkT2pPX1Naa0tFbm1PTEFmbWd3NldaaEtUQ2tJV1dlaTdaLXBPXzN3Y25qeXZBV3pNMmRUWmpTVjBEVXlCcVVsb082aWtCa2Q5MXdhVTJzdFpMZ2lEZV9lOHJoT08wb0NiWG1kTjUzalpNR3dTQnhmV0RsMTJuN0Q4LUtJUW5pN2REcXF6dFlFMkVXeTVpOFlKN0FJSmhBb21JRm10cG9hX215UUNPZDBualQ1X1dtazZ2MmpJeTl1bXM5dWJLNlppRmgtS180X1nSAfYBQVVfeXFMTjA0MXFMV2Mtc0JvZ2ZMWEtGVE5USGhscnRwYnItNFFSV1lvS29ibDJUNVh4YzhMVkhlQ0EtcFU0SU9PNHE1NmNrWDdxMk03cm9TQms1N3VzNV9Qb25vNkZ4a05rLTZVb0Q1NWQ5bUJYMURKUHZvVHJMb09RaWZ6WEJaeE4wM0VjQkI5S1NUSnFWakMtZnIwSDd1ejZsY09VUDU4QkVRMVh3bkdEM3hGbWV0LVIyaVZ4TElDZ2ZObC05Y29xYThnVUJHQUlZZ05TU3JyTk5QU3g4VVQtZG1JM3BDS1lDaWlJVkdrOU1GOTV2SHl2Wk13?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your US dream needs Plan B",
+        "hook_type": "mistake",
+        "script": "Planning to fly to the US after college? Cute. Here are three reasons you need a Plan B. Number three: people are leaving. TeamLease says about fifteen thousand one hundred Indian professionals returned from the US this year, up fifty-six percent. That's not a trend, that's a damn group exit. Number two: the pay floor jumped. The US Labor Department finalized a rule lifting entry-level H-1B wages from the seventeenth to the thirty-fourth percentile of local pay. Your cheap fresher offer is officially fucked. And number one: India hires too. Xpheno says about seven thousand eight hundred returnees were absorbed by GCCs, the global capability centers, in a year. Learn cloud, AI and system design. Hell, learn all three. Check visa and salary rules before trusting any offer. Relying on a lottery is bullshit. Follow Neural Pulse, before HR says your offer is subject to visa approval, shit.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR US DREAM NEEDS",
+          "big": "PLAN B"
+        },
+        "beats": [
+          {
+            "start": "Planning to fly",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer holding a boarding pass and a lottery ticket, looking doubtfully at a giant airplane made of paperwork, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number three: people",
+            "label": "#3",
+            "image_prompt": "Cartoon crowd of backpack-carrying techies with laptops walking out of an airport arrival gate, waving happily at a tiny Indian flag-colored balloon, cartoon style, no text or logos"
+          },
+          {
+            "start": "Number two: the",
+            "label": "#2",
+            "image_prompt": "Cartoon salary bar rising like a tall ladder while a fresher in an oversized suit tries to jump over it and faceplants, cartoon style, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon glass office tower in an Indian city with developers cheering at desks, a returning engineer being welcomed with a garland and a laptop, cartoon style, no text or logos"
+          },
+          {
+            "start": "Check visa and",
+            "label": "",
+            "image_prompt": "Cartoon engineer with a magnifying glass reading a giant scroll of fine print while a spinning lottery wheel looms behind, cartoon style, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon exhausted HR person sliding an offer letter stamped with a giant question mark across a desk to a nervous graduate, cartoon style, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "Cute",
+          "damn",
+          "fucked",
+          "fifty-six",
+          "bullshit",
+          "Hell",
+          "shit"
+        ],
+        "hot_words": [
+          "Plan B",
+          "fifteen",
+          "fifty-six",
+          "H-1B",
+          "thirty-fourth",
+          "GCCs",
+          "visa",
+          "lottery"
+        ],
+        "description": "About fifteen thousand Indian tech professionals are estimated to have returned from the US this year, and H-1B wage rules just got tougher. If you're a student planning a US route, here's why you need a Plan B built around GCC and global-remote skills.",
+        "hashtags": [
+          "#shorts",
+          "#H1B",
+          "#IndianTech",
+          "#GCC",
+          "#Careers",
+          "#NeuralPulse"
+        ],
+        "caption": "US dream? Build a Plan B first. GCC and remote skills pay off in India too. #H1B #IndianTech #GCC #Careers #NeuralPulse",
+        "sources": [
+          {
+            "title": "American Bazaar: The American dream fades, 15,000 Indian professionals return home",
+            "url": "https://americanbazaaronline.com/2026/12/15/the-american-dream-fades-15000-indian-professionals-return-home-amid-h-1b-curbs-and-us-layoffs-494629/"
+          },
+          {
+            "title": "Business Today: Trump admin hikes H-1B, green card minimum pay",
+            "url": "https://www.businesstoday.in/nri/story/trump-admin-hikes-h-1b-green-card-minimum-pay-to-protect-us-jobs-what-it-means-for-indians-572489-2026-12-11"
+          },
+          {
+            "title": "Business Standard: More Indian techies returning from US (Xpheno data)",
+            "url": "https://www.business-standard.com/immigration/return-of-tech-talent-to-india-rises-as-us-h1b-rules-tighten-126060200525_1.html"
+          }
+        ],
+        "fact_check": [
+          "TeamLease estimates about 15,100 US returnees in 2026, up 56% from about 9,700 in 2025 -> American Bazaar (Dec 15, 2026)",
+          "Xpheno says about 7,800 returnees were absorbed into India's GCC ecosystem over the past 12 months -> American Bazaar",
+          "DOL final rule raises Wage Level I (entry-level) from the 17th to the 34th percentile of local pay -> Business Today (Dec 11, 2026)",
+          "Note: the 14,000 figure in the brief could not be tied to a headcount. CIEL HR gave no number, and the sources disagree on the year for the 15,100 figure (TeamLease says 2026, other reports say Xpheno's 2025). The script therefore credits TeamLease by name. The $100,000 fee is a fee, not a wage floor, so the script doesn't use it as one."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 419,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
