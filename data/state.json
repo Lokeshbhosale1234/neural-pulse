@@ -58233,7 +58233,7 @@
     {
       "id": "97d7a5ad",
       "created_at": "2026-12-22T07:49:26+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Claude Opus 5.6 and Sonnet 5.6 are out: what student developers should check before switching",
         "category": "ai_tools",
@@ -58356,11 +58356,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "short",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "ai_tools"
       },
       "telegram_message_id": 452,
-      "publish_after": null,
+      "publish_after": "2026-12-27T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
