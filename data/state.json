@@ -58373,7 +58373,7 @@
     {
       "id": "2a547b71",
       "created_at": "2026-12-22T07:57:15+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your new laptop still lags when you code: RAM, SSD and heat explained before you buy",
         "category": "gadgets",
@@ -58515,7 +58515,7 @@
         "category": "gadgets"
       },
       "telegram_message_id": 454,
-      "publish_after": null,
+      "publish_after": "2026-12-28T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
