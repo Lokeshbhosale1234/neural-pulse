@@ -58369,6 +58369,161 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "2a547b71",
+      "created_at": "2026-12-22T07:57:15+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your new laptop still lags when you code: RAM, SSD and heat explained before you buy",
+        "category": "gadgets",
+        "angle": "A processor name alone doesn't tell you how a laptop will perform. Check RAM (16GB is a sensible target if you run an IDE, browser and Docker or an emulator), whether the RAM can be upgraded, SSD capacity, and reviews that test sustained performance under heat. On your current laptop, open Task Manager or Activity Monitor to find the real bottleneck before spending money.",
+        "why_now": "Evergreen: students face this whenever they buy a first coding laptop or start heavier projects.",
+        "evergreen": true,
+        "search_queries": [
+          "Android Studio Docker Desktop official minimum and recommended RAM requirements",
+          "laptop thermal throttling sustained performance explained",
+          "soldered RAM vs upgradeable laptop RAM how to check before buying"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your new laptop still lags",
+        "hook_type": "contrarian",
+        "script": "Your new laptop cost a fortune and still lags like shit. Top five checks. Number five: the processor name. Same chip, different cooling, different speed. Hot laptops throttle, so read reviews that test long heavy loads. That sticker is bullshit. Number four: RAM. Google asks for sixteen gigs to run Android's emulator. You bought eight, then added Docker. What the fuck did you expect? Number three: soldered RAM. Some laptops can't be upgraded. Check the spec sheet, or you're stuck with that crap till death. Number two: SSD space. A nearly full drive can slow down. Your node modules are fat as hell. Buy bigger. And number one: before spending, open Task Manager or Activity Monitor on your current laptop. Find what's actually maxed out. Maybe it's Chrome, eating RAM like a damn wedding buffet. Follow Neural Pulse, before your fan takes off.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE YOUR NEW LAPTOP",
+          "big": "LAGS"
+        },
+        "beats": [
+          {
+            "start": "Your new laptop",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer with dark eye circles glaring at a shiny brand new laptop that is frozen solid inside a block of ice, an empty wallet lying open on the desk, messy bedroom at night, bold comic style, no text or logos"
+          },
+          {
+            "start": "Number five: the",
+            "label": "#5",
+            "image_prompt": "Cartoon of a thin laptop sweating and panting like an exhausted marathon runner, steam shooting from its vents, a tiny computer chip with a sad face fanning itself with a hand fan, hot orange background, no text or logos"
+          },
+          {
+            "start": "Number four: RAM.",
+            "label": "#4",
+            "image_prompt": "Cartoon of a tiny overwhelmed laptop being crushed under a giant stack of a smartphone, shipping containers and dozens of floating blank browser windows, the engineer watching with a deadpan face, no text or logos"
+          },
+          {
+            "start": "Number three: soldered",
+            "label": "#3",
+            "image_prompt": "Cartoon wedding ceremony where a memory stick in a groom's garland is welded with a soldering iron to a circuit board, sparks flying, the engineer as a horrified guest, festive Indian wedding decor, no text or logos"
+          },
+          {
+            "start": "Number two: SSD",
+            "label": "#2",
+            "image_prompt": "Cartoon of a bulging overstuffed suitcase shaped like a storage drive, endless brown cardboard boxes bursting out, the engineer sitting on top trying to force it shut, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of the engineer as a detective with a magnifying glass inspecting a laptop screen full of colorful performance graphs, a chubby round browser monster with a napkin feasting on memory sticks at a wedding buffet beside it, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a laptop with its cooling fan spinning like a helicopter rotor, lifting off the desk while the engineer hangs on to the charger cable, papers and chai cup flying, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "bullshit",
+          "sixteen",
+          "fuck",
+          "crap",
+          "hell",
+          "damn"
+        ],
+        "hot_words": [
+          "lags",
+          "cooling",
+          "throttle",
+          "RAM",
+          "sixteen",
+          "soldered",
+          "SSD",
+          "Task",
+          "Activity",
+          "maxed"
+        ],
+        "description": "Your processor sticker won't save you. Five checks on cooling, RAM, upgradeability and SSD space before you buy a coding laptop, plus how to find the bottleneck on the one you already own.",
+        "hashtags": [
+          "#shorts",
+          "#laptop",
+          "#coding",
+          "#developers",
+          "#engineeringstudents",
+          "#techtips"
+        ],
+        "caption": "New laptop, same lag? Check these five things before your wallet cries again. 💻🔥 #coding #laptopbuyingguide #developers #engineeringstudents #techtips #reels",
+        "sources": [
+          {
+            "title": "Run apps on the Android Emulator (system requirements)",
+            "url": "https://developer.android.com/studio/run/emulator.html"
+          },
+          {
+            "title": "Install Docker Desktop on Windows (system requirements)",
+            "url": "https://docs.docker.com/desktop/setup/install/windows-install/"
+          },
+          {
+            "title": "Notebookcheck: Core Ultra 7 155H throttling on smaller laptops",
+            "url": "https://www.notebookcheck.net/Core-Ultra-7-155H-exhibiting-throttling-behavior-by-up-to-25-percent-on-smaller-laptop-models.977246.0.html"
+          },
+          {
+            "title": "Windows Report: Can you upgrade soldered laptop RAM?",
+            "url": "https://windowsreport.com/can-you-upgrade-soldered-laptop-ram/"
+          },
+          {
+            "title": "How-To Geek: Why solid-state drives slow down as you fill them up",
+            "url": "https://www.howtogeek.com/165542/why-solid-state-drives-slow-down-as-you-fill-them-up/"
+          },
+          {
+            "title": "Apple: Check if your Mac needs more RAM in Activity Monitor",
+            "url": "https://support.apple.com/en-la/guide/activity-monitor/actmntr34865/10.14/mac/15.0"
+          },
+          {
+            "title": "Microsoft: Tips to improve PC performance in Windows",
+            "url": "https://support.microsoft.com/help/4002019"
+          }
+        ],
+        "fact_check": [
+          "The same processor can perform differently depending on the laptop's size and cooling -> Notebookcheck",
+          "Hot laptops throttle, so sustained-load reviews matter -> Notebookcheck",
+          "Android Emulator in Android Studio: at least 16 GB RAM for the best experience -> developer.android.com emulator page",
+          "Docker Desktop on Windows lists 8 GB system RAM as a requirement, so an 8 GB laptop running an emulator plus Docker is short on memory -> docs.docker.com",
+          "Some laptops have soldered RAM that can't be upgraded; check the manufacturer's spec sheet -> Windows Report",
+          "A nearly full SSD can slow down -> How-To Geek",
+          "Activity Monitor shows memory pressure, where red means the Mac needs more RAM -> Apple Support",
+          "Task Manager (Ctrl+Shift+Esc) shows CPU, memory and disk usage to find what is slowing a PC -> Microsoft Support"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 454,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
