@@ -58229,6 +58229,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "97d7a5ad",
+      "created_at": "2026-12-22T07:49:26+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Claude Opus 5.6 and Sonnet 5.6 are out: what student developers should check before switching",
+        "category": "ai_tools",
+        "angle": "Don't switch on launch hype. Run the same 3 tasks from your own project on your current model and the new one, then compare correctness, cost, usage limits and refusals. If you do security coursework or bug bounties, check the safeguard rules first and keep a fallback tool.",
+        "why_now": "The launch is in today's Google News and Hacker News lists, with developers debating the stricter safeguards. Confirm the release date is within the last 48 hours before publishing.",
+        "evergreen": false,
+        "search_queries": [
+          "Anthropic Introducing Claude Opus 5.6 and Claude Sonnet 5.6 announcement date pricing",
+          "Claude Opus 5.6 Sonnet 5.6 safeguards cybersecurity restrictions Defense Access",
+          "Claude Sonnet 5.6 free plan availability usage limits India"
+        ],
+        "source_titles": [
+          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+          "Anthropic launches new AI models with stricter safeguards - NewsBytes",
+          "Opus 5.6 and Sonnet 5.6",
+          "Claude won't finish an XSS audit on my own website without \"Defense Access\""
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3dNcHA1NThLRE1GaUR5T3JTc2NzNDZrWU4yR1VPbXBIRlRFUERxS0pSVmdKcUMxSmZCLXFLeEl3TW5fNlNTZHRjQk5CU1Z6ck9LRDFCUkNycmZZcVJaVU1HV21Rc1dITWZNdVZpcnIyTXlKMm1QazFZU1RSNHVKWGx6bEkwdWc0ZERMQ3Z6X3NRMmVramQ4TlItZ3FvMDhMREF3UWZER0tDT0V5eHZjazVn?oc=5",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+        ]
+      },
+      "script": {
+        "title": "Don't Switch Claude Yet",
+        "hook_type": "contrarian",
+        "script": "New Claude Opus and Sonnet dropped. Sit your hyped ass down. Top three checks. Number three: your work. Run three project tasks on old and new. Check correctness and refusals. Benchmarks won't debug your crap. Number two: cost. Same token price, yet Anthropic says new Sonnet costs about ten percent more than before in Claude Code by default. Damn. Holiday double limits on paid plans end January third, so don't trust that shit. And number one: security. Most pentesting and cryptography requests get flagged, usually rerouted to older models. Discover that at midnight? Fucked. Keep a backup tool. Follow Neural Pulse, before Claude flags your homework.",
+        "card": {
+          "top": "TOP 3 CHECKS",
+          "mid": "BEFORE YOU SWITCH TO",
+          "big": "NEW CLAUDE"
+        },
+        "beats": [
+          {
+            "start": "New Claude Opus",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired Indian software engineer with dark eye circles, holding a cup of chai, yanking an overexcited college student back down into a hostel chair by the backpack while a shiny new robot bursts out of a gift box, confetti everywhere, no text or logos"
+          },
+          {
+            "start": "Number three: your",
+            "label": "#3",
+            "image_prompt": "Cartoon style: two robots, one old and dusty, one shiny and smug, sitting an exam side by side at college desks, a student invigilator with a red pen comparing their answer sheets, bugs crawling over the papers, no text or logos"
+          },
+          {
+            "start": "Number two: cost.",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a broke college student staring in horror at a very long blank receipt spilling out of a laptop, an empty wallet with a moth flying out, a cheerful robot shopkeeper holding a price tag with no writing, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a robot bouncer at a nightclub rope stopping a hoodie-wearing student with a laptop and a giant padlock, pointing them toward an older grandpa robot with a walking stick, night scene, no text or logos"
+          },
+          {
+            "start": "Discover that at",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a panicking student at a hostel desk at midnight, hair standing up, wall clock with both hands at twelve, laptop showing a big red stop hand, cold instant noodles and crumpled notes all around, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: the tired Indian software engineer deadpan at a desk, sipping chai, while a suspicious robot behind holds a student's homework notebook at arm's length with tongs and plants a red flag on it, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "crap",
+          "Damn",
+          "shit",
+          "flagged",
+          "midnight",
+          "Fucked"
+        ],
+        "hot_words": [
+          "Claude",
+          "correctness",
+          "refusals",
+          "cost",
+          "January",
+          "security",
+          "cryptography",
+          "flagged",
+          "backup"
+        ],
+        "description": "Claude Opus 5.6 and Sonnet 5.6 are out, but don't switch on hype. Run three tasks from your own project on your current and new model, compare correctness, cost, usage limits and refusals, and check the safeguard rules if you do security or cryptography work.",
+        "hashtags": [
+          "#shorts",
+          "#Claude",
+          "#AI",
+          "#coding",
+          "#cybersecurity",
+          "#students"
+        ],
+        "caption": "New Claude dropped. Test it on YOUR code before you simp for it. 🧪\n#ClaudeAI #CodingStudents #DevLife #CyberSecurity #NeuralPulse",
+        "sources": [
+          {
+            "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, 21 Dec 2026)",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          },
+          {
+            "title": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography (The Next Web)",
+            "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards"
+          }
+        ],
+        "fact_check": [
+          "Opus 5.6 and Sonnet 5.6 launched on 21 December 2026 -> Anthropic announcement",
+          "API token prices match the previous versions (Sonnet $2/$10 and Opus $4/$20 per million input/output tokens) -> Anthropic announcement",
+          "Sonnet 5.6 costs about 10% more than Sonnet 5.5 at default levels in Claude Code. This does not mean every task or every surface costs more -> Anthropic announcement",
+          "Eligible paid plans get up to 2x usage from 21 December to 3 January, 4 p.m. PT (early 4 January in India). Free plans are not listed -> Anthropic announcement",
+          "Most cybersecurity work, including penetration testing and reverse engineering, is flagged. Secure software development should work as usual -> Anthropic announcement",
+          "Classifiers cover most cryptography. Flagged requests are usually redirected to an earlier model and the user is notified. API developers have to enable this fallback -> Anthropic announcement",
+          "The cybersecurity classifiers are the same as on Opus 5.5 and Sonnet 5.5, so the security restriction is not new with this launch -> Anthropic announcement",
+          "Production note, not in the script: Sonnet 5.6 is the default for free users, so free app users may already be on it -> Anthropic announcement",
+          "The 'three tasks' test and the backup tool are editorial advice, not Anthropic claims"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 452,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
