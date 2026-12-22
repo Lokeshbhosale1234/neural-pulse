@@ -56950,6 +56950,157 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "24c51dc7",
+      "created_at": "2026-12-22T01:43:15+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your ₹10 LPA offer isn't ₹83,000 a month: how to read a CTC breakup",
+        "category": "jobs_careers",
+        "angle": "Before accepting, ask for the written salary breakup and split it into four buckets: monthly fixed pay, performance-linked variable pay, deferred or conditional benefits (employer PF, gratuity, insurance), and one-time or locked money (joining bonus, retention bonus, ESOPs). Estimate in-hand pay from fixed pay minus PF and applicable taxes, check any clawback or bond clauses, and compare offers on that figure rather than headline CTC.",
+        "why_now": "An evergreen question for anyone facing campus placements or a first offer. The gap between CTC and take-home pay often only becomes clear with the first salary slip.",
+        "evergreen": true,
+        "search_queries": [
+          "CTC vs in-hand salary India breakup freshers PF gratuity variable pay",
+          "India new labour codes 50% wage definition effect on take-home salary PF gratuity",
+          "income tax slabs new regime India FY 2026-27 salaried rebate standard deduction"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your 10 LPA is lying",
+        "hook_type": "shock_stat",
+        "script": "Your ten LPA offer is not eighty-three thousand a month. Top four buckets proving your ass got marketed to. Number four: one-time and locked money. Joining bonus, retention bonus, ESOPs. Leave early, and HR may want that shit back. Number three: benefits, not cash. Employer PF, insurance, gratuity. Gratuity usually needs five years. You can't survive five damn standups. Number two: variable pay. Tied to performance, yours or the company's. Basically a horoscope with bullshit KPIs. And number one: fixed monthly pay. Subtract your PF and taxes. That's your real money. The rest is fucking decoration. Income tax on ten lakh salary, new regime? Zero. Get the written breakup, check bonds and clawbacks, and compare in-hand, not headline crap. Follow Neural Pulse, before your relatives divide ten lakh by twelve and ask for a loan.",
+        "card": {
+          "top": "TOP 4 BUCKETS",
+          "mid": "YOUR 10 LPA IS NOT",
+          "big": "₹83K/MONTH"
+        },
+        "beats": [
+          {
+            "start": "Your ten LPA",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer with dark eye circles holding a giant shiny golden gift box that is completely hollow inside, a single small coin falling out, cramped office cubicle, bold colors, no text or logos"
+          },
+          {
+            "start": "Number four: one-time",
+            "label": "#4",
+            "image_prompt": "Cartoon of a new employee happily hugging a fat bag of money while a long elastic bungee cord tied to the bag stretches back to a grinning HR manager's desk, about to snap it away, no text or logos"
+          },
+          {
+            "start": "Number three: benefits,",
+            "label": "#3",
+            "image_prompt": "Cartoon of a hungry young office worker pressing their face against a locked glass vault filled with a piggy bank, an umbrella and a gold trophy, a huge dusty calendar with blank pages and cobwebs beside it, no text or logos"
+          },
+          {
+            "start": "Number two: variable",
+            "label": "#2",
+            "image_prompt": "Cartoon of a manager dressed as a fortune teller gazing into a glowing crystal ball filled with coins and bar charts, a nervous employee sitting across the table with empty hands out, purple mystical office, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a software engineer calmly holding a small plain stack of cash in a spotlight while a mountain of glittery confetti, balloons and fake cardboard gold bars collapses behind them, no text or logos"
+          },
+          {
+            "start": "Income tax on",
+            "label": "",
+            "image_prompt": "Cartoon of a suspicious young engineer with a huge magnifying glass inspecting a very long blank paper contract that unrolls across the floor, tiny metal chains and hooks hidden in its folds, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a crowd of cheerful Indian relatives squeezing through an apartment door with sweets and calculators, surrounding a terrified young engineer clutching a nearly empty wallet, warm colors, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "shit",
+          "damn",
+          "bullshit",
+          "fucking",
+          "Zero",
+          "crap",
+          "loan"
+        ],
+        "hot_words": [
+          "LPA",
+          "CTC",
+          "ESOPs",
+          "gratuity",
+          "variable",
+          "fixed",
+          "Zero",
+          "breakup",
+          "clawbacks",
+          "in-hand"
+        ],
+        "description": "Your ₹10 LPA CTC isn't ₹83,000 in your bank every month. Here's how to split an offer into one-time money, benefits, variable pay and fixed pay before you accept. Get the written salary breakup and read the bond and clawback clauses.",
+        "hashtags": [
+          "#shorts",
+          "#salary",
+          "#CTC",
+          "#placements",
+          "#freshers",
+          "#techcareers"
+        ],
+        "caption": "10 LPA ≠ ₹83K a month. Ask for the written breakup before you say yes. 💸 #CTC #salary #placements #freshers #techjobs",
+        "sources": [
+          {
+            "title": "Masai School: CTC vs In Hand Salary, how to compare two job offers",
+            "url": "https://www.masaischool.com/blog/how-to-compare-job-offers-ctc-vs-in-hand/"
+          },
+          {
+            "title": "Labour Ministry: Code on Social Security, 2020",
+            "url": "https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf"
+          },
+          {
+            "title": "PIB: No income tax on annual income up to ₹12 lakh under new tax regime",
+            "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2098406&reg=3&lang=2"
+          },
+          {
+            "title": "ClearTax: New tax regime (no change in Budget 2026)",
+            "url": "https://cleartax.in/c/section-115bac-for-new-tax-regime"
+          },
+          {
+            "title": "Sudhir Rao: Employer recovery of joining bonus",
+            "url": "https://sudhirrao.com/insights/employer-recovery-joining-bonus-after-one-year-legal-answers"
+          },
+          {
+            "title": "Zoho Payroll: Employees' Provident Fund guide",
+            "url": "https://www.zoho.com/in/payroll/academy/taxes-and-compliance/employees-provident-fund.html"
+          }
+        ],
+        "fact_check": [
+          "₹10,00,000 divided by 12 is about ₹83,333, but CTC includes items not paid monthly -> Masai School",
+          "Employer PF, gratuity and insurance can be counted in CTC without reaching your monthly bank credit -> Masai School, Zoho Payroll",
+          "Employee PF contribution is deducted from salary -> Zoho Payroll",
+          "Permanent employees generally need five years of continuous service for gratuity; exceptions include death and disablement, and fixed-term employees qualify after one year -> Code on Social Security, PIB factsheet",
+          "Variable pay is conditional on performance and not guaranteed -> Masai School",
+          "Joining bonuses can be recoverable if you leave early, depending on the clause -> Sudhir Rao",
+          "New regime: a salaried person with ₹10 lakh salary and no other special-rate income pays zero income tax, since the threshold is ₹12.75 lakh including the ₹75,000 standard deduction -> PIB (Budget 2025-26), ClearTax (unchanged in Budget 2026). Professional tax may still apply in some states"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 443,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
