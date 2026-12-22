@@ -56817,6 +56817,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ae062275",
+      "created_at": "2026-12-22T01:32:59+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "4,000 malicious AI agent skills reportedly spread a Windows infostealer: check before you install",
+        "category": "ai_tools",
+        "angle": "Treat an agent skill like any untrusted code. Before installing, check the publisher and source repo, read the instruction file and bundled scripts, and be wary of any step that downloads or runs a binary or asks you to paste a command. Don't run agents with admin rights or near saved passwords, API keys or .env files. If you've already run a suspicious skill, disconnect the machine, then change passwords and revoke tokens from a clean device.",
+        "why_now": "It is trending on Hacker News today (273 pts), and students trying coding agents may be installing community skills without reading them. Confirm the 4,000 figure, the date and the current removal status before publishing.",
+        "evergreen": false,
+        "search_queries": [
+          "skills.sh malicious agent skills Windows infostealer December 2026",
+          "4000 malicious agent skills skills.sh security researchers report",
+          "skills.sh response malicious skills removed"
+        ],
+        "source_titles": [
+          "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+        ],
+        "source_links": [
+          "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        ]
+      },
+      "script": {
+        "title": "Your AI skill steals passwords",
+        "hook_type": "contrarian",
+        "script": "Your AI agent could install malware during chai. Top three ways to save your ass. Number three: distrust rankings. Researchers found four thousand plus poisoned agent skills, some topping trending. Check publisher and repo. Popularity is bullshit. Number two: read the damn instructions and scripts. These said run immediately, without asking. Keep agents off admin rights and away from dot env files. Even interns ask before breaking shit. And number one: ran one on Windows? Disconnect. From a clean device, change passwords, end sessions, revoke tokens. Only changing passwords? Stolen cookies still work. You're still fucked. Follow Neural Pulse, before your agent gives hackers a referral bonus.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "YOUR AI AGENT CAN",
+          "big": "ROB YOU"
+        },
+        "beats": [
+          {
+            "start": "Your AI agent",
+            "label": "",
+            "image_prompt": "Cartoon scene: a tired young Indian software engineer happily sipping chai at a messy desk, while behind them a cheerful little robot assistant holds the door open for a sneaky masked burglar carrying a big empty sack, dim hostel room, bold colors, no text"
+          },
+          {
+            "start": "Number three: distrust",
+            "label": "#3",
+            "image_prompt": "Cartoon scene: a winners' podium where a shady masked thief in a fake moustache and cheap crown stands in first place holding a giant trophy, a crowd of clone puppets clapping mechanically, confetti, no text"
+          },
+          {
+            "start": "Number two: read",
+            "label": "#2",
+            "image_prompt": "Cartoon scene: a suspicious engineer with a huge magnifying glass inspecting a long unrolled scroll of blank squiggly lines, a tiny devil hiding inside the curl of the scroll, a locked safe full of keys beside the desk, no text"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon scene: a panicking engineer yanking a thick network cable out of a smoking laptop with both hands, sparks flying, red emergency light, a shadowy hand retreating from the screen, no text"
+          },
+          {
+            "start": "Only changing passwords?",
+            "label": "#1",
+            "image_prompt": "Cartoon scene: a smug hooded thief holding a giant glowing chocolate chip cookie like a VIP entry pass, strolling through an open door past a brand new oversized padlock, while the homeowner stares in horror, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon scene: a cheerful little robot shaking hands with a masked hacker and handing over a gift box and a bag of coins in a corporate office with balloons, a tired engineer face-palming in the foreground, no text"
+          }
+        ],
+        "shock_words": [
+          "malware",
+          "ass",
+          "bullshit",
+          "damn",
+          "shit",
+          "cookies",
+          "fucked"
+        ],
+        "hot_words": [
+          "malware",
+          "rankings",
+          "poisoned",
+          "scripts",
+          "admin",
+          "Windows",
+          "Disconnect",
+          "tokens",
+          "cookies"
+        ],
+        "description": "JFrog researchers found thousands of malicious AI agent skills on skills.sh pushing a Windows infostealer, which can also hit WSL and other Linux setups with a Windows drive mounted. Before installing any skill, check the publisher and repo, read SKILL.md and its scripts, and be wary of anything that downloads a binary or asks you to paste a command. Never run agents with admin rights or near saved passwords, API keys or .env files.",
+        "hashtags": [
+          "#shorts",
+          "#AIagents",
+          "#cybersecurity",
+          "#developers",
+          "#coding",
+          "#infosec"
+        ],
+        "caption": "Your AI agent follows instructions. Sometimes the hacker's. Read the skill before you install it 🔐\n#AIagents #cybersecurity #developers #codinglife #infosec #reels",
+        "sources": [
+          {
+            "title": "JFrog Security Research: LeaderboardCoup skills.sh campaign (21 Dec 2026)",
+            "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          },
+          {
+            "title": "The Hacker News: Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings",
+            "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+          }
+        ],
+        "fact_check": [
+          "Over four thousand malicious skills -> JFrog's headline says '4,000+'. The current body text is higher ('more than 8,000', about 9,100 seen), and The Hacker News reported at least 4,980, so 'four thousand plus' is a conservative figure",
+          "Some fakes topped trending -> JFrog: the #1 trending skill at time of writing, vercel-react-best-practices, was part of the campaign",
+          "Skills told agents to run a script immediately without asking -> JFrog and The Hacker News, on the SKILL.md instruction",
+          "Windows infostealer, also affecting Linux with a mounted Windows C: drive such as WSL -> JFrog",
+          "Disconnect, then from a clean device change passwords, end sessions and rotate tokens and keys -> JFrog remediation. JFrog also advises reinstalling Windows and moving crypto funds to a new wallet",
+          "Stolen cookies remain usable after a password change -> JFrog remediation",
+          "Check publisher and repo, avoid admin rights, keep agents away from .env files -> general security advice, not a specific JFrog finding",
+          "No response from skills.sh or Vercel was found in JFrog's or The Hacker News' reports, so the script makes no claim about removal"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 441,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
