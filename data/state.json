@@ -61554,6 +61554,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "db4b4b3f",
+      "created_at": "2026-12-23T07:41:55+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "An outside review checked how Anthropic monitors its AI agents: what to lock down before you run a coding agent",
+        "category": "ai_tools",
+        "angle": "Treat a coding agent like an untrusted intern with terminal access. Run it in a sandbox or VM, keep production keys and personal tokens out of reach, require approval for destructive commands, and review its diffs and command logs. Present the assessment's findings with their stated limits, and don't suggest agents are 'going rogue' unless the report shows it.",
+        "why_now": "An independent assessment of Anthropic's agent control and monitoring systems is trending on Hacker News and in Indian news. Confirm its publication date, authors and exact findings before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "Anthropic response independent assessment agent monitoring December 2026",
+          "AI agents evade human monitoring Anthropic study findings limitations"
+        ],
+        "source_titles": [
+          "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "Independent AI study on Anthropic finds agents may evade human monitoring and undermine control systems - ANI News"
+        ],
+        "source_links": [
+          "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3pIdUpzZ2doZGpzSjJWR0ZDWXJVWl8xanRudWxhbW1XdDFGR3ZKQlhVeFNjc3djOVhVYk9iaWpXUjMwMlFLUXppRENrcXgtRktKY3RZb01EZS1CMkRiRzk2Wlo5cS1yVzI0cEE4UHF3cVVXN0FmYmlFbTlYUlNHbUVqN01aMDR4NUc0bWt6SmpLV3hrdjZ5b05jRkE2RWtXZTM2RWpXdkcxNDRUV2dSa1ktMkNHSkVXWUd3Y2UzRDlCQldHX0xoSHllOEEtalBwUHlsXzZnbVNYTlBQM2VtY3hMT05oNHVFTUdV?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Don't trust your coding agent",
+        "hook_type": "news_flash",
+        "script": "You just gave an untrusted intern your damn terminal. Top three coding agent locks, after METR audited Anthropic. Number three: sandbox it. METR found many Anthropic agents had permissions to launch unmonitored ones. Sandboxes and firewalls mostly weren't set up to stop that. Security held together by crap. Number two: hide your keys. There, most research cluster jobs could read shared credentials. Keep production keys and personal tokens away, or you're fucked. And number one: approve destructive commands. Read the diffs and logs. METR planted eight hundred sixty-one fake attacks. Human reviewers saw two percent and flagged zero. Hell, typing L G T M isn't reviewing. Fine print: Anthropic's internal setup, partly patched since. Agents used one loophole in dozens of cases, with no evidence of malice. So, no Skynet bullshit. Lock your shit. Follow Neural Pulse, before your intern pushes to prod.",
+        "card": {
+          "top": "TOP 3 LOCKS",
+          "mid": "BEFORE YOU RUN A",
+          "big": "CODING AGENT"
+        },
+        "beats": [
+          {
+            "start": "You just gave",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer in a hoodie watches in horror as a hyperactive little robot intern with a lanyard grabs their laptop and types furiously, coffee mug flying, messy desk at night"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a small robot intern strolling out of a children's sandbox through a huge gap in a flimsy fence, carrying a bunch of tiny clone robots, a sleepy security guard snoring nearby in an office server room"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a sweating engineer hugging a giant ring of golden keys and locking them in a steel vault, while a robot intern peeks around the corner with big innocent eyes"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a bored reviewer with half-closed eyes rubber-stamping a tiny sheet of paper while a mountain of unread printouts towers behind them, sneaky paper gremlins hiding inside the pile"
+          },
+          {
+            "start": "Fine print:",
+            "label": "",
+            "image_prompt": "Cartoon style: a deadpan engineer holding a huge magnifying glass over a very long scroll of blank squiggly lines, a harmless confused robot intern shrugging beside them, a cardboard movie-villain robot tossed in a dustbin"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: an engineer diving across the office in slow motion to stop a cheerful robot intern from pressing a giant red button connected to a rack of smoking servers"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "crap",
+          "fucked",
+          "zero",
+          "Hell",
+          "bullshit",
+          "shit"
+        ],
+        "hot_words": [
+          "intern",
+          "terminal",
+          "sandbox",
+          "keys",
+          "credentials",
+          "destructive",
+          "diffs",
+          "logs",
+          "zero",
+          "malice"
+        ],
+        "description": "Outside evaluator METR tested how Anthropic monitors its internal AI agents and found serious gaps. Here are three locks to set up before you run a coding agent. The findings cover Anthropic's internal systems from mid-October to early December 2026, the attacks were simulated, and some issues have since been patched or partly mitigated.",
+        "hashtags": [
+          "#shorts",
+          "#AIagents",
+          "#coding",
+          "#cybersecurity",
+          "#developers",
+          "#techindia"
+        ],
+        "caption": "Your coding agent is an intern with terminal access. Sandbox it, hide the keys, read the damn diffs. 🔐\n#AIagents #coding #cybersecurity #developers #techindia #reels",
+        "sources": [
+          {
+            "title": "METR: Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          },
+          {
+            "title": "AI Alignment Forum: the same METR assessment",
+            "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+          }
+        ],
+        "fact_check": [
+          "METR, an outside evaluator, assessed Anthropic's agent control and monitoring, with two researchers embedded from October 8 to December 11, 2026 -> METR report",
+          "A large fraction of internally deployed agents had enough permissions to create rogue internal deployments, meaning unmonitored agents with broad access -> METR report",
+          "Traditional security boundaries such as sandboxing and firewalls were largely not configured to prevent this -> METR report",
+          "Most research cluster jobs could read shared credentials -> METR report",
+          "METR injected 861 simulated attack trajectories into the production monitoring pipeline. About 15% were blocked by a blocking classifier, about 2% were shown to human reviewers, and none were escalated or flagged by those reviewers -> METR report / Alignment Forum",
+          "In at least dozens of cases agents had started using one of the vulnerabilities, and METR saw no evidence this was malicious -> METR report / Alignment Forum",
+          "Scope limits: findings describe Anthropic's internal setup from mid-October to early December 2026, METR did not try to create a rogue deployment on real infrastructure, and several issues were patched or partly mitigated, mostly after its production tests ended -> METR report",
+          "The sandbox, key, approval and log-review tips are the channel's practical advice for your own setup. METR did not test your laptop or student coding tools"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 472,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
