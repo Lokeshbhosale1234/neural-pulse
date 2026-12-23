@@ -61690,6 +61690,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "4941d4c7",
+      "created_at": "2026-12-23T07:53:29+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your first job offer may come with a bond: what to check before you sign",
+        "category": "jobs_careers",
+        "angle": "Before signing, check the bond amount, lock-in period, whether the amount reduces for each month served, what training cost it claims to recover, and whether the company wants your original certificates or a blank cheque. Ask for the terms in writing before accepting. A bond isn't automatically enforceable or automatically void, so get legal advice before breaking one.",
+        "why_now": "Evergreen: freshers face this whenever they receive offers, and it complements the earlier notice period and CTC explainers without repeating them.",
+        "evergreen": true,
+        "search_queries": [
+          "employment bond enforceability India Section 27 Section 74 Indian Contract Act freshers",
+          "Indian court ruling employment bond training cost recovery employee",
+          "employer retaining original certificates India legal position employee"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Read this before signing bond",
+        "hook_type": "shock_stat",
+        "script": "Your first job offer might hide a damn leash. Top five checks before you sign. Number five: the amount. Two lakh to quit? Your bank balance just shit itself. Number four: lock-in. Three years? That's jail with a crappy lanyard. Number three: does it shrink every month you serve? If not, month thirty-five could cost like day one. Bullshit. Number two: what training are they recovering? Get it itemised. One PowerPoint isn't worth your ass. And number one: original certificates or a blank cheque. Marksheets aren't hostages. A signed blank cheque given for payment can be filled in later. Proving you don't owe it? Your fucking problem. Get terms in writing before accepting. Bonds aren't automatically valid or void. Ask a lawyer before breaking yours. Follow Neural Pulse, before HR wants your kidney.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE YOU SIGN THAT",
+          "big": "JOB BOND"
+        },
+        "beats": [
+          {
+            "start": "Your first job",
+            "label": "",
+            "image_prompt": "Cartoon of an excited fresh graduate holding a job offer envelope, unaware that a long dog leash runs from the envelope to a grinning office manager hiding behind a cubicle wall, bright flat colours"
+          },
+          {
+            "start": "Number five: the",
+            "label": "#5",
+            "image_prompt": "Cartoon of a terrified young employee staring into an empty wallet with a moth flying out, while a giant heavy money bag hangs over their head on a fraying rope in a grey office"
+          },
+          {
+            "start": "Number four: lock-in.",
+            "label": "#4",
+            "image_prompt": "Cartoon office cubicle built like a jail cell, a tired young developer behind the bars wearing an oversized lanyard as a chain, a calendar with many crossed-out days on the wall"
+          },
+          {
+            "start": "Number three: does",
+            "label": "#3",
+            "image_prompt": "Cartoon of an exhausted employee with a long beard crawling toward an office exit door, while an accountant holds up the same enormous unshrunk boulder of debt that was there on day one"
+          },
+          {
+            "start": "Number two: what",
+            "label": "#2",
+            "image_prompt": "Cartoon training room with one dusty projector showing a blank slide, a bored trainer asleep in a chair, and a manager handing a shocked fresher a ridiculously long bill"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon HR villain locking a fresher's rolled certificates inside a giant bank vault while dangling a blank slip of paper and a pen, the fresher clutching their head in panic"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a tired sarcastic Indian software engineer with a coffee mug, shielding their side protectively as a smiling HR person approaches with a medical cooler box and a clipboard"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "shit",
+          "crappy",
+          "Bullshit",
+          "ass",
+          "hostages",
+          "cheque",
+          "fucking"
+        ],
+        "hot_words": [
+          "bond",
+          "amount",
+          "lock-in",
+          "shrink",
+          "training",
+          "certificates",
+          "cheque",
+          "writing",
+          "lawyer"
+        ],
+        "description": "Got a job offer with a bond? Check the amount, lock-in, monthly reduction, training cost and any demand for original certificates or a blank cheque. In 2025, the Supreme Court upheld a public sector bank's ₹2 lakh bond for leaving before three years, so get legal advice on your own terms before breaking one (this video is general information, not legal advice).",
+        "hashtags": [
+          "#shorts",
+          "#jobbond",
+          "#freshers",
+          "#placements",
+          "#careertips",
+          "#NeuralPulse"
+        ],
+        "caption": "Offer letter in one hand, bond in the other? Check these five things before your signature does something stupid. General info, not legal advice.\n#jobbond #freshers #placements #careertips #NeuralPulse",
+        "sources": [
+          {
+            "title": "Bar and Bench: Supreme Court decides on enforceability of employment bonds",
+            "url": "https://www.barandbench.com/amp/story/law-firms/view-point/supreme-court-decides-on-enforceability-of-employment-bonds"
+          },
+          {
+            "title": "LiveLaw: Vijaya Bank & Anr vs Prashant B Narnaware, 2025 LiveLaw (SC) 565",
+            "url": "https://www.livelaw.in/supreme-court/2025-livelaw-sc-565-vijaya-bank-anr-vs-prashant-b-narnaware-292284"
+          },
+          {
+            "title": "Bar and Bench: Legality and enforcement of employment bonds",
+            "url": "https://www.barandbench.com/view-point/legality-and-enforcement-of-employment-bonds"
+          },
+          {
+            "title": "LiveLaw: Blank cheque voluntarily signed and handed over towards payment attracts presumption under Section 139",
+            "url": "https://livelaw.in/supreme-court/blank-cheque-voluntarily-signed-handed-over-by-drawer-towards-payment-attracts-presumption-under-s139-ni-act-supreme-court-250187"
+          }
+        ],
+        "fact_check": [
+          "Bonds are not automatically void: in Vijaya Bank v. Narnaware (2025), the Supreme Court upheld a three-year minimum service clause with ₹2 lakh liquidated damages and held it did not violate Section 27 -> Bar and Bench, LiveLaw",
+          "Bonds are not automatically enforceable as written: recovery of a stipulated sum is subject to Section 74 reasonable compensation, and unreasonable terms can be challenged on public policy grounds -> Bar and Bench, Legality and enforcement of employment bonds",
+          "A signed blank cheque voluntarily given towards a payment can be filled in later and still attracts the Section 139 presumption, which the signer has to rebut (Bir Singh v. Mukesh Kumar, 2019) -> LiveLaw",
+          "'Two lakh', 'three years' and 'month thirty-five' are illustrative examples of bond terms, not typical or legal figures. 'Could cost like day one' applies to a contract with no reduction clause, and a court may award less",
+          "'Marksheets aren't hostages' is the channel's opinion and a prompt to question the demand. No ruling specific to private employers holding certificates was verified"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 474,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
