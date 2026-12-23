@@ -60401,7 +60401,7 @@
     {
       "id": "bfb4207a",
       "created_at": "2026-12-23T01:40:28+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why deleting a leaked API key from GitHub doesn't make it safe",
         "category": "coding_skills",
@@ -60528,11 +60528,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "short",
-        "slot": "12:30",
+        "slot": "21:00",
         "category": "coding_skills"
       },
       "telegram_message_id": 463,
-      "publish_after": null,
+      "publish_after": "2026-12-28T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
