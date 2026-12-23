@@ -60268,7 +60268,7 @@
     {
       "id": "1c2ce496",
       "created_at": "2026-12-23T01:33:07+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Forward Deployed Engineer jobs are up 60-fold: what the role is and how freshers can build towards it",
         "category": "jobs_careers",
@@ -60384,11 +60384,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 461,
-      "publish_after": null,
+      "publish_after": "2026-12-28T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
