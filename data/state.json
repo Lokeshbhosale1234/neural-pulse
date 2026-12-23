@@ -60397,6 +60397,150 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "bfb4207a",
+      "created_at": "2026-12-23T01:40:28+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why deleting a leaked API key from GitHub doesn't make it safe",
+        "category": "coding_skills",
+        "angle": "A key removed in a new commit can still be read in Git history, and bots scan public repos for exposed secrets. Give the fix in order: revoke or rotate the key first, check usage and billing, then clean the history. To prevent it, keep secrets in environment variables, add .env to .gitignore before the first commit, keep keys out of frontend code, turn on secret scanning with push protection, and set spending limits or alerts where the provider offers them.",
+        "why_now": "Evergreen: students regularly push college and side projects to public GitHub to impress recruiters, often using paid AI or cloud API keys.",
+        "evergreen": true,
+        "search_queries": [
+          "GitHub docs removing sensitive data from a repository revoke secret history",
+          "GitHub secret scanning push protection public repositories docs",
+          "research how quickly leaked API keys on public GitHub are exploited"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Deleted API key? Still leaked.",
+        "hook_type": "mistake",
+        "script": "Deleted your leaked API key from GitHub? Your ass is still exposed. Git history remembers it, like a damn relative. Bots scan public repos. Researchers saw leaked AWS keys abused within five minutes. Your biryani takes longer. First, revoke or rotate the key. Check usage and billing, before that shit eats your stipend. Then clean the history. Clones and forks may keep copies. Fucking wonderful. Next time, secrets go in environment variables, never frontend code. Add dot env to gitignore before commit one. Turn on secret scanning and push protection. Set spending limits or alerts, if offered. Boring as hell. Follow Neural Pulse, before a bot empties your card.",
+        "card": {
+          "top": "YOU DELETED THE KEY",
+          "mid": "BUT GIT",
+          "big": "REMEMBERS"
+        },
+        "beats": [
+          {
+            "start": "Deleted your leaked",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer in a hoodie smugly tossing a giant golden key into a trash can in a messy hostel room, while an identical glowing copy of the key floats right behind their head, bold comic style, no text or logos"
+          },
+          {
+            "start": "Git history remembers it,",
+            "label": "",
+            "image_prompt": "Cartoon of a nosy elderly relative sitting on a sofa, flipping through a huge dusty photo album where every page shows the same golden key, while a young developer cringes beside them, warm living room, no text or logos"
+          },
+          {
+            "start": "Bots scan public repos.",
+            "label": "",
+            "image_prompt": "Cartoon swarm of small greedy robots with magnifying glasses rushing into a glass-walled library and grabbing a shiny golden key within seconds, a large stopwatch on the wall without numbers, a delivery rider with a food bag still far away in the background, no text or logos"
+          },
+          {
+            "start": "First, revoke or rotate",
+            "label": "STEP 1",
+            "image_prompt": "Cartoon developer frantically changing the lock on a huge vault door while a robot outside holds an old key that no longer fits, then a long blank receipt spilling from a machine beside an empty piggy bank, no text or logos"
+          },
+          {
+            "start": "Then clean the history.",
+            "label": "STEP 2",
+            "image_prompt": "Cartoon developer in rubber gloves scrubbing a long ancient scroll with a mop, while several photocopies of the same scroll fly out of the window behind them, exasperated face, no text or logos"
+          },
+          {
+            "start": "Next time, secrets go",
+            "label": "PREVENT",
+            "image_prompt": "Cartoon developer locking a golden key inside a sturdy safe under the desk, a muscular security guard blocking a parcel carrying another key at the office door, a piggy bank wearing a helmet on the desk, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon robot wearing sunglasses happily swiping a payment card and pushing a shopping cart piled with computer hardware, while a horrified young developer watches an empty wallet with a moth flying out, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "five",
+          "shit",
+          "Fucking",
+          "hell"
+        ],
+        "hot_words": [
+          "leaked",
+          "exposed",
+          "history",
+          "Bots",
+          "five",
+          "revoke",
+          "rotate",
+          "billing",
+          "gitignore",
+          "protection"
+        ],
+        "description": "Deleting a leaked API key in a new commit doesn't remove it from Git history. Revoke or rotate it first, check usage and billing, then clean up, and set up push protection so it doesn't happen again.",
+        "hashtags": [
+          "#shorts",
+          "#github",
+          "#apikey",
+          "#cybersecurity",
+          "#coding",
+          "#developers"
+        ],
+        "caption": "You deleted the key. Git kept the receipts. 💀 Revoke first, cry later.\n#github #apikey #cybersecurity #codinglife #developers #techindia",
+        "sources": [
+          {
+            "title": "GitHub Docs: Removing sensitive data from a repository",
+            "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+          },
+          {
+            "title": "Unit 42: EleKtra-Leak cryptojacking using exposed IAM keys",
+            "url": "https://unit42.paloaltonetworks.com/malicious-operations-of-exposed-iam-keys-cryptojacking/"
+          },
+          {
+            "title": "GitHub Docs: About push protection",
+            "url": "https://docs.github.com/en/code-security/concepts/secret-security/about-push-protection"
+          },
+          {
+            "title": "Git documentation: gitignore",
+            "url": "https://git-scm.com/docs/gitignore"
+          },
+          {
+            "title": "OpenAI Help: Best practices for API key safety",
+            "url": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety"
+          }
+        ],
+        "fact_check": [
+          "A secret removed by a new commit stays in earlier Git history, and GitHub says to revoke or rotate it first -> GitHub Docs, removing sensitive data",
+          "Rewriting history does not clean other people's clones, and forks can keep the commit accessible -> GitHub Docs, removing sensitive data",
+          "Attackers detected and used AWS keys exposed on public GitHub within five minutes (2023 research, one campaign, not a guaranteed timing for every key) -> Unit 42 EleKtra-Leak",
+          "Push protection blocks pushes containing detected secrets. It is on by default for user accounts pushing to public repos, while repository-level protection must be enabled and it can be bypassed -> GitHub Docs, about push protection",
+          ".gitignore does not affect files already tracked, so add .env before the first commit -> git-scm gitignore docs",
+          "Keep keys out of client-side code, use environment variables and set spend limits or alerts. Alerts alone do not stop usage -> OpenAI API key safety article"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 463,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
