@@ -60264,6 +60264,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1c2ce496",
+      "created_at": "2026-12-23T01:33:07+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Forward Deployed Engineer jobs are up 60-fold: what the role is and how freshers can build towards it",
+        "category": "jobs_careers",
+        "angle": "Explain the job in plain terms: an engineer who works directly with customers to get software or AI working on their real problems. Show the skill mix (coding, APIs, data, LLM integration, debugging, clear communication) and give one portfolio project: solve a real workflow problem for a college club or local business, deploy it, and document what changed after user feedback. Be upfront that a 60-fold rise can come from a small base, that many openings may expect experience, and that the figure may not reflect India.",
+        "why_now": "Revelio Labs' figure is in today's trending list and offers a growth area to set against the weak entry-level hiring news. Confirm the publish date, baseline, time window and geography before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "Revelio Labs Forward Deployed Engineer job postings 60-fold 2025 2026 methodology",
+          "Forward Deployed Engineer jobs India 2026 fresher requirements",
+          "Forward Deployed Engineer job description skills OpenAI Anthropic Palantir"
+        ],
+        "source_titles": [
+          "Forward Deployed Engineer Jobs Up 60-Fold Since 2025 - Revelio Labs"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2ZYVVNrNzM3RUpUaUpST1JkQnVOZzR0MDYyZThKVW9jWlBtNkVXUHo2ZTRKTDI3b0RYcHd6YTRELTB2UnU2akFFVHRVamZQOFVzOE40VmNOUUJHUTh4WFU4dmtCZkF0cHc4d0VWSS1NVVNSNHN5b2Z0bUd3NlJ1bQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "This job exploded sixty-fold",
+        "hook_type": "mistake",
+        "script": "One tech job grew sixty-fold, and your ass has never heard of it. Top three things about the Forward Deployed Engineer. Number three: the job. You sit with customers and make software or AI work on their actual mess. It's tech support that went to the gym. Damn. Number two: worldwide, monthly new postings went from under one hundred fifty to over seven and a half thousand. Tiny starting point, and not India data. And the average one has clocked nine working years. Freshers, you're fucked. Slightly. And number one: build proof. Fix one real workflow for a college club or local shop. Use code, APIs, data and an LLM. Deploy that shit. Let users break it. Debug it. Explain it like a human. Write down what changed. \"It works on my laptop\" is bullshit. Follow Neural Pulse, before clients get your number.",
+        "card": {
+          "top": "TOP 3 TRUTHS",
+          "mid": "ABOUT THE JOB THAT",
+          "big": "GREW 60X"
+        },
+        "beats": [
+          {
+            "start": "One tech job",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer with dark eye circles and a chai cup, jaw dropping as a giant office chair rockets through the ceiling of a cramped cubicle, papers flying everywhere"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a muscular tech support engineer with a headset and laptop squeezed onto a tiny stool beside a panicking shop owner, surrounded by a tangled mountain of cables, receipts and smoking computers"
+          },
+          {
+            "start": "Number two: worldwide,",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a nervous young graduate holding a thin folder, standing in a queue behind grizzled veteran engineers with long grey beards and battle-worn laptops, a tiny seedling beside an enormous beanstalk in the background"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a college student at a small neighbourhood stationery shop showing a simple app on a laptop to a skeptical shopkeeper, stacks of messy order slips on the counter, a cat walking across the keyboard"
+          },
+          {
+            "start": "Let users break",
+            "label": "#1",
+            "image_prompt": "Cartoon style, excited college club members mashing buttons on phones while a sweating developer frantically fixes a sparking laptop and scribbles notes on sticky pads covering the wall"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a sleepy engineer hiding under a blanket in bed at night while a phone buzzes violently and a crowd of eager clients peeks through the bedroom window"
+          }
+        ],
+        "shock_words": [
+          "sixty-fold",
+          "ass",
+          "Damn",
+          "nine",
+          "fucked",
+          "shit",
+          "bullshit"
+        ],
+        "hot_words": [
+          "sixty-fold",
+          "customers",
+          "India",
+          "nine",
+          "Freshers",
+          "proof",
+          "APIs",
+          "LLM",
+          "Deploy",
+          "changed"
+        ],
+        "description": "Forward Deployed Engineer postings are up more than sixty-fold since early 2025, according to Revelio Labs. The figure is global, started from a small base and says little about fresher hiring in India. Here's what the job is and one portfolio project to build towards it.",
+        "hashtags": [
+          "#shorts",
+          "#ForwardDeployedEngineer",
+          "#TechCareers",
+          "#AIJobs",
+          "#Freshers",
+          "#SoftwareEngineer"
+        ],
+        "caption": "A job that grew sixty-fold, and the catch nobody puts in the headline. Build proof, not vibes. 👀\n#ForwardDeployedEngineer #TechCareers #AIJobs #Freshers #NeuralPulse",
+        "sources": [
+          {
+            "title": "Revelio Labs: 'Twas the Job of the Year, a Forward Deployed Engineer (22 Dec 2026)",
+            "url": "https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary"
+          },
+          {
+            "title": "Fortune: Forward deployed engineers, the fast-growing tech job (3 Sep 2026)",
+            "url": "https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/"
+          }
+        ],
+        "fact_check": [
+          "New FDE postings grew more than sixty-fold since the start of 2025 -> Revelio Labs",
+          "Fewer than 150 new openings in January 2025 and more than 7,500 new postings globally in October 2026 -> Revelio Labs. Those rounded bounds alone give about 50x, so the 60x figure implies a January base of about 125 or lower. Use Revelio's wording and don't recalculate it on screen.",
+          "The counts are global and the article gives no India breakdown -> Revelio Labs",
+          "FDEs had spent an average of nine years in the workforce -> Revelio Labs. This describes people in the role, not a stated minimum requirement in job ads.",
+          "Engineers work with customers to set up AI tools, integrate software and solve business problems; the skill mix includes programming, APIs, data pipelines, AI and communication -> Fortune",
+          "The portfolio project, debugging advice and 'Freshers, you're fucked. Slightly.' are the channel's advice and opinion, not sourced facts",
+          "The Google News lead link did not load an article, so nothing here relies on it"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 461,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
