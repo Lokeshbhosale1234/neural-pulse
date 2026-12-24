@@ -63503,7 +63503,7 @@
     {
       "id": "a7355283",
       "created_at": "2026-12-24T01:40:07+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Firebase Studio shuts down on March 22, 2027: move your student projects before then",
         "category": "coding_skills",
@@ -63622,7 +63622,7 @@
         "category": "coding_skills"
       },
       "telegram_message_id": 489,
-      "publish_after": null,
+      "publish_after": "2026-12-30T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
