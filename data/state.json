@@ -64634,6 +64634,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "81e802cf",
+      "created_at": "2026-12-24T07:45:31+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Indian startups raised $11.9B but funding rounds fell 38%: check this before you accept a startup offer",
+        "category": "india_tech",
+        "angle": "A big funding total doesn't mean most startups are flush: fewer rounds point to money going into fewer, bigger bets. Before joining, ask when the company last raised, how many months of runway it has, whether there were recent layoffs, how much of your CTC is ESOPs, and what the notice and severance terms are.",
+        "why_now": "2026 year-end funding reports are in the current news, alongside a report of nearly 6,400 Indian startup job cuts in 2026. Verify both figures and their publication dates before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "India startup funding 2026 $11.9 billion funding rounds down 38%",
+          "India startups laid off nearly 6,400 employees 2026 AI adoption report",
+          "India tech startup annual funding report 2026 Tracxn deal count"
+        ],
+        "source_titles": [
+          "India’s startup funding illusion: $11.9 billion raised, but funding rounds plunge 38% - ET Edge Insights",
+          "India's startup funding market saw fewer deals but bigger bets in 2026 - Business Standard",
+          "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce - ETHRWorld"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmpLMW5qbGFrY1Nldi1hSkdrZm1FVjhROHlGRklvaVpvNUE1MWtTMUN3S0huZmVMdDJqY3Nxc2NrN3lUaVBPSUxJRm85dkhPa0FMTktVNlg1UGw4bW4wczRzWGw3VHhCblpjWElVUTBrM3BCNXFxcDMwN1N1ajdBY2JZbWdONDF2ZGplNXRNSVNkTDJYUmVZR1hlS0hNRWo2WkpxSWNma0tTVzc3LW5PQ19wZmVYc0pKTmpBS3RYMThXQjNkUUE?oc=5",
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3gtTXdIYnpTTnNwQnZyQzFnU0tOcUR6VVd3YTUtbWlCd19oaGFxX1ZSVncybnpBWnhkZVlVZURNLV9kUnBrMmk4dGtyal9vVGZ6NVhPRVFDU3dTdWFnN2NLYjMwbW1URkF6Rll2ZVBxLVpjbnVCM1pmSk1RSjdPa3FzZDJ3ZUMyR0hrdHhJNlE4YnBWc3VuNjRNTmRqWGZSdmVrMkNfLUdIZ2MwRDNOc1lIVWx0dS1EUUdDdlp1dnpLZWp4dngxVk5lRlFBOVJxcTBGRkExaHlTMm1D0gHiAUFVX3lxTE51aVpjaVlNckp2aUVveFhDRVhKMk1YQmdhMjFjekRmdjBoZ2trOWJMSm9MY3p1QVYxX1BIZ1ctb25uZkFNREcwUUk4aS1mYl84QldKUFRsWEJ3Q2tZa3BQcXU3WUl3LVkwdENFNmlNaVd5WGFKcldrVGJfODZkemtwc2Q2YUd5T2dZdUd6QXBpcGVyLXgtQzlXVnp5M2l0ZVNGbUhUcUFnbEFPSWJ1RC01OUg5d2pfZ0kwRUg1cE5IajlwTDV2SGpyLWdUeUJCNnBXbjNOQlFZbzJybEVvWHhlM0E?oc=5",
+          "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRGJfand2ZHJ3XzRTWkhxSzBKMmRKdHVrTUNvYTV3X3BiTlVEMnRLM1ItcVVEY2VyNHR6c0VMdFl1VWJEUHlqcUNBQVlabHNmbW93azV5M0pORUp3Nlh5TEhxZHJGTEZCVFVPOXBrUThqaGpfVTNQcTcyS3oxOS14OE51aGZ6d1cxRTJ5a1N2X3dveElyR01tNFp1bVlNT1BDY3ZOMVk0clp3YnJ2TG45ejUwZ3FoVW5xa1NVZVNSQVBIdk5UeDdOU0JhQ0lfTk5MM2FjS0RFSlIyQTDSAeABQVVfeXFMT181T3N6Ui1adVJ0M1V4ZjJSdU1sZ2tnNDlab1lhak8xSlFUWkJaM0tHYnZURkpPcVVVU0hGblljSmRnMkNUWHZmY041TkRkYTZqb25QeDl1bkVONFhSYXBCaExpOGdoWngtUWZya1M4X1duZlVJV1c3Uks3ZHBZWmhYZFJRLXljekktckltMU9maXBEWVliRktRU3hWTUxHOHFIek1rMFFEOVRseHBDOHU3Ym5yZ09JZF9zemdPeEpraGcwRmNWMjN4MHd2N1FucXNVbG92Q3Rja1lrTmdJNWs?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Is your offer broke?",
+        "hook_type": "mistake",
+        "script": "That startup hiring you might be broke as hell. Top five checks. Indian startups raised eleven point nine billion dollars, but funding rounds fell thirty-eight percent. Fewer, bigger bets. Yours may have got jack shit. Number five: last raise? \"Recently\" is bullshit. Number four: months of runway? Six isn't a job. It's a damn trailer. Number three: layoffs? \"We're family.\" Families don't fire your ass. Number two: ESOP-heavy CTC? Can't sell them? Can't pay rent with that crap. And number one: notice and severance. Three months' notice, zero severance? You're fucked. Follow Neural Pulse, before your runway becomes a walk home.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE YOU JOIN A",
+          "big": "BROKE STARTUP"
+        },
+        "beats": [
+          {
+            "start": "That startup hiring",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer with dark eye circles stares suspiciously at a glowing job offer letter, while behind them a shiny startup office is visibly propped up by wooden sticks like a fake film set, no text or logos"
+          },
+          {
+            "start": "Indian startups raised",
+            "label": "",
+            "image_prompt": "Cartoon style, a giant money cannon blasting all its cash into a few enormous office towers, while dozens of tiny startup huts nearby hold out empty bowls, no text or logos"
+          },
+          {
+            "start": "Number five:",
+            "label": "#5",
+            "image_prompt": "Cartoon style, a nervous startup founder in a hoodie sweating beside a huge dusty cobweb-covered piggy bank, pointing at a blank calendar and forcing a grin, no text or logos"
+          },
+          {
+            "start": "Number four:",
+            "label": "#4",
+            "image_prompt": "Cartoon style, a small airplane full of office workers at desks speeding toward the end of a very short runway that drops off a cliff, pilot calmly sipping chai, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style, an awkward office family portrait where a smiling manager hugs the team while quietly pushing one employee holding a cardboard box out of the frame, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a young employee trying to pay an unimpressed landlord with a fancy golden paper certificate locked inside a glass box, landlord with arms crossed at an apartment door, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer walking home along an empty airport runway at sunset carrying a cardboard box with a desk plant and keyboard, giving a deadpan thumbs up, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "hell",
+          "shit",
+          "bullshit",
+          "damn",
+          "ass",
+          "crap",
+          "fucked"
+        ],
+        "hot_words": [
+          "broke",
+          "billion",
+          "thirty-eight",
+          "raise",
+          "runway",
+          "layoffs",
+          "ESOP-heavy",
+          "severance"
+        ],
+        "description": "Indian tech raised $11.9B in 2026 (Jan 1 to Dec 22, per Tracxn), but the number of funding rounds fell 38%. Before you accept a startup offer, ask about the last raise, runway, layoffs, ESOPs, and notice and severance terms.",
+        "hashtags": [
+          "#shorts",
+          "#startupjobs",
+          "#techcareers",
+          "#placements",
+          "#layoffs",
+          "#india"
+        ],
+        "caption": "Big funding headline ≠ your startup has money. Ask these five things before you sign. 👀\n#startupjobs #techcareers #placements #developers #reels",
+        "sources": [
+          {
+            "title": "NationPress: India tech funding rises 1% to $11.9 billion in 2026: Tracxn",
+            "url": "https://www.nationpress.com/business/india-tech-funding-edges-up-to-dollar119-billion"
+          },
+          {
+            "title": "Business Standard: India's tech funding stays flat at $11.9 bn in 2026, deal count falls 38%",
+            "url": "https://www.business-standard.com/amp/technology/tech-news/india-s-tech-funding-stays-flat-at-11-9-bn-in-2026-deal-count-falls-38-126122301244_1.html"
+          },
+          {
+            "title": "YourStory: India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
+            "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts"
+          }
+        ],
+        "fact_check": [
+          "$11.9B in equity funding for Indian tech companies, Jan 1 to Dec 22, 2026 (year-to-date, not the full year) -> NationPress page opened; Business Standard and YourStory seen in search results only (pages returned 403)",
+          "Funding rounds fell 38%, from 2,609 to 1,623 -> NationPress (Tracxn)",
+          "'Fewer, bigger bets' is an interpretation. Supporting data: the ten largest rounds were $3.4B, about 29% of the total -> NationPress; average round size up 62% to $7.3M -> search summary of Tracxn coverage",
+          "The data covers tech companies, which the script calls 'Indian startups' -> wording simplification",
+          "'Six isn't a job', the ESOP line and 'three months' notice, zero severance' are jokes or hypothetical examples, not statistics",
+          "The lead's figure of nearly 6,400 layoffs is not used: it is a Longhouse estimate seen via search, while Inc42 reports over 4,300 -> https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "short",
+        "slot": "12:30",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 498,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
