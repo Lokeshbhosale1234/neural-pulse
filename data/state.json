@@ -63499,6 +63499,138 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "a7355283",
+      "created_at": "2026-12-24T01:40:07+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Firebase Studio shuts down on March 22, 2027: move your student projects before then",
+        "category": "coding_skills",
+        "angle": "If you built a college or portfolio project in Firebase Studio, export the code to GitHub now, run it locally or in another editor, and check that your deployed demo and backend still work. Confirm in Google's docs which Firebase services are unaffected. The wider lesson: keep your code portable and never let a recruiter-facing project depend on a single hosted tool.",
+        "why_now": "The shutdown is about three months away. This is a deadline reminder, not a fresh announcement: the listed article may be recent, but Google is likely to have announced the sunset in early 2026, so verify the date and don't present it as breaking news.",
+        "evergreen": false,
+        "search_queries": [
+          "Firebase Studio sunset March 22 2027 official Google documentation",
+          "Firebase Studio migration guide export project",
+          "Firebase Studio shutdown which Firebase services are not affected"
+        ],
+        "source_titles": [
+          "Firebase Studio Is Shutting Down on March 22, 2027 | HackerNoon - Howl.link"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pTE1PcFo4dlA2OVNDV1VZZzNLcGxYcjk3bWlBZnRHWlFxMl9lQi1sMmVGMlRuUWxVUFJN?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your project has a deadline",
+        "hook_type": "contrarian",
+        "script": "Your portfolio project has a death date. Top three ways to save its ass. Google shuts down Firebase Studio on March twenty-second, twenty twenty-seven. Leftover workspace data? Permanently deleted. Number three: get your code out. Push it to GitHub now, without your dot env file. Leaking API keys is a dumbass way to get famous. Number two: run it somewhere else. Your laptop, another editor, anything. \"It works in Firebase Studio\" will soon mean jack shit. And number one: test your live demo and backend. Google's docs say Firestore, Authentication and App Hosting keep working. Test anyway. A recruiter clicking a dead link means you're fucked. Never hang your career on one damn tool. Follow Neural Pulse, before your only project becomes a ghost story.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO SAVE YOUR",
+          "big": "PROJECT"
+        },
+        "beats": [
+          {
+            "start": "Your portfolio project",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer with dark eye circles holding a chai glass, staring in horror at a laptop with a tiny tombstone growing out of the keyboard, a grim reaper casually checking a wristwatch beside the desk, messy hostel room at night"
+          },
+          {
+            "start": "Google shuts down Firebase",
+            "label": "",
+            "image_prompt": "Cartoon style: a giant wrecking ball swinging toward a cozy floating cloud workshop full of half-built little robots and gadgets, panicking college students grabbing their creations, a blank calendar with one day circled in red on the wall"
+          },
+          {
+            "start": "Number three: get your",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a frantic student carrying a glowing box of tangled code out of a collapsing building toward a sturdy bank vault, while a sneaky raccoon tries to steal a giant golden key hanging out of the box"
+          },
+          {
+            "start": "Number two: run it",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a nervous student plugging jumper cables from an old sticker-free laptop into a sleepy cartoon app creature on a hospital bed, sparks flying, the creature barely opening one eye"
+          },
+          {
+            "start": "And number one: test",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a stern recruiter in a blazer pressing a big button on a screen and getting a puff of dust and a tumbleweed, while the student behind them sweats buckets and hides under the interview table"
+          },
+          {
+            "start": "Never hang your career",
+            "label": "",
+            "image_prompt": "Cartoon style: a young developer dangling from a single fraying rope tied to one giant wrench over a canyon, clutching a resume-like blank sheet, the tired engineer on solid ground shaking their head and sipping chai"
+          },
+          {
+            "start": "Follow Neural Pulse, before",
+            "label": "",
+            "image_prompt": "Cartoon style: a cute translucent ghost shaped like a small app window floating sadly through a dark hostel corridor, a sleepy student in pyjamas screaming and dropping a cup of instant noodles"
+          }
+        ],
+        "shock_words": [
+          "death",
+          "ass",
+          "deleted",
+          "dumbass",
+          "shit",
+          "fucked",
+          "damn",
+          "ghost"
+        ],
+        "hot_words": [
+          "death",
+          "March",
+          "deleted",
+          "GitHub",
+          "env",
+          "demo",
+          "backend",
+          "recruiter",
+          "fucked"
+        ],
+        "description": "Firebase Studio shuts down on March 22, 2027, and leftover workspace data will be permanently deleted. Here's how to get your college or portfolio project out, run it elsewhere and check that your demo still works. Google says core services like Cloud Firestore, Authentication and App Hosting are not affected.",
+        "hashtags": [
+          "#shorts",
+          "#firebase",
+          "#developers",
+          "#coding",
+          "#github",
+          "#engineeringstudents"
+        ],
+        "caption": "Firebase Studio dies on March 22, 2027. Don't let your portfolio project go down with it. 💀 Send this to that one friend whose whole resume is one demo link.\n#firebase #coding #github #developers #engineeringstudents",
+        "sources": [
+          {
+            "title": "Firebase Studio sunset and project migration (Google, official docs)",
+            "url": "https://firebase.google.com/docs/studio/migrating-project"
+          }
+        ],
+        "fact_check": [
+          "Firebase Studio shuts down on March 22, 2027 -> https://firebase.google.com/docs/studio/migrating-project",
+          "Remaining workspace data is permanently deleted and cannot be recovered at shutdown -> https://firebase.google.com/docs/studio/migrating-project",
+          "Code can be exported to GitHub or zipped and downloaded, then run locally or in other tools -> https://firebase.google.com/docs/studio/migrating-project",
+          ".env files and API keys should not be pushed to Git -> https://firebase.google.com/docs/studio/migrating-project",
+          "Cloud Firestore, Authentication and App Hosting are not affected by the sunset -> https://firebase.google.com/docs/studio/migrating-project"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 489,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
