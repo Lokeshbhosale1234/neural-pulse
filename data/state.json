@@ -63366,6 +63366,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "8110dfb4",
+      "created_at": "2026-12-24T01:32:57+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why a good internship doesn't guarantee a job: how PPOs really work and how to improve your odds",
+        "category": "jobs_careers",
+        "angle": "A pre-placement offer (PPO) can depend on team headcount and budget as well as your performance. In week 1, ask how conversion is decided and who decides it. Agree on measurable goals, get mid-internship feedback, keep a log of what you shipped, and keep applying elsewhere until you have a written offer. Before accepting, check the CTC breakup, joining date, bond and your college's placement rules on PPOs.",
+        "why_now": "Evergreen, and useful for students starting January internships or planning summer 2027 applications.",
+        "evergreen": true,
+        "search_queries": [
+          "how pre-placement offer PPO conversion works India software internship",
+          "IIT NIT placement policy PPO acceptance rules",
+          "PPO offers revoked or delayed joining India freshers"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your PPO can still vanish",
+        "hook_type": "mistake",
+        "script": "Your manager loves you. Your PPO can still vanish. Top three ways to save your ass. Number three: In week one, ask how conversion is decided, and who decides. Set measurable goals, or get graded on vibes and bullshit. Number two: Get mid-internship feedback, and log everything you ship. At review time, your manager has the memory of a damn goldfish. And number one: Headcount and budget matter, not just performance. In May, Oracle reportedly pulled some IIT and NIT PPOs. You can fix every bug and still hear finance say, fuck your feelings. So apply elsewhere until you get a written offer. Check CTC breakup, joining date, bond, and college rules. At IIT Madras, accepting a PPO ends your placements. Big CTC, tiny salary: classic corporate shit. Follow Neural Pulse, before HR says, we'll keep in touch.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO STOP YOUR PPO FROM",
+          "big": "VANISHING"
+        },
+        "beats": [
+          {
+            "start": "Your manager loves",
+            "label": "",
+            "image_prompt": "Cartoon office: a cheerful manager gives a young intern a big thumbs up while behind the intern a giant glowing job offer envelope dissolves into smoke, a tired sarcastic software engineer watching with a coffee mug, no text or logos"
+          },
+          {
+            "start": "Number three: In",
+            "label": "#3",
+            "image_prompt": "Cartoon intern on the first day holding a huge magnifying glass, interrogating a nervous manager across a desk, while a mysterious panel of shadowy judges peeks from behind a curtain, a dartboard on the wall, no text or logos"
+          },
+          {
+            "start": "Number two: Get",
+            "label": "#2",
+            "image_prompt": "Cartoon manager with a goldfish bowl for a head staring blankly, while an intern proudly unrolls an extremely long blank-looking scroll of completed work with green check marks across the office floor, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon finance executive with giant scissors snipping chairs off a conveyor belt of office seats, a shocked intern clutching a laptop surrounded by squashed cartoon bugs, red alarm lighting, no text or logos"
+          },
+          {
+            "start": "So apply elsewhere",
+            "label": "",
+            "image_prompt": "Cartoon student juggling several envelopes while inspecting a contract with a magnifying glass, a heavy ball and chain hiding under the paper, a college gate with a half-closed barrier in the background, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon HR person waving goodbye with an overly wide smile while slowly closing a glass office door on a stunned intern holding a cardboard box, the sarcastic engineer facepalming nearby, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "vanish",
+          "ass",
+          "bullshit",
+          "damn",
+          "Oracle",
+          "fuck",
+          "shit"
+        ],
+        "hot_words": [
+          "PPO",
+          "week",
+          "goals",
+          "feedback",
+          "Headcount",
+          "budget",
+          "written",
+          "bond"
+        ],
+        "description": "A great internship doesn't guarantee a PPO, because headcount and budget can matter as much as your code. Here's how to improve your odds, protect yourself with a backup, and check the fine print before you accept.",
+        "hashtags": [
+          "#shorts",
+          "#PPO",
+          "#internship",
+          "#placements",
+          "#softwareengineer",
+          "#techcareers"
+        ],
+        "caption": "Your manager loves you. Finance has not met you. 💀 Save this before your internship ends.\n#PPO #internship #placements #techcareers #engineeringstudents",
+        "sources": [
+          {
+            "title": "BusinessToday: Oracle reportedly pulls offers made to IIT, NIT students",
+            "url": "https://www.businesstoday.in/technology/story/after-30000-global-layoffs-oracle-reportedly-pulls-nit-placement-offers-leaving-students-in-limbo-531402-2026-05-14"
+          },
+          {
+            "title": "The Week: Oracle revokes campus placement job offers for IIT, NIT students",
+            "url": "https://www.theweek.in/news/biz-tech/2026/05/14/oracle-revokes-campus-placement-job-offers-for-iit-nit-students-leaving-freshers-stranded.html"
+          },
+          {
+            "title": "IIT Madras Placement: student rules",
+            "url": "https://placement.iitm.ac.in/students"
+          },
+          {
+            "title": "NACE: Visa internship program built to promote conversion",
+            "url": "https://naceweb.org/talent-acquisition/internships/visa-internship-program-built-to-promote-conversion"
+          }
+        ],
+        "fact_check": [
+          "Conversion can depend on headcount, not only performance (Visa example: full-time headcount is required to hire an intern, and it looks for high performers) -> NACE",
+          "In May 2026, Oracle reportedly withdrew some campus offers, including PPOs, at IITs and NITs; a student cited restructuring and headcount changes; the reports show no Oracle statement -> BusinessToday, The Week",
+          "At IIT Madras, a student who accepts a PPO is de-registered from the placement portal -> IIT Madras placement student rules",
+          "Asking who decides, setting goals, getting mid-internship feedback, logging work, applying elsewhere and checking CTC, joining date and bond are advice, not factual claims -> channel recommendation",
+          "'Big CTC, tiny salary' and the finance and goldfish lines are jokes and opinion, not reported facts -> n/a"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 487,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
