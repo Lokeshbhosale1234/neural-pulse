@@ -64777,6 +64777,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "d0cc656b",
+      "created_at": "2026-12-24T07:53:56+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your '100W fast charger' may not charge your phone at 100W",
+        "category": "gadgets",
+        "angle": "Charging speed is limited by what the phone, charger and cable all support. Check the phone's maximum wattage and charging standard (USB PD, PPS or a brand's proprietary protocol) and the cable's rating before paying extra for a higher-watt charger.",
+        "why_now": "Evergreen: students often share chargers across phones and laptops or buy replacements, and the wattage printed on the box is easy to misread.",
+        "evergreen": true,
+        "search_queries": [
+          "USB Power Delivery PPS vs proprietary fast charging compatibility explained",
+          "USB-C cable 3A 5A e-marker wattage limit USB-IF",
+          "why phone does not charge at full wattage with third party charger"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why 100W isn't 100W",
+        "hook_type": "mistake",
+        "script": "You paid for a hundred watt charger. Your phone said, nah. Top three reasons your ass got played. Number three: your phone sets the limit. Galaxy S twenty-five Ultra tops out at forty-five watts. Plug in a hundred. Still forty-five. Congrats on your fucking expensive brick. Number two: no common language. That Samsung needs USB PD with PPS for full speed. OnePlus has its own SuperVOOC. Mismatch means slower charging. It's your standup call. Everyone's talking, nobody connects. Damn. Number one: the cable. On USB PD, no e-marker chip means three amps. Sixty watts, max. Your hundred watt setup is now a sports car in Bengaluru traffic. Hell. Check phone wattage, charging standard, and cable rating before paying. Otherwise you're just funding marketing bullshit. Follow Neural Pulse, before your battery dies of this shit.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR 100W CHARGER IS",
+          "big": "NOT 100W"
+        },
+        "beats": [
+          {
+            "start": "You paid for",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer with dark eye circles in a messy hostel room, holding a huge glowing charger brick like a trophy while a smartphone on the desk folds its tiny arms and shakes its head, empty wallet lying open, no text or logos"
+          },
+          {
+            "start": "Number three: your",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a smartphone dressed as a strict boss sitting behind an office desk, holding up a hand to stop a giant firehose of electricity and accepting only a modest stream in a teacup, no text or logos"
+          },
+          {
+            "start": "Number two: no",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a chaotic office video call where a charger and a smartphone wearing headsets shout in different alien-looking symbols and both look completely confused, a bored engineer face-palming beside them, no readable text or logos"
+          },
+          {
+            "start": "Number one: the",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a sleek red sports car made of lightning stuck bumper to bumper in a jammed Indian city road, the road narrowing into a thin charging cable, auto rickshaws crawling past, driver screaming, no text or logos"
+          },
+          {
+            "start": "Check phone wattage,",
+            "label": "",
+            "image_prompt": "Cartoon style, a suspicious young college student in an electronics shop inspecting a charger, a cable and a phone with a giant magnifying glass like a detective, a nervous shopkeeper sweating behind the counter, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a dramatic hospital scene where a smartphone with a nearly empty red battery icon lies on a tiny bed connected to a charging cable drip, a tired engineer crying theatrically beside it, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "nah",
+          "ass",
+          "forty-five",
+          "fucking",
+          "Damn",
+          "Hell",
+          "bullshit",
+          "shit"
+        ],
+        "hot_words": [
+          "hundred",
+          "limit",
+          "forty-five",
+          "PPS",
+          "SuperVOOC",
+          "cable",
+          "e-marker",
+          "Sixty",
+          "rating"
+        ],
+        "description": "Bought a 100W charger and your phone still charges like it's on a government server? Your charging speed depends on the phone, the charger and the cable, so check all three before you pay extra.",
+        "hashtags": [
+          "#shorts",
+          "#fastcharging",
+          "#usbc",
+          "#techtips",
+          "#smartphone",
+          "#neuralpulse"
+        ],
+        "caption": "Your 100W charger isn't the boss. Your phone is. 🔌 Check max wattage, charging standard and cable rating before you pay. #fastcharging #usbc #techtips #reels #neuralpulse",
+        "sources": [
+          {
+            "title": "Samsung Mobile Press: Galaxy S25 Ultra specs",
+            "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-ultra?tab=specs"
+          },
+          {
+            "title": "Android Authority: Galaxy S25 Plus and Ultra charging upgrade",
+            "url": "https://www.androidauthority.com/samsung-galaxy-s25-plus-ultra-small-charging-upgrade-3525388/"
+          },
+          {
+            "title": "Android Authority: Proprietary fast charging",
+            "url": "https://androidauthority.com/proprietary-fast-charging-3192175"
+          },
+          {
+            "title": "Digital Trends: OnePlus 10 Pro SuperVOOC vs USB PD charging",
+            "url": "https://uat4.www.digitaltrends.com/mobile/oneplus-10-pro-super-vooc-vs-usb-pd-charging-review"
+          },
+          {
+            "title": "Plugable: What is an E-Marker and why it matters for power delivery",
+            "url": "https://kb.plugable.com/en_US/what-is-an-e-marker-and-why-they-matter-for-power-delivery"
+          },
+          {
+            "title": "USB-IF: Cable power rating logos (60W and 240W)",
+            "url": "https://usb.org/node/596"
+          }
+        ],
+        "fact_check": [
+          "Galaxy S25 Ultra wired charging tops out at 45W, so a 100W charger does not raise that limit -> Samsung Mobile Press specs",
+          "Samsung's 45W speed uses USB PD with PPS -> Android Authority",
+          "OnePlus uses its own SuperVOOC standard, and the OnePlus 10 Pro did not reach its top speed on third-party chargers -> Digital Trends",
+          "Cables need an e-marker chip to carry more than 3A -> Plugable",
+          "3A at USB PD's 20V level works out to 60W -> arithmetic, consistent with the USB-IF 60W cable rating"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 500,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
