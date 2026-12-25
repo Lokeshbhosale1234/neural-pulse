@@ -66633,7 +66633,7 @@
     {
       "id": "b153238f",
       "created_at": "2026-12-25T01:32:38+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "AI may help decide your job or loan application: what India's proposed safeguards could mean for you",
         "category": "india_tech",
@@ -66763,7 +66763,7 @@
         "category": "india_tech"
       },
       "telegram_message_id": 513,
-      "publish_after": null,
+      "publish_after": "2026-12-31T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
