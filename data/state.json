@@ -66629,6 +66629,149 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "b153238f",
+      "created_at": "2026-12-25T01:32:38+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI may help decide your job or loan application: what India's proposed safeguards could mean for you",
+        "category": "india_tech",
+        "angle": "Explain what MeitY is reported to be proposing for accountability across the AI lifecycle and for 'consequential' AI decisions, and state clearly that it is a proposal unless verification shows otherwise. Takeaway for job seekers: keep a record of your applications, ask recruiters whether automated screening was used and whether a human review is available, and check what personal data you are consenting to share. Takeaway for developers: if you build scoring or screening tools, practise logging decisions, testing for bias and adding a human override.",
+        "why_now": "It is in today's trending list, with reports from NDTV Profit and Business Standard. It affects students as both applicants and future builders of AI systems. Confirm the publication date and the status of the framework before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "MeitY AI framework accountability across lifecycle December 2026",
+          "India safeguards consequential AI decisions loan job proposal MeitY",
+          "MeitY AI governance draft public consultation human review automated decisions"
+        ],
+        "source_titles": [
+          "AI Deciding Your Loan Or Job? India Wants Safeguards For 'Consequential' AI Decisions - NDTV Profit",
+          "MeitY proposes AI framework to extend accountability across lifecycle - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW5LcGFKZ29MbmxPdXFONFZPNllCN2J3dnNWbk1mR3BOcGFCS25NaWg4WWEtbDNRRy1ScHJmcVNXanVTbzNDcE5TY2dNaVRTTGxXQkozNXZaaFBDTlJ5bFFrb0lWRUNWRWw4U21XTDNGMWZsdV9iYXJ0SzlIZXY1VUo3MHFDRHo2SXZzYmRQQ3ZJVEh1VTNsb3pvMldJcDFKUzdCT3FBc1o1YlF3emZRQmt5cDVMRk9WSjY0YnpUc3hyX3Bacmp6Rg?oc=5",
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcHdEdFdQZGlMX2Fad2VtbmN1RlhZNExVVWdUM1lSZ0dncVlWVTduN1BzSEpoS1ZaWTFhUEV2V1BRbDVvV3lSWENtRm9DSkpXd0VKblk1T1haUkppMmR0LXJDRVExN1E2eHZfUWpRVjFNTlhrbVVWZElORENBajZVNTBiSXFFaTlBcFc5Ni1QQWp6Vm5VVXlwQzBncVl1WTRUdDUyUXRmZEFKWXlVMk9pOXE5MWcwYklWTUpOVHppbmI0QWc0MzZXcDZiRkdzd1dSTUhZ0gHYAUFVX3lxTE9aZTVRYzdZRWVfQkRzd3R2Vk9wTDVnUmlOdGtoWnpoenZMNjRtcDl3cEpOa1RXVUR4dzEwQVFHWXgzUkZkWFBBX0FNbVN4YkNybEdLdXVJcmRJNmhTWG5FZXVrUWd0a0ZuUThTSzRmZkpfbGFZZktWY1k5a2dHeHh6SWFka2pnUFpIdklYWDdOdzVZV18zUjAwQmxZMmEwTGVkSGNRYUhXcnc4UzRURXFFbFRyX21vTV9aTEZqX3kteDFkZ3RidHk3Zk1fZmxsSXZXWnRWZkVOMg?oc=5"
+        ]
+      },
+      "script": {
+        "title": "A bot may judge you",
+        "hook_type": "contrarian",
+        "script": "A bot might reject your job application before a human even sniffs it. Three things about India's new AI paper. Number three: the IT ministry, MeitY, floats telling you when AI helps decide big stuff, like jobs or loans. Plus explanations, human review, and a way to challenge it. An actual human. Holy shit. Number two: across the AI lifecycle, \"the AI did it\" alone shouldn't excuse anyone. Sorry, boss. Blaming the damn chatbot may not work. And number one: it's a draft, not law. So cover your own ass. Save every application. Ask if AI screened you, and if a human can review it. Check what data you're consenting to. That checkbox is not your fucking friend. Building this crap? Log decisions, test for bias, add a human override. Follow Neural Pulse, before a bot ghosts you.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "BEFORE A BOT JUDGES YOUR",
+          "big": "JOB APPLICATION"
+        },
+        "beats": [
+          {
+            "start": "A bot might",
+            "label": "",
+            "image_prompt": "Cartoon style, a smug boxy robot in a tie at an office desk stamping a big red cross on a resume, a nervous young graduate peeking over the desk, a tired Indian software engineer with coffee rolling their eyes in the foreground, no text or logos"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a robot sorting job and loan files on a conveyor belt while a sleepy human reviewer with a giant magnifying glass pops up to inspect one file, a shocked applicant watching, no text or logos"
+          },
+          {
+            "start": "Number two: across",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a sweating office boss pointing at a small innocent chatbot robot, while a chain of developers and managers behind the boss all point at each other, a government official with a clipboard looking unimpressed, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a college student guarding a thick folder of saved job applications like treasure, holding a phone and questioning a startled recruiter, a half-built rule book under construction scaffolding behind them, no text or logos"
+          },
+          {
+            "start": "Check what data",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a giant grinning checkbox monster with sticky hands trying to grab a student's phone, photos and ID cards while the student yanks them back, no text or logos"
+          },
+          {
+            "start": "Building this crap?",
+            "label": "#1",
+            "image_prompt": "Cartoon style, an exhausted developer at a messy desk at night installing a huge red emergency stop lever on a resume-sorting robot, a balance scale and stacks of logbooks nearby, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer waving at the viewer while a cute robot slowly fades into a ghost holding a resume, cozy messy desk, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "reject",
+          "shit",
+          "damn",
+          "law",
+          "ass",
+          "fucking",
+          "crap"
+        ],
+        "hot_words": [
+          "reject",
+          "MeitY",
+          "jobs",
+          "loans",
+          "review",
+          "draft",
+          "data",
+          "bias",
+          "override"
+        ],
+        "description": "MeitY's consultation draft of 24 December 2026 raises safeguards for AI-assisted decisions on jobs, loans and more, including notice, explanations, human review and a way to challenge outcomes. It is not law, and you can send comments until 31 January 2027 via MyGov or ai.regulation@meity.gov.in.",
+        "hashtags": [
+          "#shorts",
+          "#AI",
+          "#MeitY",
+          "#TechCareers",
+          "#Placements",
+          "#Developers"
+        ],
+        "caption": "A bot might be judging your application. India's AI safeguards are still a draft, so save your receipts. 🤖\n#AI #MeitY #TechCareers #Placements #Developers #NeuralPulse",
+        "sources": [
+          {
+            "title": "MeitY Consultation Paper: Regulatory Framework for Artificial Intelligence in India (draft, 24 December 2026)",
+            "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf"
+          },
+          {
+            "title": "Inc42: MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+            "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+          },
+          {
+            "title": "AI Parabellum: India Releases AI Regulation Paper on Safety Tests and Agents",
+            "url": "https://aiparabellum.com/india-ai-regulation-consultation-paper-meity-safety-tests/"
+          }
+        ],
+        "fact_check": [
+          "MeitY released a consultation draft on 24 December 2026 that is not a final government decision -> official paper, page 1",
+          "For consequential AI-assisted decisions, stakeholders may consider notice of AI use, explanations, meaningful human review, chances to challenge outcomes and remedies. These are ideas for consultation, not current requirements under this paper -> official paper, section 2.5",
+          "Areas named include employment and finance; 'loans' is our plain-English example of a finance decision -> official paper, section 2.5",
+          "Duties could be proportionate to each actor's role and AI lifecycle stage, and reliance on AI should not by itself remove responsibilities that properly rest with an actor -> official paper, section 2.3",
+          "Fairness assessments and records of system actions are raised in the paper -> official paper, section 2.5",
+          "Comments are due 31 January 2027 -> official paper, part 6",
+          "Saving applications, asking recruiters about screening, checking data consent and adding a human override are the channel's practical advice, not legal requirements or quotes from the paper"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 513,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
