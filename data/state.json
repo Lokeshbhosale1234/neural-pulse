@@ -68226,7 +68226,7 @@
     {
       "id": "7252cf59",
       "created_at": "2026-12-25T08:07:01+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your app is fast with 100 rows but crawls with 10 lakh: database indexes explained",
         "category": "coding_skills",
@@ -68351,11 +68351,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "14:51",
         "category": "coding_skills"
       },
       "telegram_message_id": 527,
-      "publish_after": null,
+      "publish_after": "2026-12-25T14:51+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
