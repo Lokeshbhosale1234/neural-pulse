@@ -68081,7 +68081,7 @@
     {
       "id": "8eb0b771",
       "created_at": "2026-12-25T07:57:11+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "3 interview rounds, then a Rs 36,000 demand: how to spot a fake job offer before you pay",
         "category": "jobs_careers",
@@ -68213,7 +68213,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 525,
-      "publish_after": null,
+      "publish_after": "2026-12-31T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
