@@ -68222,6 +68222,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "7252cf59",
+      "created_at": "2026-12-25T08:07:01+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your app is fast with 100 rows but crawls with 10 lakh: database indexes explained",
+        "category": "coding_skills",
+        "angle": "Without a suitable index, a database may scan every row to find a match. Show how to run EXPLAIN on a slow query, add an index on the column being filtered or joined, and compare before and after. Mention the trade-off: indexes take storage and slow down writes. Suggest trying it on a college project with seeded data and using the measured result in interviews.",
+        "why_now": "Evergreen: a common gap between student projects and real production apps, and a useful topic for backend interviews.",
+        "evergreen": true,
+        "search_queries": [
+          "PostgreSQL documentation using EXPLAIN sequential scan vs index scan",
+          "MySQL documentation how MySQL uses indexes",
+          "database index trade-offs write performance storage"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why your app crawls",
+        "hook_type": "contrarian",
+        "script": "Your app flies with a hundred rows. Add ten lakh, and it crawls like shit. Top three things about database indexes. Number three: without a suitable index, your database may check every single row. Like hunting one missing sock through the whole damn hostel. Number two: run EXPLAIN ANALYZE on that slow query. Postgres says sequential scan on a huge table, for a few rows? Crime scene. It actually runs the query, so try it on a DELETE and you're fucked. And number one: index the column you filter or join on, then compare again. Indexes eat storage and slow writes, so don't index every column like a hoarder collecting crap. Try it on a college project with seeded data. Quote your measured result in interviews. Beats 'passionate learner' bullshit. Follow Neural Pulse, before your query finishes scanning.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR APP IS",
+          "big": "CRAWLING"
+        },
+        "beats": [
+          {
+            "start": "Your app flies",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer at a cluttered desk at night, staring in despair at a laptop while a giant snail wearing a tiny server backpack crawls across the keyboard, cold coffee cups everywhere, no text or logos"
+          },
+          {
+            "start": "Number three: without",
+            "label": "#3",
+            "image_prompt": "Cartoon of a frazzled student in a messy hostel corridor digging through a mountain of thousands of identical socks, holding one lonely sock, laundry flying everywhere, no text or logos"
+          },
+          {
+            "start": "Number two: run",
+            "label": "#2",
+            "image_prompt": "Cartoon detective with a huge magnifying glass inspecting an endless line of filing cabinets taped off like a crime scene, one cabinet smoking, dramatic lighting, no text or logos"
+          },
+          {
+            "start": "It actually runs",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer frozen in horror with a finger just lifted off a big red button, as filing cabinets behind them are sucked into a swirling black hole, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon librarian on a rocket-powered chair zooming straight to one glowing drawer using a giant card catalogue, while a hoarder nearby is buried under towering stacks of extra catalogues, no text or logos"
+          },
+          {
+            "start": "Try it on",
+            "label": "",
+            "image_prompt": "Cartoon college student confidently showing a laptop with a simple tall bar beside a tiny bar to an impressed interviewer across a desk, the interviewer's eyebrows raised high, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon skeleton in a hoodie still sitting at a laptop covered in cobwebs, waiting for a loading spinner, a glowing brain-shaped pulse light floating above, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "damn",
+          "Crime",
+          "DELETE",
+          "fucked",
+          "crap",
+          "bullshit"
+        ],
+        "hot_words": [
+          "lakh",
+          "indexes",
+          "EXPLAIN",
+          "ANALYZE",
+          "sequential",
+          "join",
+          "storage",
+          "writes",
+          "measured"
+        ],
+        "description": "Why is your app quick with 100 rows but painfully slow with 10 lakh? A missing database index could be why: run EXPLAIN ANALYZE, index the column you filter or join on, and compare before and after. Indexes cost storage and write speed, and the database may still choose a full scan when that's cheaper.",
+        "hashtags": [
+          "#shorts",
+          "#database",
+          "#sql",
+          "#postgresql",
+          "#coding",
+          "#placements"
+        ],
+        "caption": "100 rows: rocket. 10 lakh rows: bullock cart. Check your query plan before blaming the server. 🐌 #sql #database #postgresql #codinglife #developers #placements",
+        "sources": [
+          {
+            "title": "PostgreSQL Docs: Indexes, Introduction",
+            "url": "https://www.postgresql.org/docs/current/indexes-intro.html"
+          },
+          {
+            "title": "PostgreSQL Docs: Using EXPLAIN",
+            "url": "https://www.postgresql.org/docs/current/using-explain.html"
+          },
+          {
+            "title": "MySQL 8.4 Reference Manual: How MySQL Uses Indexes",
+            "url": "https://dev.mysql.com/doc/refman/8.4/en/mysql-indexes.html"
+          },
+          {
+            "title": "Percona: PostgreSQL Indexes Can Hurt Performance",
+            "url": "https://www.percona.com/blog/postgresql-indexes-can-hurt-you-negative-effects-and-the-costs-involved/"
+          }
+        ],
+        "fact_check": [
+          "Without a suitable index, the database may have to scan the whole table row by row -> PostgreSQL Indexes Introduction; MySQL How MySQL Uses Indexes",
+          "EXPLAIN shows the query plan, including sequential scans and index scans -> PostgreSQL Using EXPLAIN",
+          "EXPLAIN ANALYZE actually executes the query, so a DELETE really deletes rows unless rolled back (BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;) -> PostgreSQL Using EXPLAIN",
+          "Indexes on filtered columns and join columns can speed up queries -> PostgreSQL Indexes Introduction",
+          "Indexes must be kept in sync with the table, which adds overhead to writes -> PostgreSQL Indexes Introduction",
+          "Indexes take additional storage -> Percona",
+          "A sequential scan is not always a problem: it can be the better plan for small tables or when most rows are needed -> PostgreSQL Using EXPLAIN; MySQL How MySQL Uses Indexes",
+          "The hundred and ten lakh rows are an illustrative scenario from the topic, not a benchmark result"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 527,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
