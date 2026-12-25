@@ -68077,6 +68077,151 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "8eb0b771",
+      "created_at": "2026-12-25T07:57:11+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "3 interview rounds, then a Rs 36,000 demand: how to spot a fake job offer before you pay",
+        "category": "jobs_careers",
+        "angle": "Several interview rounds don't prove a job is real. Give viewers a quick check: treat any request for a fee, deposit or paid training as a stop sign, match the recruiter's email domain to the company's official site, confirm the opening on the official careers page, and never share OTPs or bank details. If you've already paid, call the 1930 cyber fraud helpline and file a complaint at cybercrime.gov.in.",
+        "why_now": "The Indian Express report on India's job scam racket is in today's trending list. It is relevant to freshers who are applying off-campus. This is about fee fraud, distinct from the earlier video on fake interviews used to hack developers.",
+        "evergreen": false,
+        "search_queries": [
+          "Indian Express job scam racket 3 interview rounds Rs 36,000 demand",
+          "fake job offer registration fee scam India freshers advisory I4C",
+          "National Cyber Crime Reporting Portal 1930 helpline job fraud"
+        ],
+        "source_titles": [
+          "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket - The Indian Express"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMingFBVV95cUxORDd4OWJaMDZGdjFWUlVrTUxVN3B1dHJfUERHNGQyNW9JcWpwX1FfNE5BYkZUTEh6TTU2RUxhSXhYVUpQOEdyTkhFOTdsMGFsenM0akpUdWVqTWw1WEN5b0tSdlNLUU5pdWRBUy1lVmd3R3hCNGhscDFDSjNXTHRNTnVqeVhiYVlkUW1SSVh4NTIwT0wxNndkeFpWWFZwZ9IBpAFBVV95cUxON2tOLUwweUNSS0VLLW5sX0RuTDRvbUFIaXpwRmJKMEE5ak5BTEw3bV9sbDhiVHk3Ti1XaTlWVlFYQTVhTElibmU1ME1TeEFBNGFCZ2V0QkV1bGVBYUlKVWVkTHFURlU1SnpPejhmeml0S2tmRVJuOGl1T05KUkxYX0V1MkdSWHpaNDdWbkRoNUtkbHFZang4Y0c5OVNXZE1Vazk5Tw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Paying for a job? Stop.",
+        "hook_type": "question",
+        "script": "Three interview rounds. Then they want thirty-six thousand rupees from your broke ass. One News Dive report says that happened to a job seeker. Four checks before you pay. Number four: fee, deposit, paid training? Stop. A job that charges you isn't a job. It's a fucking subscription. Number three: match the recruiter's email domain to the company's official website. Dream company at Gmail dot com is bullshit wearing a tie. Number two: find the opening on the official careers page. Not listed? Don't trust it. Hell, your situationship is more official. And number one: never share OTPs or bank details. Real HR needs your skills, not your damn OTP. Already paid? Shit happens. Call one nine three zero fast, and file at cybercrime dot gov dot in. Follow Neural Pulse, before your dream job asks for EMI.",
+        "card": {
+          "top": "TOP 4 CHECKS",
+          "mid": "BEFORE YOU PAY FOR A",
+          "big": "FAKE JOB"
+        },
+        "beats": [
+          {
+            "start": "Three interview rounds.",
+            "label": "",
+            "image_prompt": "Cartoon style: an exhausted young Indian job seeker in a crumpled formal shirt coming out of a third interview door, while a grinning shady recruiter holds out an empty open palm for money, the job seeker's wallet hanging open with a single moth flying out, dim rented office"
+          },
+          {
+            "start": "Number four: fee,",
+            "label": "#4",
+            "image_prompt": "Cartoon style: a sleazy man in a shiny suit dressed as a toll booth operator, blocking an office doorway with a striped barrier and holding a cash box, a fresh graduate slamming on the brakes in front of a big blank red stop sign"
+          },
+          {
+            "start": "Number three: match",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a tired software engineer with a giant magnifying glass inspecting a suspicious envelope wearing a cheap necktie and fake moustache, on a messy desk with a laptop and cold chai"
+          },
+          {
+            "start": "Number two: find",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a confused graduate with a torch searching a completely empty company noticeboard covered in cobwebs, a ghost holding a briefcase floating beside them"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a young woman hugging her smartphone protectively like a baby, while a fake HR man with a fishing rod tries to hook it from behind a cubicle wall"
+          },
+          {
+            "start": "Already paid? Shit",
+            "label": "",
+            "image_prompt": "Cartoon style: a panicking young man sprinting with a phone to his ear, rupee notes flying away on little wings, a calm cyber police officer at a desk reaching out with a large net to catch them"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a deadpan tired Indian software engineer at a desk holding a mug of chai, while a giant smiling briefcase with arms hands them a long monthly instalment bill with blank lines"
+          }
+        ],
+        "shock_words": [
+          "thirty-six",
+          "ass",
+          "fucking",
+          "bullshit",
+          "Hell",
+          "damn",
+          "Shit"
+        ],
+        "hot_words": [
+          "thirty-six",
+          "fee",
+          "deposit",
+          "Stop",
+          "domain",
+          "careers",
+          "OTPs",
+          "bank",
+          "cybercrime"
+        ],
+        "description": "Cleared multiple interview rounds and now they want money? Here are four quick checks to spot a fake job offer before you pay. Already paid? Call 1930 and file a complaint at cybercrime.gov.in.",
+        "hashtags": [
+          "#shorts",
+          "#jobscam",
+          "#freshers",
+          "#placements",
+          "#cybersafety",
+          "#techcareers"
+        ],
+        "caption": "Three interview rounds don't prove the job is real. A fee request is your stop sign 🛑\n#jobscam #freshers #placements #cybersafety #NeuralPulse",
+        "sources": [
+          {
+            "title": "News Dive: Three Interview Rounds, Then a ₹36,000 Fee",
+            "url": "https://newsdive.net/2026/12/25/three-interview-rounds-then-a-36-000-fee-how-india-s-job-scam-network-operates/"
+          },
+          {
+            "title": "Infosys: Recruitment Fraud Alert",
+            "url": "https://www.infosys.com/careers/apply/recruitment-fraud-alert.html"
+          },
+          {
+            "title": "Sanchar Saathi: Fake Job Calls",
+            "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/FakeJobCalls.pdf"
+          },
+          {
+            "title": "PIB: Cyber Frauds Helpline 1930",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1814120&reg=48&lang=2"
+          }
+        ],
+        "fact_check": [
+          "A candidate cleared three interview stages and was then asked for Rs 36,000 for a compulsory course -> News Dive (seen only through search summaries; the page returned 403 when opened, and I found no Indian Express original or independent confirmation). Check the article before publishing.",
+          "The person and company are left unnamed on purpose: search results showed conflicting notices from similarly named firms.",
+          "Fees and security deposits are a red flag; Infosys says it charges none during recruitment -> Infosys fraud alert (via search summary; direct fetch returned 403)",
+          "Requests for money or bank details and non-official email domains are warning signs -> Sanchar Saathi (via search summary; direct fetch returned 403)",
+          "Verify openings through the company's official website -> Infosys fraud alert. A matching domain or listing is a check, not proof that an offer is genuine.",
+          "Never sharing OTPs is standard safety advice, not a claim taken from the cited pages",
+          "1930 is the helpline for financial cyber fraud, and complaints can be filed at cybercrime.gov.in -> PIB"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 525,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
