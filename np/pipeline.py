@@ -103,6 +103,12 @@ def produce(video: dict) -> Path:
 def publish_due(state: dict) -> None:
     from .publish import publish  # imported lazily so drafting works without Composio configured
 
+    # YouTube's upload limit is shared with Wealth Bytes, so the channels take turns:
+    # odd days (by date, India time) are Neural Pulse days, even days are Wealth Bytes days.
+    if now_utc().astimezone(IST).date().toordinal() % 2 == 0:
+        print("Wealth Bytes' day; not publishing Neural Pulse today")
+        return
+
     due = sorted([v for v in state["videos"] if v["status"] == "approved" and v.get("publish_after")
                   and parse_iso(v["publish_after"]) <= now_utc().astimezone(IST)], key=lambda v: v["publish_after"])
     for v in due[:2]:  # at most 2 per run to stay inside the job's time limit
