@@ -71776,6 +71776,155 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "65b45583",
+      "created_at": "2026-12-26T07:41:54+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Intel, Nvidia and Qualcomm are stepping up chip hiring at IITs and NITs: how to build a semiconductor profile from any college",
+        "category": "india_tech",
+        "angle": "Chip careers aren't one job. Explain design, verification and embedded roles in plain terms, then give a starter path for ECE, EE and CS students: digital electronics, then Verilog/SystemVerilog, then one small simulated project such as a FIFO or UART with a testbench on GitHub. Say clearly that reported IIT/NIT hiring does not guarantee openings at other colleges.",
+        "why_now": "Today's trending reports from Business Standard and The Economic Times say semiconductor hiring at IITs and NITs is gaining pace. Verify company names, numbers and dates before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "Intel Nvidia Qualcomm IIT NIT chip hiring December 2026 Economic Times",
+          "IITs NITs chip talent hubs semiconductor hiring Business Standard 2026",
+          "India semiconductor entry level design verification engineer skills required freshers 2026"
+        ],
+        "source_titles": [
+          "IITs, NITs emerge as chip talent hubs as semiconductor hiring gains pace - Business Standard",
+          "Chip talent shops: Industry giants Intel, Nvidia, Qualcomm accelerate IIT, NIT hiring - The Economic Times",
+          "Intel, Nvidia, Qualcomm ramp up hiring from IITs and NITs for chip talent - FlipItMoney"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeHpHc3FrVkh5YTB6S0VUQUVlcVNDdEFXMVZhSzR3aFVTRW9QamMtYU14OUsxM3NRSjB2a2l2QVNBOWZ0SkkzRzZGN05jWXpKQlh2bjEwOWZ0d3ZXM2lTd1NtUFE3Wi12b0lzbjNXNm9KRGV1Z1V2WjByanF6NVNlLWtTSE5hNGhHZjJOT1ZIRWQ2ZmlvcXpZQkhfMnNJSXpkZklrRVJsRWJKdTBfTzNLSFdmQ1lMc2psaGpIMk1PSXZpQW9zamJfWENRMHF5M3MxSmdldFgyeXJoRmMxR0FIVHpCTDRleGhMLVHSAe8BQVVfeXFMTXRpeFJBZlJKYmRRUUdDdVRvUEdkM1V6QTd1N2dVSGFQc2RKeGRfeTllX3Rub3loRV95TzJWcWR4VThzdEd5ZzNuMnFiWXY1UmNZcFJWMmlGejZtT290RDh5XzFxNjExcVRLNS1tbU1MQno1aDlaWlNhSDZqdzZZY3ZKSDdwS3FucDFvaDJ0NnZ3TWh2MmJHdXJyMFdWLVJWc0JYY0pld0d1SExVc1FYT3dTVWRycTRWVGpqcTFaSE9CZExlY3VlZXhuc1VHMzNlaVpacTlDRVJKRThOSElBb0FrU05uSWI1THJ1YktwUVk?oc=5",
+          "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWUNDX2Z5dzA3cmh6R3d5b2w4eWhFa29sNW5zekpZWFkydDhhc0xYZGxpcjJFOWlqQWZBY0NjbjN6eXY0UmpzclJIWXh3UTJmam56R09oTDk5MzByUlNsRjk3XzhQcXJfeUxNOUVGenZWSGpLNm5sZTJLYmtlSWthY1ozNWVOSVpWWFUwRTJCWVFweDJXdDFQVlp2SGJadTFEYUhhV1FXX01RRkZWU18zUmh0WTJBZTdkczNSSlJVOWNxSEQtYWtMQk1NYzNIM2I4eWU1RWV3ZmhyX21sb2NHaWtB0gHnAUFVX3lxTE10NVh1ek5QS0UzVk93Q3ZWWEVSUnZta09EMk5HRUdQaHhVTzB6QjZvTGc4MTQ2ejJVd1ZiUk5DdkdldzBYSWVDTkpxWC1obU5aU0pJdW5GcGwyZUFPcEFCS2VGMTNhVWhKZHFnVzBvVzhObnRIc0pSeFhjSkR1QThtZUhPR01kdzhLbjJmUjJwaFpwTHhYa1prUmQ1WWZ2LUZUQ1VCZVpRbU9ZNW0wNzZHUG9EblIxSGZYcE1jV2dQZTZ0UUh1WGlBeDRrZGxCa05XdDQ2VDNJbUZocm84cU5SR2dHZEY3OA?oc=5",
+          "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTZwR3ZZZGFrSVd4MXdXWkhBQnNSQmhDNURHMjQwVmNiTTdvMEhzUGNQYkhJNmxJaGxLNS1fV2R5bURuZDlzeGFrRHNBUEdza19DNklUZmprVVZfZkQ5aWF1Mi1yMVBFcXlDX0R3eGRKRFJURkdXXzYwVVlRM0ZNQ2VpNWkyZUlqV1BFNTlMeGQzNkt5QUFXdTY5QXB4MUk?oc=5"
+        ]
+      },
+      "script": {
+        "title": "No IIT? Build This Anyway",
+        "hook_type": "contrarian",
+        "script": "Not from an IIT? Top three chip jobs, so quit waiting for Nvidia to find your ass. It's not one career. Business Standard reports Intel, Nvidia and Qualcomm are stepping up hiring at IITs and NITs. That promises your college jack shit. Number three: embedded. You write code that runs on hardware. One bug, and your smart washing machine is a bucket. Damn. Number two: verification. You write testbenches to break the design before silicon. Your relatives were born for this crap. And number one: design. You describe circuits in code. Get it wrong? Congrats, you've made a very expensive, fucked-up rock. Starter path for ECE, EE or CS: digital electronics. Then Verilog and SystemVerilog. Then simulate one FIFO or UART, with a testbench, on GitHub. Icarus Verilog is free. No excuses, ass. Follow Neural Pulse, before the lab's only FPGA board vanishes.",
+        "card": {
+          "top": "TOP 3 CHIP JOBS",
+          "mid": "NOT FROM AN IIT?",
+          "big": "BUILD THIS"
+        },
+        "beats": [
+          {
+            "start": "Not from an",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer with dark eye bags and a chai glass, sitting outside a huge locked college gate, staring at a silent phone, while a giant friendly computer chip with legs walks past toward a fancier campus, bold flat colours, no text or logos"
+          },
+          {
+            "start": "Number three: embedded.",
+            "label": "#3",
+            "image_prompt": "Cartoon washing machine with a circuit board brain going haywire, spinning wildly and spraying foam across a small Indian flat, while a panicked young engineer holds a laptop connected to it by tangled wires, no text or logos"
+          },
+          {
+            "start": "Number two: verification.",
+            "label": "#2",
+            "image_prompt": "Cartoon young engineer in a lab coat gleefully hitting a giant glowing blueprint chip with a toy hammer to find cracks, while a row of nosy relatives with magnifying glasses helpfully point out flaws, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer proudly unveiling a shiny chip on a velvet cushion that is actually a smoking grey rock with little metal pins, a horrified manager clutching their head in a cleanroom, no text or logos"
+          },
+          {
+            "start": "Starter path for",
+            "label": "",
+            "image_prompt": "Cartoon of three college students climbing a three-step staircase made of giant logic gates, then a stack of code blocks, then a small circuit queue of marbles flowing through a pipe, in a messy hostel room with a cheap laptop, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon college electronics lab at night, a single empty glass display case with a spotlight where a circuit board should be, a suspicious student tiptoeing away with a bulging backpack, the tired engineer watching with deadpan eyes, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "shit",
+          "bucket",
+          "Damn",
+          "crap",
+          "fucked-up",
+          "rock"
+        ],
+        "hot_words": [
+          "IIT",
+          "Nvidia",
+          "embedded",
+          "verification",
+          "design",
+          "Verilog",
+          "SystemVerilog",
+          "FIFO",
+          "UART",
+          "GitHub"
+        ],
+        "description": "Chip careers aren't one job. Here are embedded, verification and design in plain English, plus a starter project path for ECE, EE and CS students. Reported hiring at IITs and NITs does not guarantee openings at other colleges.",
+        "hashtags": [
+          "#shorts",
+          "#semiconductor",
+          "#VLSI",
+          "#Verilog",
+          "#engineeringstudents",
+          "#placements"
+        ],
+        "caption": "Not from an IIT? Build the project anyway. IIT/NIT hiring news is no guarantee for your campus, but a FIFO with a testbench gives you something to show. 🔧 #VLSI #Semiconductor #Verilog #ECE #Placements #NeuralPulse",
+        "sources": [
+          {
+            "title": "Business Standard: IITs, NITs emerge as chip talent hubs as semiconductor hiring gains pace",
+            "url": "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html"
+          },
+          {
+            "title": "FlipitMoney (credits The Economic Times): Intel, Nvidia, Qualcomm ramp up hiring from IITs and NITs",
+            "url": "https://flipit.money/flips/intel-nvidia-qualcomm-ramp-up-hiring-from-iits-and-nits-for-chip-talent"
+          },
+          {
+            "title": "InSkill: VLSI design engineer vs verification engineer",
+            "url": "https://inskill.in/training/?p=7923"
+          },
+          {
+            "title": "Yoh: Embedded software engineer vs firmware engineer",
+            "url": "https://www.yoh.com/blog/embedded-software-engineer-vs-firmware-engineer"
+          },
+          {
+            "title": "Icarus Verilog documentation: simulation",
+            "url": "https://steveicarus.github.io/iverilog/usage/simulation.html"
+          }
+        ],
+        "fact_check": [
+          "Intel, Nvidia and Qualcomm are stepping up recruitment at IITs and NITs -> Business Standard (seen through search results only; the page returned 403) and FlipitMoney's republication crediting The Economic Times",
+          "Hiring news does not guarantee openings at other colleges -> caveat drawn from the scope of the reporting, which covers IIT and NIT campuses",
+          "Embedded roles involve software that runs on specific hardware -> Yoh",
+          "Verification engineers build testbenches to check a design before it is made in silicon; design engineers describe hardware in Verilog or SystemVerilog -> InSkill and role search results",
+          "Icarus Verilog is free, open-source software -> Icarus documentation and search results. It supports only part of SystemVerilog, so keep the first testbench simple",
+          "The order digital electronics, Verilog/SystemVerilog, then a FIFO or UART project is recommended advice, not a hiring requirement or a guarantee",
+          "Jokes about washing machines, relatives, rocks and FPGA boards are comedy, not factual claims"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 548,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
