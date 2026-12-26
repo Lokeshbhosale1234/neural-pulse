@@ -71925,6 +71925,148 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "cbe9c0de",
+      "created_at": "2026-12-26T07:52:07+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your API works in Postman but fails in the browser: CORS explained",
+        "category": "coding_skills",
+        "angle": "CORS is a browser rule that controls whether a page from one origin can read a response from another, and Postman doesn't enforce it. Show how to read the console error, allow your specific frontend origin on the server, and handle the preflight OPTIONS request. Warn against using browser extensions that disable CORS or allowing every origin without thinking, and note that CORS is not a substitute for authentication.",
+        "why_now": "Evergreen: students commonly hit this when connecting a frontend to a backend in college and portfolio projects, and being able to explain it helps in interviews.",
+        "evergreen": true,
+        "search_queries": [
+          "MDN Cross-Origin Resource Sharing CORS preflight request",
+          "MDN Access-Control-Allow-Origin credentials wildcard",
+          "OWASP CORS misconfiguration security guidance"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why Postman lied to you",
+        "hook_type": "contrarian",
+        "script": "Your API works in Postman. Your browser says hell no. Top three ways to fix this CORS shit. Postman isn't a browser, so it skips CORS. The browser decides if your page can read another origin's response. Number three: read the console error. It usually names the failed check. Actually read the damn thing. Number two: on your server, allow your exact frontend origin. Blindly allowing every origin is lazy bullshit. And number one: handle preflight. JSON or an Authorization header makes the browser send OPTIONS first, without credentials. Approve it with the right methods and headers. If your login middleware blocks it, you played your own ass. CORS-disabling extensions only fix your fucking laptop. And CORS isn't authentication. Anyone with curl walks right past that crap. Follow Neural Pulse, before your manager tests it in Postman and ships it.",
+        "card": {
+          "top": "TOP 3 FIXES",
+          "mid": "WORKS IN POSTMAN, DIES IN",
+          "big": "BROWSER"
+        },
+        "beats": [
+          {
+            "start": "Your API works",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer with dark eye circles at a messy desk at night, one monitor showing a big green checkmark, the other a giant angry red cross, holding a cold cup of chai, no text or logos"
+          },
+          {
+            "start": "Postman isn't a",
+            "label": "",
+            "image_prompt": "Cartoon nightclub entrance where a huge bouncer shaped like a browser window blocks a nervous data parcel, while a cheerful courier strolls freely through an unguarded back door, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon developer squinting through a giant magnifying glass at a glowing red warning triangle on a screen, as if decoding an ancient scroll, sticky notes everywhere, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon server rack dressed as a security guard checking the ID card of one specific smiling laptop, while a crowd of shady masked computers waits behind a velvet rope, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon small scout robot knocking politely on a fortress door before a big delivery truck arrives, a grumpy guard slamming the door in its face, developer facepalming nearby, no text or logos"
+          },
+          {
+            "start": "CORS-disabling extensions only",
+            "label": "",
+            "image_prompt": "Cartoon developer proudly celebrating on a tiny island with one working laptop while a sea of furious users on rafts wave broken phones, and a sneaky hacker slips through a side window of a server room, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse",
+            "label": "",
+            "image_prompt": "Cartoon manager in a tie happily pressing a giant red launch button while the office behind bursts into flames and a tired developer sips chai without reacting, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "hell",
+          "shit",
+          "damn",
+          "bullshit",
+          "ass",
+          "fucking",
+          "crap"
+        ],
+        "hot_words": [
+          "Postman",
+          "browser",
+          "CORS",
+          "console",
+          "origin",
+          "preflight",
+          "OPTIONS",
+          "credentials",
+          "authentication"
+        ],
+        "description": "Your API works in Postman but the browser blocks it? Here's how CORS actually works: read the console error, allow your exact frontend origin, and handle the preflight OPTIONS request. Don't mistake CORS for authentication.",
+        "hashtags": [
+          "#shorts",
+          "#cors",
+          "#webdevelopment",
+          "#api",
+          "#coding",
+          "#developers"
+        ],
+        "caption": "Postman said yes. Browser said absolutely not. 💀 Save this for your next CORS meltdown.\n#cors #webdev #api #codinglife #developersindia",
+        "sources": [
+          {
+            "title": "MDN: Cross-Origin Resource Sharing (CORS)",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
+          },
+          {
+            "title": "MDN Glossary: Preflight request",
+            "url": "https://developer.mozilla.org/en-US/docs/Glossary/preflight_request"
+          },
+          {
+            "title": "OWASP CORS Security Cheat Sheet",
+            "url": "https://cheatsheetseries.owasp.org/cheatsheets/CORS_Security_Cheat_Sheet.html"
+          },
+          {
+            "title": "Postman Community: No 'Access-Control-Allow-Origin' header is present",
+            "url": "https://community.postman.com/t/no-access-control-allow-origin-header-is-present-on-the-requested-resource/22199.md"
+          }
+        ],
+        "fact_check": [
+          "Postman is not a browser and does not enforce CORS -> Postman Community thread",
+          "CORS controls which other origins a browser lets a page's scripts read responses from -> MDN CORS guide",
+          "Error details are not available to JavaScript, so check the browser console -> MDN CORS guide",
+          "Allow exact trusted origins (scheme, host, port) from an allowlist; wildcard is acceptable only for truly public, non-credentialed data -> OWASP CORS Cheat Sheet",
+          "A JSON Content-Type or an Authorization header triggers an OPTIONS preflight on cross-origin requests -> MDN CORS guide (follows from its safelisted header and content-type rules)",
+          "Preflight requests never include credentials, and the real request is sent only if the server approves -> MDN CORS guide",
+          "Extensions that disable CORS change only the browser they are installed in, so other users are still blocked -> follows from CORS being enforced by each user's browser (MDN CORS guide)",
+          "CORS is not authentication, and non-browser clients such as curl are not stopped by it -> OWASP CORS Cheat Sheet"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 550,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
