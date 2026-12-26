@@ -71027,6 +71027,150 @@
           50.5
         ]
       ]
+    },
+    {
+      "id": "b356aa81",
+      "created_at": "2026-12-26T01:34:16+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "IT added 1.35 lakh jobs in FY26, but the government says it has no AI job-loss data: what freshers should check",
+        "category": "jobs_careers",
+        "angle": "A sector-wide hiring total doesn't show how many openings went to freshers, or how many jobs AI removed. Before picking a target role, check entry-level openings for it, list which of its routine tasks AI can already do (especially in junior engineering and customer support), and build one project that shows you can check, debug and improve AI output.",
+        "why_now": "Current coverage reports the government citing 1.35 lakh IT hires in FY26, saying it has no official data on AI job losses, and flagging risk to junior IT engineers and customer support staff.",
+        "evergreen": false,
+        "search_queries": [
+          "government Parliament reply AI job losses no official data IT sector 1.35 lakh FY26",
+          "MeitY statement AI risk junior IT engineers customer support December 2026",
+          "NASSCOM FY26 IT industry net employee additions 1.35 lakh"
+        ],
+        "source_titles": [
+          "No Official Data On AI Job Losses: Govt Cites 1.35 Lakh IT Hires, Private Trackers Flag Thousands of Cuts - Outlook India",
+          "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26 - Moneycontrol.com",
+          "AI poses job risks for junior IT engineers, customer support staff: Govt - ETHRWorld"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVExoc2I2MWJfQzJYLXp4X0wzaXk5WlBfSE5UMEluQTBubkQyd3FhWnNqNXllcXVETmQ2ZTBsODg1UDhYNm12eXVaNlVPSG5HTEVWS3FkclFyQVNJMjhzZl9ha3hkd0VEQ21rbl9QRGM5Y0ZDOWhzTmlkZlVUY1hnaEdfelFOWVU0Qml1T3lOdXBONmxmZVpfTEt4SjRZQ2h3MlBQcUJ4b0F3VjZlYllZRlBibE5JM2E2MWJ0REpKWGXSAc4BQVVfeXFMTlpXZGVIMXdyXzF1VTBzaGtjS3BVejhjaHRIQlRjcDcxS1d1TjVSVnFZbklJNzVhY3FaV29uZkZ1dDlOZlB4WHptdk45Xy1mUVZiX3I3aTNMYjFFM1d0RHJTeWhRZGUzOVlFMWhPc2lKQXZfelZxbWR1NXVGZWN0Ty1UTnhQWmdlSnoyaENuZU8weEFvc2xFcUZ6NXZNMUg1bnBQaDM1MmlXYWJpdDJjd3gzUEhIT1I2U2JwbHo0S1pzaXU5OGlXMEpEcjVYdGc?oc=5",
+          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQXzFvVHNiM3VzVVBZRWtEby11SlpacjVYaUZqVE00M2tsNVE2QkRPa01WQ1BzRHItVi1mdUxkanpJRDV0X081aHhaZWpvbkUzWkNINXVHanVWWjFXWE8yVVRlM0FqY29UOFA2cjJJRkRIeE5zUDg1bWhfRmZDTVJob044cTE0X1JVVU9CYllGLWFwX2tWRHdmejhjUHR6UzB5ekdqanBVaWphVjA2N19LZUg0OUQwTG9HNW1pVUx0bjVTMk1mRUI5SHpKUk53WkhLbGtuMEFsbmNYd9IB3wFBVV95cUxOX1lqRzRrb1pQYVFyTm84bGhRbWFRQ1hELVBxakV3N0FLQWVWOVZYV3BlaHRDU0FmVzE4MnFObG1vYk5zU2tzQmlvMFJ6VWttTmU2dnk1NjRpWko2LWtoUUpYV2o3Qy1vM1loLVl0ZXpsaXhrNUw2N2RES1J6RHVRUFRqNlNYU20zU215MlF1WVZzVmxHU2txOFc3MmRuSHRUWTVPWGV3bXB5YWs5RFloYkNxZThBc0N5NkNONUxZcVNScHVON1VuOVUtMzFieC1NdVJETzBuWUJpQkVUSkFF?oc=5",
+          "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWjA2OHFYZHRaZm90SFo3dTBKTzlRMXFSNzVPeUVGdl93X19iM3pJa04yOXVKNlNxYUtLa0c2REp0TUtlelZ3VE8wMU5GMmdyakdZdVNpek9BalZOTTdFNDFCWEs3dHIyZGItUkVHWjBHYTZhU3AwRHVwV21YU2l0WDh5NTFiTTBKa1hNVnJRTkhERGdfWXdRalR3MEFwUkl6bG1SUzdpZnB5RzVXaFh6X25hMDFmZFhzTVExTmhwdTVUUDdTOEZJem1KU2ozUUg5em9FRmxvWVBSQ1pZZUtfdjRBMTJ2WVpUQlNF0gHwAUFVX3lxTE1Wc0sxMENjZk4yTHoybWVueEl5TzQzSmNOWVRrMGZ1QlhEaUVPUW9oZ1NDcC1GNFNfMGI4SXQwTUItalF0NklnX21oOGhucXJtZnZ5eUhIMUZ3T2lSYlYydXk4OWszU3U2cHpUcmtHdWtZRW0wR0JwdmM5akt2N1o1WTFORnlCV3BXbEZtM3BrRzVfb05NV0pLMmNSWFhRbXBwelhWRVl3bjE3WXhDMmxJMk9wc0xLb2lXaTF2enVCTlJqcWtRVVFZYl8zQTR0SmZSWWZuQXl2Y29oY0kxVFp6U25QY2dtV054cHlkbzlEeg?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Freshers, don't celebrate IT hiring",
+        "hook_type": "contrarian",
+        "script": "Fresher? Put the damn sweets down. Government says IT added about one point three five lakh net jobs last financial year. Freshers' share? Not mentioned. AI job losses? Labour ministry has no sector-wise data. Top three checks. Number three: count entry-level openings for your target role. Big totals mean shit if yours has five. Number two: list its routine tasks AI can already do. Government flags junior testers and first-level support. If that's your whole job, you're fucked. And number one: build one project where you check, debug and improve AI output. Be the adult supervising the bullshit. Follow Neural Pulse, before AI takes your crappy cubicle.",
+        "card": {
+          "top": "TOP 3 CHECKS",
+          "mid": "BEFORE YOU PICK AN",
+          "big": "IT ROLE"
+        },
+        "beats": [
+          {
+            "start": "Fresher? Put the",
+            "label": "",
+            "image_prompt": "Cartoon scene of an excited young graduate in a tiny hostel room holding a box of Indian sweets, while a tired software engineer with dark eye bags and a huge coffee mug calmly pushes the box down, confetti falling sadly, no text or logos"
+          },
+          {
+            "start": "Government says IT",
+            "label": "",
+            "image_prompt": "Cartoon government clerk proudly unveiling a giant golden trophy-shaped pile of office ID lanyards, while a crowd of graduates squints through magnifying glasses trying to find their share, a filing cabinet beside them hanging open and completely empty with a moth flying out, no text or logos"
+          },
+          {
+            "start": "Number three: count",
+            "label": "#3",
+            "image_prompt": "Cartoon of a huge queue of nervous graduates with resumes stretching around an office block, all waiting for five tiny chairs behind a velvet rope, a bored security guard yawning, no text or logos"
+          },
+          {
+            "start": "Number two: list",
+            "label": "#2",
+            "image_prompt": "Cartoon of a cheerful robot with six arms clicking test buttons and answering several headset phones at once, while a junior employee stares in horror holding a single headset and a half-eaten samosa, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon young developer dressed like a strict school teacher, holding a red pen and correcting the homework of a sheepish small robot sitting at a school desk, crumpled papers and a bug in a glass jar nearby, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon robot lounging in a cramped grey office cubicle with its feet on the desk, sipping from a stolen coffee mug, while the tired engineer peeks over the partition looking betrayed, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "mentioned",
+          "shit",
+          "fucked",
+          "bullshit",
+          "crappy"
+        ],
+        "hot_words": [
+          "Fresher",
+          "net",
+          "Freshers'",
+          "entry-level",
+          "routine",
+          "fucked",
+          "debug",
+          "improve"
+        ],
+        "description": "IT added about 1.35 lakh net employees in FY26, but that total doesn't tell you how many were freshers, and the Labour Ministry says it has no sector-wise data on AI job losses. Here are three checks to run before you pick your target role.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#ITjobs",
+          "#AIjobs",
+          "#placements",
+          "#techcareers"
+        ],
+        "caption": "1.35 lakh net IT jobs sounds great. Now find out how many are for you. 👀\n#freshers #ITjobs #AIjobs #placements #techcareers",
+        "sources": [
+          {
+            "title": "ANI: Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
+            "url": "https://www.aninews.in/news/business/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses20261225095834/"
+          },
+          {
+            "title": "ANI: AI poses job risks for junior IT engineers, customer support staff: Govt",
+            "url": "https://www.aninews.in/news/business/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt20261224183803/"
+          },
+          {
+            "title": "Indian Television: AI may be taking jobs, but New Delhi isn't counting the casualties",
+            "url": "https://indiantelevision.com/mam/ai-may-be-taking-jobs-but-new-delhi-isnt-counting-the-casualties/"
+          },
+          {
+            "title": "DNP India: AI risk to IT jobs, Rajya Sabha statement",
+            "url": "https://www.dnpindia.in/business/ai-risk-to-it-jobs-government-told-rajya-sabha/625641/"
+          },
+          {
+            "title": "Business Today: IT industry likely to hire 135,000 employees in FY26, projects Nasscom",
+            "url": "https://www.businesstoday.in/latest/corporate/story/it-industry-likely-to-hire-135000-employees-in-fy26-projects-nasscom-517760-2026-02-24"
+          }
+        ],
+        "fact_check": [
+          "About 1.35 lakh net additions in FY26, workforce about 60 lakh. This is a Nasscom estimate (February 2026) that the government cited, not a government headcount -> Business Today, DNP India",
+          "Labour Ministry (MoS Shobha Karandlaje, written Rajya Sabha reply) keeps no sector-wise data on jobs lost or at risk due to AI -> ANI, Indian Television. One aggregator reading disputes this wording; I did not see the original reply text, so check it if challenged",
+          "The reply, citing NITI Aayog, flagged routine roles such as junior QA engineers and Level-1 customer support agents ('junior testers and first-level support') -> DNP India, ANI",
+          "'Freshers' share? Not mentioned' rests on the news coverage of the reply and the Nasscom total, none of which gave a fresher breakdown -> DNP India, Indian Television, Business Today",
+          "The ANI pages blocked direct fetching (403), so their content was checked through search summaries and the other outlets listed"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 541,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
