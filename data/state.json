@@ -71171,6 +71171,146 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "c32bcfa2",
+      "created_at": "2026-12-26T01:41:36+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 0.1 + 0.2 isn't 0.3 in your code, and why you shouldn't store money as a float",
+        "category": "coding_skills",
+        "angle": "Computers store most decimal fractions only approximately in binary. For money, use integer paise or a decimal type, set a clear rounding rule, and compare floats with a tolerance. Show the bug in a 10-second demo and explain how to answer it in an interview or fix it in a billing or UPI-style student project.",
+        "why_now": "Evergreen: a common source of bugs in student projects and a useful interview concept in Python, JavaScript, Java and C++.",
+        "evergreen": true,
+        "search_queries": [
+          "Python documentation floating point arithmetic issues and limitations 0.1 + 0.2",
+          "IEEE 754 double precision decimal fraction representation error",
+          "best practice storing currency integer minor units vs decimal type"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your code can't add",
+        "hook_type": "question",
+        "script": "Type zero point one plus zero point two into Python. Your laptop flunks primary school maths. Top three things to know before your billing app eats shit. Number three: the demo. You get zero point three, fifteen zeros, then a four. What the hell is that four? Number two: the interview answer. Binary stores most decimal fractions approximately. Blame Python and your ass is rejected. And number one: the fix. Store money as integer paise, or a decimal type. Even Razorpay's API wants paise. Set a rounding rule. Compare floats with tolerance. Or get fucked by your own damn invoice. Follow Neural Pulse, before your app invents its own paise.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "BEFORE FLOATS WRECK YOUR",
+          "big": "BILLING APP"
+        },
+        "beats": [
+          {
+            "start": "Type zero point",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired young Indian software engineer with dark eye circles and a giant mug of chai, staring in disbelief at a laptop while the laptop wears a school dunce cap and counts on tiny cartoon fingers, messy hostel desk at night, no text or logos"
+          },
+          {
+            "start": "Top three things",
+            "label": "",
+            "image_prompt": "Cartoon style, a chaotic small shop billing counter where a computer monster is gobbling up paper receipts and coins, shopkeeper and young developer watching in horror, bright exaggerated colours, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a developer with a huge magnifying glass inspecting a tiny mischievous gremlin hiding at the far end of an extremely long chain of empty hoops stretching out of a laptop screen, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a nervous college student in an oversized formal shirt sweating in a job interview, pointing accusingly at a confused friendly green snake on a laptop, stern interviewer reaching for a giant rubber stamp, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a proud developer carefully stacking whole identical copper coins into neat towers inside a sturdy vault, broken half coins swept into a dustbin, golden light, no text or logos"
+          },
+          {
+            "start": "Even Razorpay's API",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a friendly robot cashier at a payment gate accepting only whole coins and firmly pushing back a crumbling half-melted coin offered by a sheepish developer, colourful Indian street market behind, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a runaway laptop spraying a fountain of glowing imaginary ghost coins across a hostel room while the exhausted developer dives to shut the lid, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "flunks",
+          "shit",
+          "four",
+          "hell",
+          "ass",
+          "rejected",
+          "fucked",
+          "damn"
+        ],
+        "hot_words": [
+          "Python",
+          "four",
+          "Binary",
+          "approximately",
+          "paise",
+          "decimal",
+          "rounding",
+          "tolerance",
+          "invoice"
+        ],
+        "description": "Why does zero point one plus zero point two give 0.30000000000000004? Binary floats store most decimal fractions only approximately, so for money use integer paise or a decimal type (built from strings, like Decimal('0.1')), set a clear rounding rule, and compare other floats with a tolerance such as math.isclose().",
+        "hashtags": [
+          "#shorts",
+          "#coding",
+          "#python",
+          "#programming",
+          "#codinginterview",
+          "#developers"
+        ],
+        "caption": "Your laptop can't add, and your billing project is about to find out 💀 Save this before your next interview.\n#coding #python #programming #codinginterview #developers #techindia",
+        "sources": [
+          {
+            "title": "Python 2.7 Tutorial: Floating Point Arithmetic (shows 0.1 + 0.2 = 0.30000000000000004)",
+            "url": "https://docs.python.org/2.7/tutorial/floatingpoint.html"
+          },
+          {
+            "title": "Python 3 Tutorial: Floating-Point Arithmetic, Issues and Limitations",
+            "url": "https://docs.python.org/3/tutorial/floatingpoint.html"
+          },
+          {
+            "title": "Python decimal module documentation",
+            "url": "https://docs.python.org/3/library/decimal.html"
+          },
+          {
+            "title": "Razorpay Docs: Create an Order (amount in smallest currency sub-unit)",
+            "url": "https://razorpay.com/docs/api/orders/create.md"
+          }
+        ],
+        "fact_check": [
+          "0.1 + 0.2 in Python returns 0.30000000000000004 (3, then fifteen zeros, then 4) -> Python 2.7 floating point tutorial",
+          "Most decimal fractions cannot be represented exactly as binary fractions; Python floats are IEEE 754 double precision on almost all platforms -> Python 3 floating point tutorial",
+          "math.isclose() is useful for comparing inexact float values -> Python 3 floating point tutorial",
+          "Decimal is preferred in accounting applications with strict equality needs, supports explicit rounding modes, and should be built from strings to avoid inheriting float error -> Python decimal docs",
+          "Razorpay's API takes the amount in the smallest currency sub-unit, e.g. ₹299 is passed as 29900 paise -> Razorpay Create Order docs"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 543,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
