@@ -76633,6 +76633,150 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "482594de",
+      "created_at": "2026-12-27T07:48:27+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 100% test coverage can still miss obvious bugs",
+        "category": "coding_skills",
+        "angle": "Coverage shows which lines ran, not whether the tests would catch a wrong result. Show a test that executes a discount function but asserts nothing, then change '>' to '>=' to show how mutation testing exposes weak tests. Takeaway: run a mutation tool (Stryker for JavaScript, PIT for Java, mutmut for Python) on one module of your project, strengthen the assertions, and be ready to explain this in interviews.",
+        "why_now": "Evergreen testing fundamental, especially useful when AI tools generate tests that pass and need checking. Hacker News items on Stryker and Parrot make it timely.",
+        "evergreen": true,
+        "search_queries": [
+          "Stryker mutation testing documentation mutation score vs code coverage",
+          "PIT mutation testing Java and mutmut Python official documentation",
+          "Parrot find tests that pass without testing anything"
+        ],
+        "source_titles": [
+          "Stryker – What is mutation testing? (11 pts)",
+          "Parrot – Find tests that pass without testing anything (25 pts)"
+        ],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your 100% coverage is lying",
+        "hook_type": "contrarian",
+        "script": "Your tests have one hundred percent coverage. They can still catch jack shit. Top three reasons why. Number three: coverage only shows which lines ran. Not whether the answer was right. That's attendance, not a damn exam. Number two: this test calls your discount function and asserts nothing. Full coverage. It could give away the whole store, and the test says, nice, ship that crap. And number one: mutation testing. The tool changes greater than to greater than or equal, then reruns your tests. Still green? Your tests are fucking decorative. Fix it. Run Stryker for JavaScript, PIT for Java, or mutmut for Python on one module. Assert the exact price right at the discount limit. Explain that in interviews and sound scary smart, hell yeah. Follow Neural Pulse, before your bullshit tests approve a free iPhone.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "100% COVERAGE STILL",
+          "big": "MISSES BUGS"
+        },
+        "beats": [
+          {
+            "start": "Your tests have",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer with dark eye circles and a chai cup, proudly pointed at by a giant glowing green progress bar, while huge grinning bugs crawl out from behind the monitor, messy office at night, no text or logos"
+          },
+          {
+            "start": "Number three: coverage",
+            "label": "#3",
+            "image_prompt": "Cartoon classroom where lines of code shaped like sleepy students raise their hands for attendance while a blank exam paper gathers cobwebs on the teacher's desk, no text or logos"
+          },
+          {
+            "start": "Number two: this",
+            "label": "#2",
+            "image_prompt": "Cartoon security guard robot fast asleep with a big green thumbs up, while shoppers wheel televisions and sofas out of a store for free behind it, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon mischievous little mutant gremlin secretly swapping a puzzle piece inside a giant machine, while a row of inspectors wearing blindfolds cheerfully wave it through under green lights, no text or logos"
+          },
+          {
+            "start": "Fix it. Run",
+            "label": "",
+            "image_prompt": "Cartoon engineer in a lab coat zapping mutant gremlins with a bug-spray cannon inside one small glass box of a huge software factory, determined expression, no text or logos"
+          },
+          {
+            "start": "Explain that in",
+            "label": "",
+            "image_prompt": "Cartoon job interview where a confident young candidate explains something with sparkling eyes while the stunned interviewer drops their coffee mug, bright office, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon delivery truck unloading a mountain of free smartphones onto a street as a panicking engineer and a furious boss chase it, dramatic sunset, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "damn",
+          "nothing",
+          "crap",
+          "fucking",
+          "hell",
+          "bullshit"
+        ],
+        "hot_words": [
+          "coverage",
+          "asserts",
+          "nothing",
+          "mutation",
+          "Stryker",
+          "PIT",
+          "mutmut",
+          "interviews"
+        ],
+        "description": "100% test coverage only proves your code ran, not that your tests would catch a wrong answer. See how mutation testing exposes weak tests, then try Stryker (JavaScript), PIT (Java) or mutmut (Python) on one module of your own project.",
+        "hashtags": [
+          "#shorts",
+          "#softwaretesting",
+          "#mutationtesting",
+          "#coding",
+          "#techcareers",
+          "#developers"
+        ],
+        "caption": "100% coverage, 0% clue 💀 Run a mutation test on one module and see which mutants survive.\n#coding #softwaretesting #mutationtesting #developers #techcareers",
+        "sources": [
+          {
+            "title": "Stryker Mutator docs: Introduction",
+            "url": "https://stryker-mutator.io/docs/"
+          },
+          {
+            "title": "Stryker Mutator docs: Supported mutators",
+            "url": "https://stryker-mutator.io/docs/mutation-testing-elements/supported-mutators/"
+          },
+          {
+            "title": "PIT: Mutators",
+            "url": "https://pitest.org/quickstart/mutators/"
+          },
+          {
+            "title": "mutmut README",
+            "url": "https://raw.githubusercontent.com/boxed/mutmut/main/README.rst"
+          }
+        ],
+        "fact_check": [
+          "Coverage does not show how effective tests are -> https://stryker-mutator.io/docs/",
+          "A mutant that leaves all tests passing has survived, which points to weak or missing tests -> https://stryker-mutator.io/docs/",
+          "Stryker can mutate '>' to '>=' -> https://stryker-mutator.io/docs/mutation-testing-elements/supported-mutators/",
+          "PIT's Conditionals Boundary mutator, on by default, changes '>' to '>=' -> https://pitest.org/quickstart/mutators/",
+          "mutmut is a mutation testing tool for Python -> https://raw.githubusercontent.com/boxed/mutmut/main/README.rst",
+          "Logic, not a sourced claim: a test with no value assertion can execute every line and still pass with a wrong result, unless the code throws an error",
+          "Logic, not a sourced claim: '>' and '>=' differ only at the threshold, so the test must assert the price at exactly the discount limit to catch that mutant",
+          "The suggested 'Parrot' lead could not be verified, so it was not used"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 600,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
