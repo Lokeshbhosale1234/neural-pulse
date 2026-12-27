@@ -76487,6 +76487,152 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "e80258e8",
+      "created_at": "2026-12-27T07:38:52+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI-powered hack reportedly hits 50+ Chinese payment firms: check these before you ship a payments project",
+        "category": "ai_tools",
+        "angle": "Turn the incident into a defence checklist for student and junior devs building payment features: keep secret keys off the client and out of repos, verify payment status and webhook signatures on the server, rate-limit sensitive endpoints, patch dependencies and set alerts for unusual transaction spikes. Present these as general good practice, not as the confirmed cause of this attack, unless reporting establishes how the attackers got in.",
+        "why_now": "Reports citing Caixin say an AI-driven attack hit payment firms on Christmas Eve (24 December), with more than 50 affected. It is about three days old, and payment integrations are common in student and early-career projects.",
+        "evergreen": false,
+        "search_queries": [
+          "Caixin AI-powered hack more than 50 Chinese payment firms December 2026",
+          "China payment companies AI cyberattack Christmas Eve method losses official statement",
+          "payment gateway integration security webhook signature verification server-side best practices India"
+        ],
+        "source_titles": [
+          "AI-driven cyberattacks hit China's payment firms on Christmas Eve - Business Standard",
+          "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - ET Enterprise AI"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUQxcEFMZjNldmxVYTN2MTlsbk1SX0FUdnFoN0NFX1dlamFDam9OSmdNMmp6ems2UklycHpBRlVhX3VDT3RpWlBiVHB0XzFOZHZqUTNILXdVN2Q4UkJQWEpwem1rUDhFbk92Wkt6dlhLcUV1WTBwdDRCQktnb0sxV1ZhNTUzWllGQ1lvLUxEOTNUTmFaZmZyUUdDZ0JNcEJ1MTZvMy10eENlcWQxbFRCYzJWR193MThSM09rZGx4YzBiSFB0RUtzaGFn0gHPAUFVX3lxTE5zYjh2X3RmS2x6ajIydGtON05VVjlCLVo2RGwwQ1QxV1NaOHB3T1dmX0pQeHdSNXVlblBid0pjaVdCamlETVpURDRacFhQSVVsTW1Ed3NaZXRiTG9CSHV1bVNhNDM2dGR6S0hsNFpkbk94WHZJc1RYR3k4TWJnUnI5UXREcjdYaDV5YW5GRHc1LWM2bzVwQWpGWnRaMDN3SkY4aUIzdG9vZE1PelpOcXFtcXNPYnBibXhXb0JCVUZMNExRYnR1RmxsRktNSDJ1bw?oc=5",
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbW5iZlhDWm11MHJDbVhrZHI0T0Y1UWJ5YmpFT1RrU2VBa0VSU2pzMjlZMHk1ckxMMWF4bUpXakVDSzA5Nk1RUlZoZm5BWjlRM004Y3hhMlhsU0FUUHNBekZFS2tSRk9iRU1LMXk0X015a0hqRHJtNEFhNnNPRTIySFJwZTRpay1zZUdhZFZjbjRjUmlwZC1wTWhJd0lEUFNCMEw5V3liUy04N2VZRFZ5emoxZ1BYOUwxZ0JYbkdCMlI5bWJpYlVMS3RsblcxLXBZQ1FrVjl30gHbAUFVX3lxTE95dl9CS2FXZGRqemwyQ2hZV3J2Z3JzdEFmVXN4QjhTZUNKcXU2eDJfcUVwcDRDSHk5T05jVWhEa1Q3V3dPSVlDd25XelFGZzNOUEZQZkJyV2hQQnFMdmpIX3k2ODhGRkdkUDNDN0Rndy1VT1RzSE0wQ0l4ZS1fNndlaUFLTW54dHdxeHZ0MFZBOG0yTFc3Qi1abGN5S2dtWkY5dnRTZ0szb1pzYUNzN0g5ZFE3VXgwbVhXZWRqdFJEZTVtUURIalJjQ0kwSFdSOFNiN3FjQ1M5YXhIYw?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Can hackers drain your app?",
+        "hook_type": "mistake",
+        "script": "Building a payments app? Top five checks before a hacker owns your ass. AI-assisted hackers reportedly hit over fifty Chinese payment firms. Reports say they abused business software, altered code, and sent banks transfer orders. General checks for you, not their autopsy. Number five: secret keys stay on the server. Push one to GitHub, and congrats, you've open-sourced your damn wallet. Number four: verify payment status and webhook signatures server-side. \"Frontend said success\" is bullshit. Number three: rate-limit login, OTP and payment endpoints. Otherwise bots hammer that shit nonstop. Number two: patch your dependencies. That library from twenty twenty-one? Older than your career, and probably fucked. And number one: alert on weird transaction spikes. Or your boss spots it first, at three a.m. Hell of a call. Follow Neural Pulse, before your secret key funds someone's Goa trip.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE HACKERS DRAIN",
+          "big": "YOUR APP"
+        },
+        "beats": [
+          {
+            "start": "Building a payments",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer with dark eye circles, clutching a coffee mug in a messy hostel room, staring in horror at a laptop as a cartoon robot hand reaches out of the screen to grab their wallet, neon lighting, no text or logos"
+          },
+          {
+            "start": "Number five:",
+            "label": "#5",
+            "image_prompt": "Cartoon of a sleepy college student happily tossing a giant golden key out of a hostel window into a crowd of grinning cartoon burglars holding nets, bright comic style, no text or logos"
+          },
+          {
+            "start": "Number four:",
+            "label": "#4",
+            "image_prompt": "Cartoon of a stern server rack dressed as a nightclub bouncer, inspecting a suspicious payment receipt with a magnifying glass while a shady character in a fake moustache sweats at the door, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon of a swarm of tiny manic robots ramming a single office door with a battering ram at night, while a bouncer holds up a hand to let only one through, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon of a crumbling ancient stone pillar covered in cobwebs and duct tape holding up a shiny modern skyscraper, a nervous developer poking it with a stick, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a developer in pyjamas jolting awake in the dark as a huge red alarm bell rings over the bed and coins fly out of a laptop, an angry boss glaring from a phone screen, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a cheerful masked hacker in a floral shirt and sunglasses relaxing on a sunny Indian beach with a coconut drink, spinning a golden key on one finger, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "fifty",
+          "damn",
+          "bullshit",
+          "shit",
+          "fucked",
+          "Hell"
+        ],
+        "hot_words": [
+          "payments",
+          "hacker",
+          "fifty",
+          "secret",
+          "webhook",
+          "server-side",
+          "rate-limit",
+          "patch",
+          "alert",
+          "spikes"
+        ],
+        "description": "AI-assisted hackers reportedly hit more than fifty Chinese payment firms, according to Caixin as cited by Reuters. Here are five general security checks for student and junior devs before shipping payment features; they are good practice, not a confirmed fix for this attack.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#webdev",
+          "#payments",
+          "#developers",
+          "#coding"
+        ],
+        "caption": "Your payment project works. So does the hacker. 💀 Five checks before you ship.\n#cybersecurity #webdev #coding #developers #techindia #reels",
+        "sources": [
+          {
+            "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports (Reuters via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+          },
+          {
+            "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms (Security Affairs)",
+            "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+          },
+          {
+            "title": "Razorpay Docs: Validate and test webhooks",
+            "url": "https://razorpay.com/docs/webhooks/validate-test.md"
+          },
+          {
+            "title": "Razorpay Docs: Security best practices",
+            "url": "https://razorpay.com/docs/payments/payment-gateway/s2s-integration/test-s2s/best-practices/security.md"
+          }
+        ],
+        "fact_check": [
+          "AI-assisted hackers reportedly breached more than fifty third-party payment firms in China -> Reuters citing Caixin (Investing.com)",
+          "Attackers reportedly exploited weaknesses in internal management software, altered code and sent transfer orders to banks -> Reuters citing Caixin; Security Affairs. This has not been officially confirmed in the reporting checked.",
+          "Verify webhook signatures on the server and keep the key secret off the client -> Razorpay docs",
+          "Rate limiting, dependency patching and transaction-spike alerts -> general security good practice, not separately sourced and not presented as the cause or fix of this attack",
+          "Jokes about GitHub, bots, old libraries, the boss and Goa are comic opinion, not reported events"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 598,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
