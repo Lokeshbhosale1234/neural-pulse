@@ -76491,7 +76491,7 @@
     {
       "id": "e80258e8",
       "created_at": "2026-12-27T07:38:52+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "AI-powered hack reportedly hits 50+ Chinese payment firms: check these before you ship a payments project",
         "category": "ai_tools",
@@ -76620,11 +76620,11 @@
       "choices": {
         "hook_type": "mistake",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "21:00",
         "category": "ai_tools"
       },
       "telegram_message_id": 598,
-      "publish_after": null,
+      "publish_after": "2027-01-02T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
