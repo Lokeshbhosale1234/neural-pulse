@@ -75190,6 +75190,145 @@
         ]
       ],
       "youtube_manual": true
+    },
+    {
+      "id": "6189b9e0",
+      "created_at": "2026-12-27T01:33:34+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Frontier-level AI reaches laptop-sized open models in about 11 months: what you can run yourself",
+        "category": "ai_tools",
+        "angle": "Show students how to choose an open model that fits their RAM, try it locally for coding help or a portfolio project without per-token API fees, and test it on their own tasks before trusting it. Explain that 'laptop-sized' doesn't mean every student laptop can run it, and that the 11-month lag depends on how the analysis defines 'frontier' and 'laptop-sized'.",
+        "why_now": "It is trending on Hacker News with 772 points and gives a concrete figure on how quickly AI capability is reaching personal hardware. Confirm the publication date and method before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later analysis",
+          "open weight models run on 8GB 16GB RAM laptop requirements December 2026",
+          "Ollama LM Studio model memory requirements quantization"
+        ],
+        "source_titles": [
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+        ],
+        "source_links": [
+          "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        ]
+      },
+      "script": {
+        "title": "Can your laptop run this?",
+        "hook_type": "news_flash",
+        "script": "Your eight GB laptop heard frontier AI runs on laptops now, and shit itself. Top three reality checks. Number three: Epoch AI says small open models catch the best AI in about eleven months, on average. The latest gap? Sixteen months. Read the damn fine print. Number two: frontier means the best model tested, even restricted ones. Laptop-sized means under forty billion parameters, on a forty-eight GB MacBook Pro. That's not a student laptop. That's your fucking college fees. And number one: run what fits. Eight GB? Try Qwen three point five, four B. Sixteen? Try nine B. Use Ollama or LM Studio. No per-token bill. These aren't the study's models, so lower your damn expectations. Test it on your own bugs. If it invents functions, fire its ass. Follow Neural Pulse, before your laptop fan resigns.",
+        "card": {
+          "top": "TOP 3 REALITY CHECKS",
+          "mid": "FRONTIER AI ON",
+          "big": "YOUR LAPTOP?"
+        },
+        "beats": [
+          {
+            "start": "Your eight GB",
+            "label": "",
+            "image_prompt": "Cartoon of a tiny, cheap, sticker-covered student laptop with a terrified face, sweating and trembling on a messy hostel desk as a giant glowing robot brain tries to squeeze into its screen"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon race where a small scrappy robot with a backpack jogs far behind a huge shiny rocket-powered robot, a giant wall calendar with blank pages flying off beside the track, a tired Indian software engineer watching with a magnifying glass"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon of a broke Indian college student hugging an empty wallet and staring in horror at a gleaming premium silver laptop on a velvet pedestal behind a rope barrier, a parent fainting in the background"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a student happily fitting a small friendly robot into a modest laptop like a puzzle piece, while an oversized robot is stuck in the doorway of the hostel room, chai cup and tangled charger on the desk"
+          },
+          {
+            "start": "Test it on",
+            "label": "#1",
+            "image_prompt": "Cartoon job interview where a sarcastic Indian software engineer grills a small nervous robot, holding up a jar full of real squashy cartoon bugs, the robot proudly presenting an imaginary invisible object"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon laptop cooling fan with arms and a tired face walking out of a smoking laptop, carrying a cardboard box of belongings, a student begging it to stay"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "Sixteen",
+          "damn",
+          "fucking",
+          "fees",
+          "ass"
+        ],
+        "hot_words": [
+          "eleven",
+          "Sixteen",
+          "restricted",
+          "forty-eight",
+          "fits",
+          "Ollama",
+          "bugs",
+          "ass"
+        ],
+        "description": "Epoch AI found that open models under 40B parameters took about 11 months on average to match frontier capability, but its test machine was a 48GB MacBook Pro and the latest gap is about 16 months. On 8GB, try qwen3.5:4b with a modest context; on 16GB, try qwen3.5:9b. These are starting points, not the models in the study, so test them on your own tasks before trusting them.",
+        "hashtags": [
+          "#shorts",
+          "#LocalAI",
+          "#Ollama",
+          "#LMStudio",
+          "#CodingStudents",
+          "#AI"
+        ],
+        "caption": "Frontier AI on your laptop? Read the fine print first 💀 8GB: try a 4B model. 16GB: try 9B. Test before you trust.\n#LocalAI #Ollama #LMStudio #CodingStudents #DevLife #NeuralPulse",
+        "sources": [
+          {
+            "title": "Epoch AI: Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+          },
+          {
+            "title": "Ollama library: qwen3.5 tags and download sizes",
+            "url": "https://ollama.com/library/qwen3.5/tags"
+          },
+          {
+            "title": "LM Studio docs: System requirements",
+            "url": "https://lmstudio.ai/docs/app/system-requirements"
+          },
+          {
+            "title": "Ollama docs: Context length",
+            "url": "https://docs.ollama.com/context-length"
+          }
+        ],
+        "fact_check": [
+          "Open-weight models under 40B parameters took 11.2 months on average, since January 2024, to match frontier capability on the Epoch Capabilities Index (90% CI 9.8 to 12.2) -> Epoch AI, published 22 December 2026",
+          "The gap was 16.2 months in December 2026, up from 6.3 months in January 2024 -> Epoch AI",
+          "Frontier means the best across all evaluated models, including limited-access ones -> Epoch AI",
+          "Laptop-sized means under 40B parameters, small enough for a 48GB MacBook Pro (priced at $3,299) -> Epoch AI. 'College fees' is a joke comparison",
+          "qwen3.5:4b is about a 3.3 to 4.0GB download and qwen3.5:9b about 6.6 to 7.6GB; runtime memory is higher than download size and grows with context length -> Ollama library and Ollama context docs",
+          "Matching 4B to 8GB and 9B to 16GB is a suggested starting point based on those sizes, not an official requirement or a guarantee of speed -> editorial judgment",
+          "LM Studio recommends 16GB or more; 8GB Macs may work with smaller models and modest context -> LM Studio docs",
+          "Running a model locally with Ollama or LM Studio has no per-token API fee; hardware, electricity and download data still cost money -> general property of local inference"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 587,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
