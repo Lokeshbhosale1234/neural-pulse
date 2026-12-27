@@ -75329,6 +75329,140 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "b3a2cbc2",
+      "created_at": "2026-12-27T01:40:40+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why a good-looking resume can turn into gibberish for hiring software, and how to check yours in 30 seconds",
+        "category": "jobs_careers",
+        "angle": "Copy all the text from your resume PDF into a plain text editor. If the order is jumbled or skills and contact details are missing, some applicant tracking systems may also misread it. Use a simple single-column layout, standard section headings and real text instead of icons or skill bars, and mirror job-description keywords only where they are true. This is a quick check, not a guarantee of passing any particular system.",
+        "why_now": "Evergreen: freshers apply to jobs all year, and this is a free check they can do before their next application.",
+        "evergreen": true,
+        "search_queries": [
+          "applicant tracking system resume parsing multi-column tables graphics official guidance",
+          "Workday Greenhouse resume parsing supported formats help",
+          "university career center ATS friendly resume plain text test"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your resume might be gibberish",
+        "hook_type": "contrarian",
+        "script": "Your pretty resume might be pure gibberish to hiring software. Here are the top three fixes, starting with a thirty-second damn test. Number three: copy all the text from your resume PDF into a plain text editor. Jumbled order? Missing phone number? Some hiring software may misread it too. Your masterpiece now reads like a drunk family WhatsApp forward. Shit. Number two: kill the fancy layout. Greenhouse, a hiring platform, says columns, tables and graphics can break its resume reading. That four-star Python skill bar? Decorative bullshit. And number one: keep it boring. One column, normal headings like Education and Skills, real text, no icons. Add job description keywords only if they're true. Fake Kubernetes, and the interviewer will fucking cook you. It's no guarantee, just a crap detector. Follow Neural Pulse, before software thinks your name is Education.",
+        "card": {
+          "top": "TOP 3 FIXES",
+          "mid": "YOUR PRETTY RESUME IS",
+          "big": "GIBBERISH"
+        },
+        "beats": [
+          {
+            "start": "Your pretty resume",
+            "label": "",
+            "image_prompt": "Cartoon style, a proud college student holds up a glossy colourful resume while a confused boxy robot recruiter sees only a tangled soup of random shapes pouring out of it, messy hostel room, no text or logos"
+          },
+          {
+            "start": "Number three: copy",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a tired Indian software engineer with dark eye circles stares in horror at a laptop where jigsaw-like blocks spill across a blank white window in total chaos, a cold cup of chai beside them, no text or logos"
+          },
+          {
+            "start": "Number two: kill",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a robot paper shredder choking and smoking on a flashy resume made of coloured columns, star ratings and progress bars, confetti-like icons flying everywhere in an office, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a plain clean single-column sheet of paper with simple grey lines wearing a modest halo, gliding smoothly into a friendly robot scanner while flashy rainbow resumes sulk in a corner, no text or logos"
+          },
+          {
+            "start": "Fake Kubernetes, and",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a sweating young job candidate in an interview chair being slowly roasted under a giant desk lamp while a stern interviewer holds a tangle of server boxes and cables, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a bewildered robot HR clerk warmly shaking hands with a giant graduation cap as if it were a person, while the real job applicant stands behind waving helplessly, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "gibberish",
+          "damn",
+          "Shit",
+          "bullshit",
+          "fucking",
+          "crap"
+        ],
+        "hot_words": [
+          "gibberish",
+          "PDF",
+          "Jumbled",
+          "Missing",
+          "columns",
+          "tables",
+          "graphics",
+          "true",
+          "Kubernetes",
+          "guarantee"
+        ],
+        "description": "Your resume can look great and still confuse hiring software. Try the plain text test, then fix the layout with one column, standard headings and honest keywords. It's a quick check, not a guarantee of passing any particular system.",
+        "hashtags": [
+          "#shorts",
+          "#resume",
+          "#placements",
+          "#freshers",
+          "#techjobs",
+          "#career"
+        ],
+        "caption": "Your pretty resume might be word salad to a parser. Copy, paste, cry, fix. 📄 #resume #placements #freshers #techjobs #neuralpulse",
+        "sources": [
+          {
+            "title": "Greenhouse Support: Unsuccessful resume parse",
+            "url": "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"
+          },
+          {
+            "title": "Santa Clara University Career Center: Common ATS resume formatting mistakes",
+            "url": "https://www.scu.edu/careercenter/toolkit/job-scan-common-ats-resume-formatting-mistakes/"
+          },
+          {
+            "title": "Workday Admin Guide: resume parsing",
+            "url": "https://doc.workday.com/admin-guide/en-us/human-capital-management/recruiting/candidates/set-up-prospects-and-candidates/hdc1552497830785.html?toc=3.3.0.12"
+          },
+          {
+            "title": "Jobrise: The plain text test",
+            "url": "https://jobrise.io/en/learn/land-the-job-with-ai/resume-and-ats/the-plain-text-test/"
+          }
+        ],
+        "fact_check": [
+          "Greenhouse lists columned layouts, tables, graphics, and contact details in headers, footers or text boxes among resume formatting issues that can cause a failed parse -> Greenhouse Support (page fetched)",
+          "Conventional section headings are recommended, and custom ones might not parse correctly -> Santa Clara University Career Center (page fetched)",
+          "Workday recommends resumes without images or image-based styles -> Workday Admin Guide (seen in search results only)",
+          "Pasting into a plain text editor is a rough preview of the text a parser reads, not an exact simulation or a guarantee -> Jobrise and similar resume-advice sites (not official ATS documentation)",
+          "Adding only truthful job description keywords is advice, not a verified claim about any system's ranking"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 589,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
