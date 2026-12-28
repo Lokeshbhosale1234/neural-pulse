@@ -79941,6 +79941,147 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "0126c629",
+      "created_at": "2026-12-28T08:40:16+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Meesho says 65% of its engineering pods are AI-agent-led: what that means for junior developers",
+        "category": "india_tech",
+        "angle": "Explain what an 'AI-agent-led pod' means in Meesho's own description, without assuming it means fewer engineers or a hiring cut unless the company says so. Takeaway: practise writing a clear spec, giving an agent a small task, reviewing its code, writing tests that catch its mistakes, and debugging the result. Show this in one project with a short note on what the agent got wrong and how you fixed it.",
+        "why_now": "Two outlets in today's trending list report the claim. It is a concrete figure from an Indian tech company about how engineering work is organised. Confirm the announcement date and exact wording before publishing.",
+        "evergreen": false,
+        "search_queries": [
+          "Meesho 65% engineering pods AI-agent-led announcement December 2026",
+          "Meesho AI agents engineering pods how humans review code",
+          "Meesho engineering hiring AI agents statement 2026"
+        ],
+        "source_titles": [
+          "Meesho Says 65% of Engineering Pods Are Now AI-Agent-Led - Emergent",
+          "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents - Analytics India Magazine"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VODJfWUc0LXJVaE5MOW5DaWlqODctUC1iWHhZcFpNbE5YQlRGZmtPN1V5T0hqXzJHMEZfRWI4QmZ0X0dFMjdGUWYzUkJyTnVoV1luRkdsYWxxMjhVOFgtRUlrcFJDLUtPUzNTRVN2LTlEUy14X3FZVHBrWEs?oc=5",
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTJlUVJfWVFNTlUzaFJaaU5KX0Ribm5qdWlhLU1tM182R1UtME1IalM0c25vSkJDZUpZRl9YV1pIY29vNEFnOUUzNm51U2tNV01lWXoyekVLeVIxWDNqQVJsTzRFRk5ZQ0pmcS1yanJnRWtVV0dZSVRkUENSaFRlWVQ5Wm9MT29lWVRscUFvXzlSVVRCdW4tZVE4aklXenNMOFc2T0YzTTBybUVpLWxWUXZoOU94d0NNTURZenNGcGxkd28?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your new teammate needs babysitting",
+        "hook_type": "news_flash",
+        "script": "Your first dev job might be babysitting a damn robot. Top three ways to survive that shit. Meesho says around sixty-five percent of its engineering pods had one engineer directing AI agents. That alone isn't a layoff notice. Unclench your ass. Number three: write a clear spec. Give the agent one small task. \"Make app good\" isn't a spec. Hell no. Number two: review its code. Write tests. It can be wrong like a confident, crappy team lead. And number one: debug it. Note what it botched, and your fix. One project. Proof you can un-fuck things. Follow Neural Pulse, before the agent writes your appraisal.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO SURVIVE YOUR",
+          "big": "AI TEAMMATE"
+        },
+        "beats": [
+          {
+            "start": "Your first dev",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software developer at an office desk, spoon-feeding a mischievous baby robot that is smashing a keyboard, coffee cups everywhere, bright comic style, no text or logos"
+          },
+          {
+            "start": "Meesho says around",
+            "label": "",
+            "image_prompt": "Cartoon office pod where a single engineer conducts a small orchestra of busy little robots typing on laptops, the engineer looking exhausted but in charge, colorful flat style, no text or logos"
+          },
+          {
+            "start": "Number three: write",
+            "label": "#3",
+            "image_prompt": "Cartoon developer carefully handing a tiny neat checklist with blank lines to an eager robot, while a clueless manager in the background waves arms around a huge messy scribbled cloud, no text or logos"
+          },
+          {
+            "start": "Number two: review",
+            "label": "#2",
+            "image_prompt": "Cartoon developer as a detective with a giant magnifying glass inspecting a long printout full of cartoon bugs, a smug robot with sunglasses giving a confident thumbs up, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon developer as a heroic plumber fixing a burst tangle of glowing cables and pipes, a sheepish robot holding the wrench, a small notebook with check marks beside them, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon robot in a boss chair wearing a tie, peering over glasses at a nervous developer across the desk, holding a blank performance review sheet and a red pen, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "shit",
+          "sixty-five",
+          "ass",
+          "Hell",
+          "crappy",
+          "un-fuck",
+          "appraisal"
+        ],
+        "hot_words": [
+          "robot",
+          "sixty-five",
+          "layoff",
+          "spec",
+          "review",
+          "tests",
+          "debug",
+          "project"
+        ],
+        "description": "Meesho says around 65% of its engineering pods were operating with one engineer directing AI agents. Here's what junior developers can practise: specs, small agent tasks, code review, tests and debugging, all shown in one project with a note on what the agent got wrong and how you fixed it.",
+        "hashtags": [
+          "#shorts",
+          "#AIagents",
+          "#Meesho",
+          "#SoftwareEngineering",
+          "#TechCareers",
+          "#Developers"
+        ],
+        "caption": "Your first dev job might be babysitting a robot. Build one project that proves you can catch its mistakes. 🤖\n#AIagents #Meesho #TechCareers #CodingLife #NeuralPulse",
+        "sources": [
+          {
+            "title": "Inc42: Meesho's Year Of New Tricks",
+            "url": "https://inc42.com/features/meeshos-year-of-new-tricks/"
+          },
+          {
+            "title": "Emergent: Meesho Says 65% of Engineering Pods Are Now AI-Agent-Led",
+            "url": "https://emergent.sh/news/meesho-65-percent-engineering-pods-ai-agent-led"
+          },
+          {
+            "title": "Lapaas Voice: Meesho Moves 65% of Engineering Pods to AI Agents",
+            "url": "https://lapaasvoice.com/meesho-moves-65-of-engineering-pods-to-ai-agents"
+          },
+          {
+            "title": "Beri.net: Meesho Says AI Agents Cut Code Approval Time 41% as Changes Tripled",
+            "url": "https://www.beri.net/article/meesho-ai-agents-65-percent-engineering-pods-single-engineer-mreview-auto-approve-low-risk-prs-41-percent-faster-approval-3x-changes-pilot-checklist"
+          }
+        ],
+        "fact_check": [
+          "Around 65% of engineering pods were operating with one engineer directing AI agents -> Inc42, quoting Meesho's Q2 FY27 shareholder letter; also reported by Emergent and Lapaas Voice. The figure is company-reported. I could not extract the text of Meesho's PDF to check it directly.",
+          "'AI-agent-led pod' here means one engineer directing AI agents; agents write and test code -> Inc42. Engineers review the result -> Beri.net, quoting fragments of the letter.",
+          "'That alone isn't a layoff notice' -> an interpretation of the 65% statement only. It does not claim Meesho has no headcount plans or has never had layoffs.",
+          "Check before publishing: Beri.net quotes the letter saying one engineer 'now owns the outcome that a three-person pod owned before'. This is about how work is staffed and is not in the script. I saw no announced hiring cut tied to it in the pages I read, but viewers may raise it.",
+          "The practice advice and jokes, including the robot writing your appraisal, are opinion or humour, not Meesho claims or hiring requirements.",
+          "The two Google News lead links were not opened; the sources listed above were used instead."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "18:30",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 622,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
