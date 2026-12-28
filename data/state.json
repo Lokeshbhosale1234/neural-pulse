@@ -79174,7 +79174,7 @@
     {
       "id": "5b5e34ff",
       "created_at": "2026-12-28T01:32:34+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "New SHA-512 collision attacks: is your password or app data at risk?",
         "category": "coding_skills",
@@ -79310,7 +79310,7 @@
         "category": "coding_skills"
       },
       "telegram_message_id": 614,
-      "publish_after": null,
+      "publish_after": "2027-01-03T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
