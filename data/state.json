@@ -80082,6 +80082,137 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "26b2e99f",
+      "created_at": "2026-12-28T08:48:24+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why tapping 'Pay' twice shouldn't charge you twice: idempotency explained",
+        "category": "coding_skills",
+        "angle": "Show how a slow network leads to a retry and a possible duplicate order or payment. Then show the fix: the client sends the same idempotency key on every retry, and the server enforces it with a unique database constraint and returns the original result. Takeaway: add this to your e-commerce or payments project, test it by sending the same request twice at once, and be ready to explain it in a backend interview.",
+        "why_now": "Evergreen. Retries and duplicate requests are a lasting backend problem, and this gives students a practical way to make a basic CRUD project stronger.",
+        "evergreen": true,
+        "search_queries": [
+          "idempotency key API design documentation Stripe",
+          "HTTP semantics RFC 9110 idempotent methods",
+          "PostgreSQL unique constraint INSERT ON CONFLICT documentation"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your Pay button needs this",
+        "hook_type": "contrarian",
+        "script": "You tapped Pay twice. Did your ass just pay twice? Top three things to know. Number three: the problem. Slow network, no reply, app retries. Server may see two orders. Your wallet sees hell. Number two: idempotency key. The app creates one unique ID per checkout, and sends that same damn ID on every retry. New ID each time? Congrats, you're fucked. And number one: a unique constraint in the database. Second insert gets rejected, server returns the original result. No duplicate bullshit. Now test it: same request twice, at once. Then flex that shit in interviews. Follow Neural Pulse, before your bank charges this crap twice.",
+        "card": {
+          "top": "TOP 3 THINGS",
+          "mid": "YOU TAPPED PAY",
+          "big": "TWICE?!"
+        },
+        "beats": [
+          {
+            "start": "You tapped Pay",
+            "label": "",
+            "image_prompt": "Cartoon style, a panicked college student in a messy hostel room frantically double-tapping a big glowing green button on a phone, coins flying out of their wallet, sweat drops everywhere, no text or logos"
+          },
+          {
+            "start": "Number three: the",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a snail wearing a delivery bag slowly crawling along a network cable while an impatient phone character throws a second identical parcel after it, a confused server robot at the far end holding two identical boxes, no text or logos"
+          },
+          {
+            "start": "Number two: idempotency",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a phone character handing a server robot bouncer the same golden ticket with a unique star shape for the second time, the bouncer comparing it with a matching stub, nightclub entrance with velvet rope, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a huge muscular database cylinder character as a security guard blocking a duplicate clone parcel with one palm while calmly handing back the original receipt with a checkmark, no text or logos"
+          },
+          {
+            "start": "Now test it:",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired software engineer with dark eye circles pressing two identical big red buttons at exactly the same moment with both hands, one single parcel dropping out of a machine, an interviewer in the background nodding impressed, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired software engineer clutching a chai cup and hugging their wallet while a greedy cartoon bank building with arms reaches for it twice, neon night background, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "twice",
+          "ass",
+          "hell",
+          "damn",
+          "fucked",
+          "bullshit",
+          "shit",
+          "crap"
+        ],
+        "hot_words": [
+          "Pay",
+          "twice",
+          "retries",
+          "idempotency",
+          "unique",
+          "constraint",
+          "original",
+          "interviews"
+        ],
+        "description": "A slow network plus a retry can create a duplicate order or payment. Fix it: one idempotency key per checkout, reused on every retry, a unique constraint on that key (in PostgreSQL, try INSERT ... ON CONFLICT DO NOTHING), and return the saved result for repeats. Then fire the same request twice at once and check you get exactly one order; if the first is still processing, have the second wait or return a conflict.",
+        "hashtags": [
+          "#shorts",
+          "#backend",
+          "#systemdesign",
+          "#codinginterview",
+          "#webdevelopment",
+          "#developers"
+        ],
+        "caption": "Tapped Pay twice? Your backend better have trust issues. 💸 Save this for your next project and interview.\n#idempotency #backend #systemdesign #codinginterview #developersindia",
+        "sources": [
+          {
+            "title": "Stripe API Reference: Idempotent requests",
+            "url": "https://docs.stripe.com/api/idempotent_requests"
+          },
+          {
+            "title": "RFC 9110: HTTP Semantics, section 9.2.2 Idempotent Methods",
+            "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+          },
+          {
+            "title": "PostgreSQL Documentation: INSERT (ON CONFLICT)",
+            "url": "https://www.postgresql.org/docs/current/sql-insert.html"
+          }
+        ],
+        "fact_check": [
+          "If a connection error occurs, an idempotency key lets the client retry without creating a second object or repeating the operation -> Stripe API Reference",
+          "The client generates a unique key and the server uses it to recognise retries of the same request -> Stripe API Reference",
+          "Stripe API v1 saves the first request's status code and body once execution begins, and returns them on retries with the same key -> Stripe API Reference",
+          "Clients should not automatically retry non-idempotent requests unless they know it is safe or the original was never applied. POST is not one of the idempotent methods -> RFC 9110 section 9.2.2",
+          "A unique constraint or index blocks a duplicate key, and ON CONFLICT DO NOTHING skips the insert instead of raising an error. A skipped row is not returned by RETURNING, so the server must look up the original result -> PostgreSQL INSERT documentation",
+          "A new key on each retry makes the server treat it as a new request, so duplicate protection is lost -> follows from how Stripe matches retries by key"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 624,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
