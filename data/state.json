@@ -79323,7 +79323,7 @@
     {
       "id": "3df24e46",
       "created_at": "2026-12-28T01:41:06+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your phone battery gets weaker every year, and which charging habits actually matter",
         "category": "gadgets",
@@ -79451,11 +79451,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "short",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "gadgets"
       },
       "telegram_message_id": 616,
-      "publish_after": null,
+      "publish_after": "2027-01-03T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
