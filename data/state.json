@@ -79170,6 +79170,155 @@
           51.833
         ]
       ]
+    },
+    {
+      "id": "5b5e34ff",
+      "created_at": "2026-12-28T01:32:34+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "New SHA-512 collision attacks: is your password or app data at risk?",
+        "category": "coding_skills",
+        "angle": "Explain what a hash collision is, and why an attack on a reduced-round version differs from breaking full SHA-512. First confirm which version the new research attacks. Takeaway for student projects: don't swap algorithms in panic, and never store passwords with a plain fast hash, SHA-512 included. Use Argon2id or bcrypt through a maintained library.",
+        "why_now": "'New Collision Attacks on SHA-512' is trending on Hacker News with 548 points. The publication date and scope of the attack still need to be verified.",
+        "evergreen": false,
+        "search_queries": [
+          "New Collision Attacks on SHA-512 paper 2026 number of rounds",
+          "SHA-512 reduced-round collision attack practical impact full SHA-512",
+          "OWASP password storage cheat sheet Argon2id bcrypt"
+        ],
+        "source_titles": [
+          "New Collision Attacks on SHA-512"
+        ],
+        "source_links": [
+          "https://eprint.iacr.org/2026/3595"
+        ]
+      },
+      "script": {
+        "title": "Is your password hash screwed?",
+        "hook_type": "shock_stat",
+        "script": "SHA-512 just got attacked. Before you shit yourself, three facts. Number three: a collision means two different inputs give the same hash. Like two students getting one roll number. Admin would lose their damn mind. Number two: researchers made real collisions on a chopped-down, thirty-eight round version. Full SHA-512 has eighty. That's finishing under half the syllabus and calling yourself topper. Bullshit. And number one: never store passwords with plain SHA-512. It's too fast. Steal your database, and attackers can guess like hell. Use Argon2id, or bcrypt on older setups, through a maintained library. Writing your own hashing? You're fucked. So don't panic-swap algorithms at two a.m. Fix your damn login code. Follow Neural Pulse, before your hash finds its long-lost twin.",
+        "card": {
+          "top": "TOP 3 FACTS",
+          "mid": "SHA-512 GOT ATTACKED",
+          "big": "PANIC?"
+        },
+        "beats": [
+          {
+            "start": "SHA-512 just got",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer in a wrinkled hoodie at a messy desk at night, spilling chai as a giant padlock on the monitor shows a crack, red alarm light, no text"
+          },
+          {
+            "start": "Number three: a",
+            "label": "#3",
+            "image_prompt": "Cartoon college admin office where two very different-looking students hold up identical blank ID cards, a clerk behind the counter clutching their head as paperwork flies everywhere, no text"
+          },
+          {
+            "start": "Number two: researchers",
+            "label": "#2",
+            "image_prompt": "Cartoon of a proud student wearing a victory garland and holding a trophy, standing on a textbook that is bookmarked less than halfway, a huge untouched stack of chapters towering behind, no text"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon hooded burglar running off with a filing cabinet, then firing keys from a machine gun style launcher at a row of flimsy padlocks that pop open rapidly, no text"
+          },
+          {
+            "start": "Use Argon2id, or",
+            "label": "#1",
+            "image_prompt": "Cartoon massive slow bank vault door with many heavy gears, an exhausted burglar trying keys one at a time while cobwebs grow on them, a developer relaxing nearby with chai, no text"
+          },
+          {
+            "start": "So don't panic-swap",
+            "label": "",
+            "image_prompt": "Cartoon developer in pajamas at two in the night frantically swapping engine parts of a perfectly fine scooter while the front door of the house behind stands wide open, no text"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of two identical twin robots wearing fingerprint-patterned shirts meeting in surprise on a street, the tired engineer pointing at them with a deadpan face, no text"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "damn",
+          "eighty",
+          "Bullshit",
+          "hell",
+          "fucked"
+        ],
+        "hot_words": [
+          "collision",
+          "thirty-eight",
+          "eighty",
+          "never",
+          "Argon2id",
+          "bcrypt",
+          "library",
+          "panic-swap"
+        ],
+        "description": "New research shows practical collisions on reduced SHA-512 (37 and 38 of its 80 rounds), not on the full hash. Here's what a collision actually is, and why your student project should store passwords with Argon2id (or bcrypt on older setups) through a maintained library.",
+        "hashtags": [
+          "#shorts",
+          "#cybersecurity",
+          "#SHA512",
+          "#coding",
+          "#developers",
+          "#NeuralPulse"
+        ],
+        "caption": "SHA-512 got attacked. Not the full one, so put the chai down and go check how you store passwords. ☕🔐\n#cybersecurity #coding #developers #techindia #NeuralPulse",
+        "sources": [
+          {
+            "title": "New Collision Attacks on SHA-512 (Yuan and Yu, IACR ePrint 2026/3595)",
+            "url": "https://eprint.iacr.org/2026/3595"
+          },
+          {
+            "title": "Researchers erode SHA-512 security margin with new collision attacks (TechNewsReel)",
+            "url": "https://technewsreel.com/software-and-development/researchers-erode-sha-512-security-margin-with-new-collision-attacks"
+          },
+          {
+            "title": "Tsinghua researchers find first practical collisions on 38-step SHA-512 (RuntimeWire)",
+            "url": "https://runtimewire.com/article/tsinghua-researchers-find-first-practical-collisions-on-38-step-sha-512"
+          },
+          {
+            "title": "A Practical Collision for 36-Step SHA-512 (IACR ePrint 2026/2991)",
+            "url": "https://eprint.iacr.org/2026/2991"
+          },
+          {
+            "title": "OWASP Password Storage Cheat Sheet",
+            "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+          }
+        ],
+        "fact_check": [
+          "VERIFY BEFORE PUBLISHING: the ePrint 2026/3595 page returned 403, so the paper's figures come from search summaries of secondary coverage, not from the paper itself -> https://eprint.iacr.org/2026/3595",
+          "The research reports practical collisions on 37-step and 38-step reduced SHA-512 ('rounds' in the script means these steps) -> search coverage of ePrint 2026/3595",
+          "Full SHA-512 has 80 steps and these results do not break it -> search coverage of ePrint 2026/3595",
+          "The paper also reports a theoretical 39-step semi-free-start result, a weaker setting that the script leaves out -> search coverage of ePrint 2026/3595",
+          "A collision is two different inputs producing the same hash -> standard cryptographic definition",
+          "Fast hashes are unsuitable for password storage because attackers can make guesses quickly; OWASP's example is SHA-256, and the same reasoning applies to plain SHA-512 -> OWASP Password Storage Cheat Sheet",
+          "Argon2id is OWASP's first choice (minimum 19 MiB memory, 2 iterations, parallelism 1) -> OWASP Password Storage Cheat Sheet",
+          "OWASP recommends scrypt if Argon2id is unavailable, and bcrypt only for legacy systems (work factor 10 or more, 72-byte password limit in most implementations) -> OWASP Password Storage Cheat Sheet",
+          "Using a maintained library instead of writing your own hashing is general security advice and the channel's takeaway -> editorial recommendation"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 614,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
