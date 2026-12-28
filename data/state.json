@@ -80086,7 +80086,7 @@
     {
       "id": "26b2e99f",
       "created_at": "2026-12-28T08:48:24+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why tapping 'Pay' twice shouldn't charge you twice: idempotency explained",
         "category": "coding_skills",
@@ -80200,11 +80200,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "short",
-        "slot": "21:00",
+        "slot": "15:31",
         "category": "coding_skills"
       },
       "telegram_message_id": 624,
-      "publish_after": null,
+      "publish_after": "2026-12-28T15:31+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
