@@ -79945,7 +79945,7 @@
     {
       "id": "0126c629",
       "created_at": "2026-12-28T08:40:16+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Meesho says 65% of its engineering pods are AI-agent-led: what that means for junior developers",
         "category": "india_tech",
@@ -80069,11 +80069,11 @@
       "choices": {
         "hook_type": "news_flash",
         "length": "short",
-        "slot": "18:30",
+        "slot": "21:00",
         "category": "india_tech"
       },
       "telegram_message_id": 622,
-      "publish_after": null,
+      "publish_after": "2027-01-03T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
