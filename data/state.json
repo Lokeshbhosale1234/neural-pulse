@@ -79319,6 +79319,151 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "3df24e46",
+      "created_at": "2026-12-28T01:41:06+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your phone battery gets weaker every year, and which charging habits actually matter",
+        "category": "gadgets",
+        "angle": "Explain how lithium-ion batteries age through charge cycles, heat and time spent at high charge. Practical checklist: avoid gaming or heavy use while charging in a hot spot, turn on the charge limit or optimised charging setting if your phone has it, and check battery health before buying a used phone. Separate these from myths such as needing to drain to 0% regularly.",
+        "why_now": "Evergreen: students rely on one phone for several years and often buy used or refurbished devices, so battery wear affects both daily use and money spent.",
+        "evergreen": true,
+        "search_queries": [
+          "lithium-ion battery aging heat high state of charge Battery University",
+          "Apple iPhone battery health charge limit optimised charging support",
+          "Android Pixel Samsung battery protection charge limit official support"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why your battery keeps weakening",
+        "hook_type": "news_flash",
+        "script": "Your phone battery weakens every year, and some charging rituals are bullshit. Top three damn things that matter. Every hundred percent used is one cycle. Cycles wear it out. Number three: heat. Gaming while charging somewhere hot? You're slow-cooking that shit. Number two: sitting full, especially when hot. Turn on charge limit or optimised charging, if available. You passed exams on less than eighty percent, hell. And number one: buying used? Check battery health, or you might be fucked. Myth: draining to zero helps. Nope. Lithium-ion has no memory, unlike your pissed manager. Follow Neural Pulse, before your battery resigns without serving notice.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR PHONE BATTERY IS",
+          "big": "DYING"
+        },
+        "beats": [
+          {
+            "start": "Your phone battery",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer in a messy rented room, staring in horror at a phone with a sad, wrinkled, elderly battery character crawling out of it, tangled chargers everywhere, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a sweaty college student furiously gaming on a plugged-in phone in a sweltering hostel room under harsh afternoon sun, the phone sizzling like a tawa with steam rising, a tiny battery character fanning itself, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a bloated battery character stuffed like a wedding guest at a buffet, sweating on a hot windowsill, while a calm engineer holds up a hand to stop a waiter pouring more glowing energy into it, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a shady street-market seller proudly offering a shiny used phone to a nervous student, while behind the phone a skeleton battery character with a walking stick coughs dust, the student holding a magnifying glass, no text or logos"
+          },
+          {
+            "start": "Myth: draining to",
+            "label": "",
+            "image_prompt": "Cartoon style: an engineer in a wizard robe performing a silly midnight ritual around a completely dead phone with candles, while an unimpressed battery character facepalms, and an angry office manager glares from the doorway, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a battery character in office clothes walking out of an office with a cardboard box of belongings and waving goodbye, a stunned engineer holding a dead phone at the desk, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "bullshit",
+          "damn",
+          "shit",
+          "hell",
+          "fucked",
+          "Nope",
+          "pissed"
+        ],
+        "hot_words": [
+          "battery",
+          "cycle",
+          "heat",
+          "full",
+          "limit",
+          "health",
+          "zero",
+          "memory"
+        ],
+        "description": "Why does your phone battery get weaker every year? Charge cycles, heat and long hours at full charge, explained with the habits that matter and the drain-to-zero myth. Buying used? Check battery health where the phone shows it, because many Android phones don't.",
+        "hashtags": [
+          "#shorts",
+          "#battery",
+          "#smartphone",
+          "#techtips",
+          "#android",
+          "#iphone"
+        ],
+        "caption": "Your charging ritual won't save you. Heat and hours at full charge are what to watch 🔋🔥 #shorts #techtips #battery #smartphone #android #iphone",
+        "sources": [
+          {
+            "title": "Battery University BU-808: How to Prolong Lithium-based Batteries",
+            "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries"
+          },
+          {
+            "title": "Apple Support: Charge and maintain your iPhone battery",
+            "url": "https://support.apple.com/en-in/105105"
+          },
+          {
+            "title": "Apple Support: About Charge Limit and Optimised Battery Charging on iPhone",
+            "url": "https://support.apple.com/108055"
+          },
+          {
+            "title": "Apple Support: About the battery and performance of iPhone 11 and later",
+            "url": "https://support.apple.com/en-sa/106348"
+          },
+          {
+            "title": "Google Pixel Help: Get the most life from your Pixel phone battery",
+            "url": "https://support.google.com/pixelphone/answer/6090612"
+          },
+          {
+            "title": "Samsung Support: Set Battery protection in Device care",
+            "url": "https://www.samsung.com/latin_en/support/galaxy-battery/battery-protection-tips/"
+          }
+        ],
+        "fact_check": [
+          "A charge cycle equals using 100 percent of battery capacity, and capacity declines over cycles -> Apple 106348",
+          "Heat stresses lithium-ion; full charge at high temperature is the worst case -> Battery University BU-808",
+          "Charging warms the battery, and using or charging above 35°C can permanently shorten battery life -> Apple 105105. The gaming-while-charging line applies this, since heavy use adds heat; Apple's page does not mention gaming",
+          "Charge limit and Optimised Battery Charging exist on iPhone, with the adjustable limit on iPhone 15 and later -> Apple 108055",
+          "Pixel 6a and later offer an 80 percent limit -> Google Pixel Help",
+          "Samsung Galaxy phones offer Battery protection, with options varying by model and software -> Samsung Support",
+          "No memory effect, and no periodic full discharge needed -> Battery University BU-808",
+          "iPhones show battery health under Settings > Battery; many Android phones show no capacity readout -> search results including Engadget (https://engadget.com/2238802/how-to-check-your-iphones-battery-health-and-cycle-count) and other third-party guides",
+          "'You passed exams on less than eighty percent' and the manager and notice lines are jokes, not factual claims"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "short",
+        "slot": "18:30",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 616,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
