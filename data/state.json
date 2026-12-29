@@ -83190,6 +83190,150 @@
         ]
       ],
       "youtube_manual": true
+    },
+    {
+      "id": "e5008739",
+      "created_at": "2026-12-29T01:33:43+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Ansible's official registry reports a major breach: why installing from an 'official' source isn't enough",
+        "category": "coding_skills",
+        "angle": "Treat third-party packages, roles and collections as code that runs with your permissions. Show students how to pin exact versions, review the source before running it and keep secrets out of test environments. If the breach details show that any credentials or packages were affected, tell viewers to rotate keys and check their installed versions.",
+        "why_now": "It is trending on Hacker News (434 points). The list gives only the headline, so confirm the date, scope and affected components with the Ansible or Red Hat advisory before scripting.",
+        "evergreen": false,
+        "search_queries": [
+          "Ansible Galaxy registry breach December 2026",
+          "Red Hat Ansible security advisory Galaxy compromised collections roles",
+          "Ansible Galaxy incident what users should do"
+        ],
+        "source_titles": [
+          "Major breach of Ansible's official registry"
+        ],
+        "source_links": [
+          "https://lava.security/blog/ansible-galaxy-compromise"
+        ]
+      },
+      "script": {
+        "title": "Your 'official' download isn't safe",
+        "hook_type": "shock_stat",
+        "script": "You ran 'official' code without reading it. Brave ass. Ansible Galaxy is offline after a security breach. Top three survival moves. Number three: check every download since December seventh, the reported break-in date. No real collection is confirmed poisoned yet. Relax? Hell no. Number two: pin exact versions, save checksums, and read that crap first. It runs with your permissions. Hand strangers sudo, and you're fucked. And number one: keep real secrets out of test environments. Logged in with GitHub? Revoke Galaxy's app. Files don't match? Rotate every damn key. Follow Neural Pulse, before your server gets a second boss.",
+        "card": {
+          "top": "TOP 3 MOVES",
+          "mid": "YOUR 'OFFICIAL' CODE",
+          "big": "ISN'T SAFE"
+        },
+        "beats": [
+          {
+            "start": "You ran 'official'",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer in a hoodie, happily plugging a mystery parcel with a shiny gold approval ribbon straight into a server rack, while a tiny grinning gremlin peeks out of the parcel, messy hostel room, no text or logos"
+          },
+          {
+            "start": "Ansible Galaxy is offline",
+            "label": "",
+            "image_prompt": "Cartoon of a giant space-themed warehouse of software parcels with its shutters slammed down and police tape across the door, a crowd of confused developers with laptops waiting outside at night, no text or logos"
+          },
+          {
+            "start": "Number three: check",
+            "label": "#3",
+            "image_prompt": "Cartoon of a sleep-deprived engineer as a detective with a huge magnifying glass, inspecting a long conveyor belt of parcels, a wall calendar with one day circled in red and no writing, cold chai on the desk, no text or logos"
+          },
+          {
+            "start": "Number two: pin",
+            "label": "#2",
+            "image_prompt": "Cartoon of an engineer pinning a parcel to a corkboard with an enormous pushpin while unrolling a very long scroll of code symbols, behind them a shady stranger in a trench coat holding a giant golden master key, no readable text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a panicking engineer swapping a huge ring of glowing keys for new ones, a locked steel vault on one side and a padded test lab with a crash-test dummy on the other, red alarm light, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a server rack wearing a tie and sitting in a manager's chair, bossing around a defeated engineer holding a cup of chai, while a second shadowy boss leans in from the side, office cubicle, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "offline",
+          "Hell",
+          "poisoned",
+          "crap",
+          "sudo",
+          "fucked",
+          "damn"
+        ],
+        "hot_words": [
+          "official",
+          "offline",
+          "breach",
+          "December",
+          "pin",
+          "checksums",
+          "permissions",
+          "secrets",
+          "GitHub",
+          "Rotate"
+        ],
+        "description": "Ansible Galaxy went offline after a security incident, and researchers say the break-in dates to December seventh. Here's how to check your downloads, pin and verify versions, review code before running it, and protect your secrets. The investigation is ongoing, so follow the official Ansible forum for updates.",
+        "hashtags": [
+          "#shorts",
+          "#ansible",
+          "#devops",
+          "#cybersecurity",
+          "#developers",
+          "#supplychainsecurity"
+        ],
+        "caption": "'Official' doesn't mean safe. Check your Ansible Galaxy downloads since 7 December 👀\n#ansible #devops #cybersecurity #developers #techindia",
+        "sources": [
+          {
+            "title": "Ansible Community Forum: galaxy.ansible.com currently down",
+            "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+          },
+          {
+            "title": "Lava: Lava Uncovers Breach of Ansible's Official Registry",
+            "url": "https://lava.security/blog/ansible-galaxy-compromise"
+          },
+          {
+            "title": "StepSecurity: Ansible Galaxy Compromise, what we verified and how to check exposure",
+            "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+          },
+          {
+            "title": "Ansible Docs: Installing collections",
+            "url": "https://docs.ansible.com/ansible/latest/collections_guide/collections_installing.html"
+          }
+        ],
+        "fact_check": [
+          "Galaxy was taken offline after a security incident, with credentials rotated and all Galaxy sessions invalidated -> Ansible Community Forum",
+          "'Security breach' and the December seventh break-in date are Lava's findings; Ansible's notice says 'security incident' and gives no start date -> Lava blog, Ansible Community Forum",
+          "No malicious change to an installable real collection had been found; the attacker did upload malicious test-style packages, and StepSecurity says this is not an all-clear -> StepSecurity",
+          "Pinning a version alone does not guarantee the code matches the approved release, so compare SHA-256 checksums against saved originals -> Lava blog",
+          "Exact versions can be pinned with == -> Ansible Docs",
+          "Revoke the 'Ansible Galaxy' GitHub OAuth app if you ever logged in with GitHub -> StepSecurity",
+          "If files can't be matched or explained, investigate and rotate credentials the automation could access -> Lava blog, StepSecurity",
+          "Automation often runs with high privileges, so a compromised collection can inherit them -> Lava blog",
+          "Keeping real secrets out of test environments is general security advice, not a finding from this incident"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 662,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
