@@ -83334,6 +83334,147 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1633c2ac",
+      "created_at": "2026-12-29T01:40:52+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why a 90-day notice period can cost you your next job offer: what to check before you join",
+        "category": "jobs_careers",
+        "angle": "Before signing, check the notice length during and after probation, whether buyout is allowed, who decides on early release, how the buyout amount is calculated (basic pay or gross), and what the letter says about relieving documents. When interviewing elsewhere, state your notice period early and get any early-release promise in writing.",
+        "why_now": "Evergreen. Freshers often accept offers without reading exit terms, and it matters whenever they try to switch jobs. It is distinct from the job bond topic already covered.",
+        "evergreen": true,
+        "search_queries": [
+          "India IT company notice period buyout clause basic vs gross salary",
+          "notice period during probation vs after confirmation India offer letter",
+          "can employer refuse notice period buyout India legal position"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Notice period is a trap",
+        "hook_type": "mistake",
+        "script": "Your dream company wants you Monday. Your notice period says ninety days. Top five things to check before you sign anywhere. Number five: notice length, during probation and after. It often gets longer after confirmation. Congrats, your ass is now a hostage. Number four: is buyout even allowed? It's not automatically your right. Even your money gets rejected. Damn. Number three: who approves early release? If it's company discretion, they can say no. Your freedom depends on their fucking mood. Number two: buyout math. Basic pay or gross? Gross is bigger. Check, or cry like a broke-ass poet. And number one: relieving letter rules. Skip notice, and they may hold your letter. Hostage sequel. Total bullshit. Interviewing? State your notice early. Get early-release promises in writing. Verbal ones are worth jack shit. Follow Neural Pulse, before your notice outlives your damn career.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE YOU SIGN THAT",
+          "big": "90-DAY TRAP"
+        },
+        "beats": [
+          {
+            "start": "Your dream company",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer at an office desk, chained by the ankle to a giant wall calendar, while through the window a shiny new office waves an open door and a welcome balloon, no text or logos"
+          },
+          {
+            "start": "Number five:",
+            "label": "#5",
+            "image_prompt": "Cartoon style: an employee happily holding a small confetti popper as a tiny hourglass beside them suddenly inflates into a gigantic hourglass that traps them inside, office background, no text or logos"
+          },
+          {
+            "start": "Number four:",
+            "label": "#4",
+            "image_prompt": "Cartoon style: a desperate employee offering a fat bundle of cash across a counter to a stone-faced office gatekeeper who pushes it back with one finger, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a boss in a swivel chair spinning a colorful mood wheel of happy, grumpy and furious faces while a nervous employee with a packed bag watches, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a sweating employee with an enormous calculator comparing a small pile of coins with a towering pile of cash, an empty wallet with a moth flying out, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a company dragon sitting on a treasure hoard, clutching a sealed envelope, while an employee reaches for it with a fishing rod, office cubicles around, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a very old software engineer with a long white beard and cobwebs, still sitting at the same office desk, holding a farewell cupcake with a melted candle, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "ninety",
+          "ass",
+          "Damn",
+          "fucking",
+          "broke-ass",
+          "bullshit",
+          "shit",
+          "damn"
+        ],
+        "hot_words": [
+          "ninety",
+          "probation",
+          "buyout",
+          "discretion",
+          "gross",
+          "relieving",
+          "early",
+          "writing"
+        ],
+        "description": "A ninety-day notice period can make your next job much harder to grab. Check probation and post-confirmation notice, buyout rules, who approves early release, how the amount is calculated and what happens to your relieving letter. Rules depend on your contract and can vary by state, so read yours and get legal advice if there's a dispute.",
+        "hashtags": [
+          "#shorts",
+          "#noticeperiod",
+          "#techcareers",
+          "#offerletter",
+          "#softwareengineer",
+          "#jobsinindia"
+        ],
+        "caption": "New offer: \"Join Monday.\" Your contract: \"LOL, ninety days.\" Read this before you sign 👀\n#noticeperiod #techcareers #offerletter #jobsinindia #reels",
+        "sources": [
+          {
+            "title": "Business Today: Did you quit your job without serving notice period? Here's what Indian law says",
+            "url": "https://www.businesstoday.in/india/story/bt-explainer-did-you-quit-your-job-without-serving-notice-period-heres-what-the-indian-law-says-526886-2026-04-23"
+          },
+          {
+            "title": "Masai School: Notice period buyout in India, rules and costs",
+            "url": "https://www.masaischool.com/blog/notice-period-buyout-india-rules-and-costs/"
+          },
+          {
+            "title": "The People's Board: The 90-Day Notice Period Debate",
+            "url": "https://www.thepeoplesboard.com/hr-voices/the-90-day-notice-period-debate-is-it-hurting-indian-tech-hiring/"
+          },
+          {
+            "title": "Hyring: Probation Period (India)",
+            "url": "https://hyring.com/free-hr-toolkit/hr-glossary/probation-period-india"
+          }
+        ],
+        "fact_check": [
+          "Notice is often shorter during probation than after confirmation, and the contract sets the figures -> Hyring glossary (seen in search summary); Business Today also advises checking for a shorter probation notice",
+          "Buyout is not guaranteed and can depend on company discretion -> Business Today; Masai School",
+          "The buyout pay base (basic, gross or fixed pay) depends on the contract clause -> Masai School; Business Today describes payment as gross salary for unserved days, so check your own letter",
+          "Gross salary includes basic pay plus allowances, so for the same days and divisor a gross-based buyout costs more than a basic-based one -> standard salary structure and arithmetic",
+          "An employer may withhold the relieving letter if notice is incomplete -> Business Today. This is legally contested: Masai School cites a law firm calling it weak ground for recovering a disputed amount",
+          "Some recruiters prefer candidates with shorter notice periods, which is why a ninety-day notice can cost you an offer -> The People's Board (industry opinion piece, not an official study)",
+          "Getting early-release promises in writing and stating your notice early are advice, not factual claims"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "mistake",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 664,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
