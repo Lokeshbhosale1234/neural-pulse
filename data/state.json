@@ -84199,7 +84199,7 @@
     {
       "id": "d047e10c",
       "created_at": "2026-12-29T08:45:31+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "L&T's Vyoma.AI plans a gigawatt-scale AI factory in India with NVIDIA: the skills behind AI infrastructure",
         "category": "india_tech",
@@ -84338,7 +84338,7 @@
         "category": "india_tech"
       },
       "telegram_message_id": 676,
-      "publish_after": null,
+      "publish_after": "2027-01-04T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
@@ -84351,7 +84351,7 @@
     {
       "id": "7c560f5c",
       "created_at": "2026-12-29T08:53:44+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why freshers can ask about salary without sounding greedy: how to negotiate your first offer",
         "category": "jobs_careers",
@@ -84475,11 +84475,11 @@
       "choices": {
         "hook_type": "contrarian",
         "length": "short",
-        "slot": "18:30",
+        "slot": "15:32",
         "category": "jobs_careers"
       },
       "telegram_message_id": 678,
-      "publish_after": null,
+      "publish_after": "2026-12-29T15:32+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
