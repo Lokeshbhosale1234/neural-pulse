@@ -84347,6 +84347,147 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "7c560f5c",
+      "created_at": "2026-12-29T08:53:44+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why freshers can ask about salary without sounding greedy: how to negotiate your first offer",
+        "category": "jobs_careers",
+        "angle": "Check whether the pay band is fixed, as it often is in mass campus hiring. If there is room, ask politely with evidence such as relevant projects, internship work or a competing offer you really hold. If base pay won't move, ask about joining bonus, location, role or review timing. Give a short script: 'I'm excited about this role. Is there any flexibility in the fixed pay, given my internship work in X?' Get any change in writing.",
+        "why_now": "Evergreen: every placement and off-campus hiring cycle raises this question. It complements the earlier CTC breakup video without repeating it.",
+        "evergreen": true,
+        "search_queries": [
+          "fresher salary negotiation India campus placement fixed pay band",
+          "how to negotiate first job offer India joining bonus fixed vs variable pay",
+          "campus placement policy salary negotiation after offer India"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Asking for more isn't greedy",
+        "hook_type": "contrarian",
+        "script": "HR named a number and you nodded like a damn hostage. Top three moves before you accept. Number three: check if pay's fixed. Mass campus hiring often is. Haggling there? Arguing with a vending machine's ass. Number two: got room? Bring proof. Projects, internship work, a real offer. Imaginary offers are bullshit. And number one: say, \"I'm excited about this role. Is there any flexibility in the fixed pay, given my internship work in X?\" That's a question, not a fucking ransom. Base stuck? Try joining bonus, location, role, review timing. Get changes in writing. Verbal promises are shit. Follow Neural Pulse, before HR pays you in exposure.",
+        "card": {
+          "top": "TOP 3 MOVES",
+          "mid": "ASK FOR MORE PAY",
+          "big": "WITHOUT BEGGING"
+        },
+        "beats": [
+          {
+            "start": "HR named a",
+            "label": "",
+            "image_prompt": "Cartoon of a nervous fresh graduate tied to an office chair with a lanyard, nodding and smiling weakly while a cheerful HR manager slides a blank offer sheet across the desk, dramatic lighting, no text or logos"
+          },
+          {
+            "start": "Number three: check",
+            "label": "#3",
+            "image_prompt": "Cartoon of a frustrated graduate in formal clothes arguing passionately with a giant office vending machine that dispenses identical envelopes to a long queue of identical graduates, no text or logos"
+          },
+          {
+            "start": "Number two: got",
+            "label": "#2",
+            "image_prompt": "Cartoon of a confident young developer unloading a wheelbarrow of glowing laptop projects and an internship badge onto an HR desk, while a suspicious imaginary friend made of smoke holding a blank envelope fades away, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a polite young graduate calmly raising one finger to ask a question, while the HR manager hides behind the desk in a helmet as if facing a ransom demand, comic office scene, no text or logos"
+          },
+          {
+            "start": "Base stuck? Try",
+            "label": "",
+            "image_prompt": "Cartoon of a graduate facing a huge immovable boulder, then happily opening side doors showing a bag of coins, a city map pin, a fancy office chair and a big calendar, no text or logos"
+          },
+          {
+            "start": "Get changes in",
+            "label": "",
+            "image_prompt": "Cartoon of a tired software engineer stamping a huge signed paper document while a manager's spoken promises float away as popping soap bubbles, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of an HR manager proudly handing a graduate a payslip envelope that contains only a tiny sun and a camera flash, the graduate deadpan, a tired software engineer facepalming nearby, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "hostage",
+          "ass",
+          "bullshit",
+          "fucking",
+          "ransom",
+          "shit",
+          "exposure"
+        ],
+        "hot_words": [
+          "fixed",
+          "proof",
+          "internship",
+          "flexibility",
+          "bonus",
+          "location",
+          "review",
+          "writing"
+        ],
+        "description": "Asking about pay isn't greedy when you're polite and have proof, but check first whether the band is fixed and what your college's placement rules allow. If you get a joining bonus, read the repayment clause before you celebrate. Get every change in your written offer.",
+        "hashtags": [
+          "#shorts",
+          "#salarynegotiation",
+          "#freshers",
+          "#campusplacement",
+          "#firstjob",
+          "#techcareers"
+        ],
+        "caption": "HR said a number. You're allowed to ask a question. Save this before your offer call 👀\n#freshers #salarynegotiation #campusplacement #firstjob #techcareers",
+        "sources": [
+          {
+            "title": "Salary Negotiation Tips for Freshers in India 2026 (Jobrise)",
+            "url": "https://jobrise.io/en/blog/salary-negotiation-tips-for-freshers-india-2026/"
+          },
+          {
+            "title": "How to Negotiate Salary in India: Scripts, CTC and a Checklist (Masai School)",
+            "url": "https://www.masaischool.com/blog/how-to-negotiate-salary-in-india/"
+          },
+          {
+            "title": "IIT Palakkad Placement Policy",
+            "url": "https://cdc.iitpkd.ac.in/sites/default/files/Placement%20Policy.pdf"
+          },
+          {
+            "title": "Sign-on bonus (Keka)",
+            "url": "https://www.keka.com/sign-on-bonus"
+          }
+        ],
+        "fact_check": [
+          "Campus and mass-hiring fresher pay is often fixed, with little room to move -> Jobrise and other career guides in search results (blog-level sources, not official data)",
+          "A competing offer and relevant work can support a request -> career guides in search results; this is advice, not a guarantee of a raise",
+          "Joining bonus and an earlier salary review are common alternatives when base pay won't move -> Masai School and other career guides; location and role are suggestions to ask about, not promised options",
+          "Get promises written into the offer letter because verbal assurances are hard to prove -> Masai School",
+          "Some colleges handle negotiation through the placement office -> IIT Palakkad policy, seen only as a search excerpt because the PDF text could not be opened directly; check your own college's rules",
+          "Joining bonuses can carry repayment clauses -> Keka and search results on clawback terms",
+          "'Imaginary offers are bullshit', 'Verbal promises are shit' and the HR jokes are opinion and comedy, not factual claims"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 678,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
