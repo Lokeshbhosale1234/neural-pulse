@@ -84195,6 +84195,158 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "d047e10c",
+      "created_at": "2026-12-29T08:45:31+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "L&T's Vyoma.AI plans a gigawatt-scale AI factory in India with NVIDIA: the skills behind AI infrastructure",
+        "category": "india_tech",
+        "angle": "AI careers include more than building models. Running GPU infrastructure needs Linux, networking, containers and Kubernetes, plus power and cooling engineering. Takeaway: containerise one project, deploy it, and monitor its CPU and memory use (add GPU metrics if you have access). Present the gigawatt scale as a plan, not built capacity, and don't promise fresher openings unless L&T announces them.",
+        "why_now": "Today's list has two reports of L&T's Vyoma.AI launching LTN Compute with NVIDIA. The launch date still needs to be confirmed as within the last 48 hours.",
+        "evergreen": false,
+        "search_queries": [
+          "L&T Vyoma.AI LTN Compute NVIDIA announcement December 2026",
+          "Larsen & Toubro Vyoma gigawatt AI factory India press release capacity timeline",
+          "L&T Vyoma careers GPU cloud data center engineer India"
+        ],
+        "source_titles": [
+          "L&T's Vyoma.AI Launches NVIDIA-Backed LTN Compute; Plans Gigawatt-Scale AI Factory in India - Kotak Neo",
+          "L&T’s Vyoma.AI unveils LTN Compute with NVIDIA - tele.net"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRHowQkR6a1prTDdFVml4U3hhNnBJOEZaOE5pMlViX3ZTTlA0Y0JxakV1VjVXOW9lVTdodEpVWXBKcTk2TmR4Rmp6VkVsbmIydmVlRXBOeDZOZ2NxVjd6Ymdzd3d6ZmJMRk5SSzhhMXo4dHk1WmF5WWY4bnpTM1lyYlltWXhMblNzN3JhZ1dRNW5mdjlmMUxKdFJnR0QxWkJkNmtkeWNQY2wzVFZyaG14bnJUdi1DeGx1VkoxdlVRUVNuX21Qd0M0WA?oc=5",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd21VczlNeUVCSnhCTVhRdTZWdVQtNzcyTjR6ZjRtQzlmZUFGcl9CdGRrcXFHc29FOUY0ZU9BUzRVNVZud3hlSnhsT0oyS3VIc2duVXhGOHBnc2RsaVFScDVNSVFiZWEwYmhiT00teUZhYzFDNVczdWV1VVF4bnNwc25DTm5LVjVHM3FfdWdlVQ?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Your AI career needs plumbing",
+        "hook_type": "contrarian",
+        "script": "Think AI careers are only building models? Cute. Here are three other skills. L&T's Vyoma.AI plans a gigawatt-scale AI factory, with NVIDIA investing. Plan. Not built. Calm your ass down. Number three: Linux and networking. GPUs have to talk to each other. Botch that, and they wait around like you outside HR. Shit. Number two: containers and Kubernetes. They pack your code and run it. \"Works on my machine\" is bullshit when there's a whole cluster. And number one: power and cooling. One DGX B three hundred, eight GPUs, pulls about fourteen kilowatts. Screw up cooling, and you're fucked. Tandoori servers. Homework: containerise one project, deploy it, monitor CPU and memory. Got GPU access? Hell, track that too. No fresher openings announced, so build your damn proof. Follow Neural Pulse, before your laptop fan demands overtime.",
+        "card": {
+          "top": "TOP 3 SKILLS",
+          "mid": "AI NEEDS BESIDES",
+          "big": "MODELS"
+        },
+        "beats": [
+          {
+            "start": "Think AI careers",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer with dark eye circles, holding chai, pointing at a shiny robot brain on a pedestal while a huge tangle of cables, pipes and fans hides underneath the floor, comic style, no text or logos"
+          },
+          {
+            "start": "L&T's Vyoma.AI plans",
+            "label": "",
+            "image_prompt": "Cartoon of a giant futuristic server factory existing only as a glowing blueprint hologram over an empty construction plot in India, a worker with a hard hat squinting at it, cranes in the background, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon of bored computer graphics cards with faces sitting on plastic chairs in an office corridor outside a closed cabin door, a knotted network cable lying on the floor, a sweating engineer trying to untie it, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon of an engineer proudly hugging one old laptop while a huge crane loads colourful shipping containers onto a long row of identical servers, a ship captain figure steering the whole thing with a ship's wheel, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a glowing red-hot server rack turning into a clay tandoor oven, a panicking engineer fanning it with a newspaper, giant electric cables and cooling pipes around, steam everywhere, no text or logos"
+          },
+          {
+            "start": "Homework: containerise one",
+            "label": "",
+            "image_prompt": "Cartoon of a college student in a cramped hostel room at night, packing a tiny app into a small shipping container, a laptop beside them showing simple colourful gauges and line graphs, instant noodles on the desk, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of an exhausted laptop fan with a face and tiny arms, wearing a tie, holding a blank protest placard and glaring at its owner, office desk at midnight, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "Cute",
+          "ass",
+          "Shit",
+          "bullshit",
+          "fucked",
+          "Tandoori",
+          "Hell",
+          "damn"
+        ],
+        "hot_words": [
+          "models",
+          "gigawatt-scale",
+          "Plan",
+          "Linux",
+          "Kubernetes",
+          "cooling",
+          "fourteen",
+          "containerise",
+          "memory",
+          "proof"
+        ],
+        "description": "L&T's Vyoma.AI plans a gigawatt-scale AI factory in India with NVIDIA as an investor. Here are three skills behind AI infrastructure that aren't model building, plus one project you can start with. The gigawatt scale is a plan, not built capacity.",
+        "hashtags": [
+          "#shorts",
+          "#AIcareers",
+          "#Kubernetes",
+          "#Linux",
+          "#DevOps",
+          "#NeuralPulse"
+        ],
+        "caption": "AI isn't just models. Someone has to stop the GPUs becoming tandoor. 🔥 Containerise one project, deploy it, monitor it.\n#shorts #AIcareers #Kubernetes #Linux #DevOps #NeuralPulse",
+        "sources": [
+          {
+            "title": "Goa Chronicle: L&T's Vyoma.AI unveils Nvidia-backed LTN Compute, plans gigawatt-scale AI factory in India (28 Dec 2026)",
+            "url": "https://goachronicle.com/lts-vyoma-ai-unveils-nvidia-backed-ltn-compute-plans-gigawatt-scale-ai-factory-in-india/"
+          },
+          {
+            "title": "L&T press release: NVIDIA B300 AI factory with Together AI (13 Aug 2026)",
+            "url": "https://www.larsentoubro.com/pressreleases/2026/2026-08-13-larsen-toubro-secures-mega-order-as-part-of-a-strategic-partnership-with-together-ai-to-build-india-s-largest-nvidia-b300-ai-factory/"
+          },
+          {
+            "title": "NVIDIA DGX B300 User Guide",
+            "url": "https://docs.nvidia.com/dgx/dgxb300-user-guide/introduction-to-dgxb300.html"
+          },
+          {
+            "title": "NVIDIA DGX B300 product page",
+            "url": "https://www.nvidia.com/en-us/data-center/dgx-b300/"
+          },
+          {
+            "title": "NVIDIA DCGM Exporter docs (GPU metrics for your project)",
+            "url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-telemetry/latest/dcgm-exporter.html"
+          }
+        ],
+        "fact_check": [
+          "Vyoma.AI (L&T's digital infrastructure arm) unveiled LTN Compute on 28 Dec 2026 with NVIDIA as founding investor (Rs 218.6 crore, 14.04% stake) -> Goa Chronicle",
+          "The gigawatt-scale AI factory is a plan with no completion date given -> Goa Chronicle",
+          "A DGX B300 has eight B300 GPUs; the user guide lists 14.5 kW, spoken here as 'about fourteen' -> NVIDIA DGX B300 User Guide and product page. This describes NVIDIA's system, not L&T's specific server configuration",
+          "The launch coverage read mentions no fresher openings or hiring -> Goa Chronicle. Check L&T's careers pages before posting in case that changes",
+          "GPU metrics can be exported for monitoring with DCGM Exporter -> NVIDIA DCGM Exporter docs",
+          "Linux, networking, containers and Kubernetes appear as skills in AI infrastructure job postings; these are mostly senior roles, and the countdown order is editorial -> NVIDIA job listings, e.g. https://jobs.anitab.org/companies/nvidia/jobs/100963123-ai-infrastructure-engineer-nvis"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "india_tech"
+      },
+      "telegram_message_id": 676,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
