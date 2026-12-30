@@ -87067,7 +87067,7 @@
     {
       "id": "09110048",
       "created_at": "2026-12-30T01:40:51+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your 1TB drive shows only about 931GB",
         "category": "gadgets",
@@ -87190,7 +87190,7 @@
         "category": "gadgets"
       },
       "telegram_message_id": 694,
-      "publish_after": null,
+      "publish_after": "2027-01-05T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
