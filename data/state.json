@@ -87685,6 +87685,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ec07aa32",
+      "created_at": "2026-12-30T08:20:42+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "India's tech workforce additions fell 13.5% to 257,000 in 2026: where can freshers still get in?",
+        "category": "jobs_careers",
+        "angle": "Slower additions don't mean the tech workforce shrank or that hiring stopped. Check which roles, sectors and experience levels the Quess Corp data shows growing. Then pick one of those roles, compare its skills across 10 current job posts, and build one project that covers the biggest gap. If the report has no fresher or role-level split, say so instead of guessing.",
+        "why_now": "Business Standard's report on Quess Corp's 2026 numbers is in today's trending list, just as students plan for 2027 placements. Confirm the publication date is within the last 48 hours before posting.",
+        "evergreen": false,
+        "search_queries": [
+          "Quess Corp 2026 India tech workforce additions 257,000 13.5% report",
+          "Quess Corp 2026 tech hiring roles GCC IT services freshers breakdown",
+          "Business Standard India tech workforce additions fall 13.5% Quess"
+        ],
+        "source_titles": [
+          "India's tech workforce additions fall 13.5% to 257,000 in 2026: Quess Corp - Business Standard"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUjRCNTVaNV8tNC1NRmlnM184VHhMXzBEaWFWTFViX3ZYTmtGSDR6dGpEazg2LWlHR2VtV2tLMV9tTDVrVDZEaWYxUTdMT0M2eDFQanh4Z3FUT2w5QkpzeHl6bzJwWExOMzdzNWR0WlV0Sl92Z1EzVlRKcUFRczJEWmJHR282YnVYaThRSHNLazdhdTVXVV9kdlZBQjhPUGxpbVBnRUFUamJFeWkwSklrVzV2eDQwd3BoRlhBVVpQZk10NVcxb1NQTkRzY0ZzbVBkeFhMVXNyUdIB3AFBVV95cUxQYmtMbFZBYXpJR0dkcnVQc19DTjB6a2k1dlNRNThRXy1YNWJKdEtwODM1REpHN3RqTXJsZmprMUE3NDV2MkN2UUg1UHZ6XzZjdmRDdHdhMC1BR3dwaXo3T3pGRWs4bFVfZmNIeS1MRUZqRVVrNEZXOFB4R2VxRlJuUloyelVIRkZMUXJpQUhzaFZ1bGlCOExockdLQ19zSUQ5eWg5NEN2TlVoZjBnUTRpbVNHak9vbWcxX1EzM1NUSS1JTGNnNEMxajJjOHYtcHJMS0oyVVA1My1qSDVT?oc=5"
+        ]
+      },
+      "script": {
+        "title": "Only 4% wants you, fresher",
+        "hook_type": "question",
+        "script": "Fresher? Only about four percent of tech demand is for under two years' experience. Here are the top three growth spots. Tech didn't shrink. It still added two lakh fifty-seven thousand people, thirteen point five percent fewer. Stingy as hell. Number three: global companies' India centres. The only employer group adding more than last year. Everyone else is on a damn diet. Number two: software engineering. Most people added, over ninety-six thousand. The boring shit still pays rent. And number one: data and AI, fastest growing at six point four percent. Typing \"AI enthusiast\" doesn't count. Nice fucking try. Catch: the news coverage shows no fresher split by role. So pick one role, compare ten job posts, and build one project for your biggest gap. Groundbreaking crap, I know. Follow Neural Pulse, before entry level needs five years.",
+        "card": {
+          "top": "TOP 3",
+          "mid": "PLACES TECH IS STILL",
+          "big": "GROWING"
+        },
+        "beats": [
+          {
+            "start": "Fresher? Only about",
+            "label": "",
+            "image_prompt": "Cartoon of a nervous young graduate in an oversized formal shirt, clutching a resume and squeezing toward a tiny doorway while a giant wide doorway beside it has a velvet rope guarded by a bored bouncer, Indian office corridor, bold colours, no text or logos"
+          },
+          {
+            "start": "Tech didn't shrink.",
+            "label": "",
+            "image_prompt": "Cartoon of a stingy office manager carefully dropping one small chair at a time into a huge crowded open-plan office, clutching the other chairs protectively, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon of a shiny glass office tower in an Indian city with a globe on the roof, its doors open and a short queue walking in, while neighbouring offices nibble sadly on tiny salads at their desks, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon of an exhausted software developer at midnight fixing tangled cables coming out of a laptop, happily paying a landlord with a coin that pops out of the screen, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a young candidate wearing a flashy homemade robot costume made of cardboard, trying to impress an unimpressed interviewer robot who raises one eyebrow, no text or logos"
+          },
+          {
+            "start": "Catch: the news",
+            "label": "",
+            "image_prompt": "Cartoon of a tired developer at a desk with ten blank paper sheets pinned on a wall, connected by red string like a detective board, building a small gadget with a screwdriver, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a newborn baby in a tiny tie holding a briefcase, sitting in a job interview across from a serious recruiter, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "four",
+          "hell",
+          "damn",
+          "shit",
+          "fucking",
+          "crap"
+        ],
+        "hot_words": [
+          "Fresher",
+          "four",
+          "shrink",
+          "software",
+          "AI",
+          "ten",
+          "project"
+        ],
+        "description": "India's tech workforce additions fell 13.5% in 2026, but the workforce still grew. Here's what Quess Corp's numbers say is growing, and what freshers can do next. The role figures cover all experience levels, not just freshers.",
+        "hashtags": [
+          "#shorts",
+          "#techjobs",
+          "#freshers",
+          "#softwareengineer",
+          "#AI",
+          "#careers"
+        ],
+        "caption": "Slower hiring isn't no hiring. Pick a role, check 10 job posts, build the missing thing. 🫠 #techjobs #freshers #AI #softwareengineer #shorts",
+        "sources": [
+          {
+            "title": "India's tech net additions fall 13.5 pc to 2.57 lakh in 2026; GCCs buck trend: Quess Corp (Daily Excelsior)",
+            "url": "https://www.dailyexcelsior.com/indias-tech-net-additions-fall-13-5-pc-to-2-57-lakh-in-2026-gccs-buck-trend-quess-corp"
+          },
+          {
+            "title": "India's tech workforce additions fall 13.5% to 257,000 in 2026: Quess Corp (Business Standard)",
+            "url": "https://www.business-standard.com/industry/news/india-s-tech-workforce-additions-fall-13-5-to-257-000-in-2026-quess-corp-126123000338_1.html"
+          }
+        ],
+        "fact_check": [
+          "Only about 4% of tech demand was for people with under two years' experience (this is demand, not actual hires) -> Daily Excelsior",
+          "Net additions fell 13.5% to 2.57 lakh, while the total workforce grew 4.3% to 63 lakh -> Daily Excelsior; Business Standard (seen via search summary)",
+          "Global Capability Centres added 87,000, up 6.1%, and were the only employer segment to add more than in 2025 -> Daily Excelsior; Business Standard (search summary)",
+          "Software engineering added the most people, about 96,600, across all experience levels -> Daily Excelsior",
+          "Data and AI was the fastest-growing job family at 6.4%, across all experience levels -> Daily Excelsior",
+          "No fresher split by role appeared in the coverage checked. The full Quess report was not reviewed, and the Business Standard page blocked direct access (403) -> research note"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 699,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
