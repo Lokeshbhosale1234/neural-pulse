@@ -87822,7 +87822,7 @@
     {
       "id": "9943014c",
       "created_at": "2026-12-30T08:28:32+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why your video call lags even on 'fast' internet: speed vs latency vs jitter",
         "category": "gadgets",
@@ -87959,11 +87959,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "medium",
-        "slot": "12:30",
+        "slot": "15:11",
         "category": "gadgets"
       },
       "telegram_message_id": 701,
-      "publish_after": null,
+      "publish_after": "2026-12-30T15:11+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
