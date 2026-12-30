@@ -87063,6 +87063,142 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "09110048",
+      "created_at": "2026-12-30T01:40:51+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your 1TB drive shows only about 931GB",
+        "category": "gadgets",
+        "angle": "Drive makers count 1TB as 1,000,000,000,000 bytes, while Windows divides by 1,024 at each step but still labels the result GB. Before buying a laptop or phone, also allow for the space taken by the operating system and preinstalled apps. In code and interviews, know the difference between GB and GiB.",
+        "why_now": "Evergreen: it's a common point of confusion for students buying laptops, phones and SSDs, and it teaches a unit distinction developers use when working with memory and storage limits.",
+        "evergreen": true,
+        "search_queries": [
+          "why 1TB drive shows 931GB in Windows GB vs GiB",
+          "NIST binary prefixes kibi mebi gibi definition",
+          "macOS iOS storage capacity decimal units Apple support"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Where did your 1TB go?",
+        "hook_type": "question",
+        "script": "You paid for one terabyte. Windows shows nine hundred thirty one gigs. Who stole your shit? Here are the top three suspects. Number three: the drive maker. Their terabyte means one trillion bytes. Technically true. Sneaky as hell. Number two: Windows. It divides by one thousand twenty four, three times, gets nine hundred thirty one, and calls it GB. That's actually GiB, gibibytes. Wrong fucking label. And number one: squatters. On a new laptop or phone, the operating system and preinstalled apps grab space too. Leave room for them, or enjoy your damn \"storage full\" popup. Interview tip: GB is a billion bytes. GiB is one thousand twenty four cubed. Mix them up in code, and your storage alert is bullshit. Follow Neural Pulse, before your \"college notes\" folder eats the rest.",
+        "card": {
+          "top": "TOP 3 SUSPECTS",
+          "mid": "WHO STOLE YOUR",
+          "big": "1TB?"
+        },
+        "beats": [
+          {
+            "start": "You paid for",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer in a messy hostel room, holding an external hard drive upside down and shaking it, staring in disbelief at a laptop with a half-empty progress bar, dramatic lighting, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon salesman in a shiny suit at a factory, proudly sticking a giant blank golden star sticker on an enormous hard drive, sly grin, conveyor belt of drives behind him, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon confused robot accountant at a desk, furiously working a giant calculator, sticking the wrong-coloured blank tag on a box of glowing data cubes, papers flying everywhere, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon gang of lazy blob-shaped app creatures sprawled on sofas inside a brand new smartphone, eating snacks and taking up all the room while a shocked owner peeks in, no text or logos"
+          },
+          {
+            "start": "Interview tip:",
+            "label": "",
+            "image_prompt": "Cartoon nervous college graduate in an oversized formal shirt at a job interview, sweating while comparing two almost identical stacks of glowing blocks, one slightly taller, stern interviewer watching, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon bulging folder with a mouth devouring the last bits of space inside a laptop, tired software engineer trying to pull it away with a rope, comic chaos, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "hell",
+          "fucking",
+          "squatters",
+          "damn",
+          "bullshit",
+          "trillion"
+        ],
+        "hot_words": [
+          "terabyte",
+          "trillion",
+          "Windows",
+          "GiB",
+          "gibibytes",
+          "squatters",
+          "preinstalled",
+          "GB"
+        ],
+        "description": "Your 1TB drive shows about 931GB in Windows because drive makers count in thousands, while Windows counts in 1,024s and still writes GB. Here's the GB vs GiB difference for your next purchase, code review or interview.",
+        "hashtags": [
+          "#shorts",
+          "#tech",
+          "#coding",
+          "#techinterview",
+          "#computerscience",
+          "#NeuralPulse"
+        ],
+        "caption": "Paid for 1TB, got \"931GB\"? Nobody robbed you. Your units are just fighting. 💀\n#shorts #tech #coding #techinterview #computerscience #NeuralPulse",
+        "sources": [
+          {
+            "title": "Seagate India: Why does my hard drive report less capacity than indicated on the drive's label?",
+            "url": "https://www.seagate.com/in/en/support/kb/why-does-my-hard-drive-report-less-capacity-than-indicated-on-the-drives-label-172191en/"
+          },
+          {
+            "title": "NIST: Prefixes for binary multiples",
+            "url": "https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html"
+          },
+          {
+            "title": "Apple Support: How storage capacity is measured on Apple devices",
+            "url": "https://support.apple.com/en-in/102119"
+          },
+          {
+            "title": "HMD India: Why is the available storage space less than the amount stated in phone specs?",
+            "url": "https://hmd.com/en_in/support/topics/files-and-storage/why-is-the-available-storage-space-less-than-the-amount-stated-in-phone"
+          }
+        ],
+        "fact_check": [
+          "Drive makers use decimal units, so 1TB = 1,000,000,000,000 bytes -> Seagate India, Apple Support",
+          "Windows uses binary (base 2) units and shows a 1TB drive as about 931GB -> Seagate India",
+          "1,000,000,000,000 / 1,024 / 1,024 / 1,024 = 931.3 -> arithmetic",
+          "Gi (gibi) = 2^30 = 1,024 cubed, so the figure Windows labels GB is really GiB -> NIST (checked via search result summary; direct page fetch returned a 502 error)",
+          "The operating system takes up storage space -> Apple Support",
+          "Preinstalled apps also take up storage on phones -> HMD India",
+          "Laptop preinstalled software using space follows the same principle -> general knowledge, not separately sourced",
+          "GB = 1,000,000,000 bytes -> Apple Support"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 694,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
