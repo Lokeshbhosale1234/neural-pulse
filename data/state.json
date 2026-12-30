@@ -87818,6 +87818,160 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "9943014c",
+      "created_at": "2026-12-30T08:28:32+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your video call lags even on 'fast' internet: speed vs latency vs jitter",
+        "category": "gadgets",
+        "angle": "A high Mbps figure mainly tells you how much data can move per second, not how quickly or steadily it arrives. Before an online interview, check latency, jitter and packet loss, pause large uploads and cloud backups, and use a wired connection or move closer to the router. Developers can apply the same idea to why an app with many small API calls feels slow.",
+        "why_now": "Evergreen: students rely on home, hostel and mobile networks for online interviews, classes and remote internships all year.",
+        "evergreen": true,
+        "search_queries": [
+          "latency vs bandwidth vs jitter video calls explained",
+          "bufferbloat upload causes video call lag test",
+          "Zoom Google Meet recommended latency jitter packet loss"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Why your fast internet lags",
+        "hook_type": "shock_stat",
+        "script": "Two hundred Mbps internet, and you still freeze mid-interview like a damn statue. Top three reasons why. Number three: Mbps mostly measures how much data moves per second, not how quickly it arrives. You bought a wider road. Not a shorter one. Genius shit. Number two: latency is delay. Jitter is that delay jumping around. So your brilliant answer reaches HR in chunks. Sounds like crap. And number one: your cloud backup. It can clog the upload, and your voice queues behind five hundred vacation photos. Fucking priorities. Before interviews, check latency, jitter and packet loss. Pause uploads. Use a cable, or move your ass closer to the router. Developers: fifty API calls, one after another, means fifty round trips. Your app isn't thinking. It's commuting. Through hell. Follow Neural Pulse, before HR freezes mid-rejection.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR FAST INTERNET",
+          "big": "STILL LAGS"
+        },
+        "beats": [
+          {
+            "start": "Two hundred Mbps",
+            "label": "",
+            "image_prompt": "Cartoon young Indian job candidate frozen like a stone statue mid-sentence at a laptop in a small bedroom, mouth wide open, one finger raised, a pigeon calmly sitting on their head, bewildered interviewer visible on the screen, bright comic style, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon of an absurdly wide twelve-lane highway that stretches extremely far into the distance, one tiny delivery scooter carrying a glowing data box crawling along it, the rider yawning, a distant house with a laptop on the horizon, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon HR interviewer at a desk getting hit by a messy stream of broken speech bubble pieces arriving in uneven clumps from a laptop screen, interviewer squinting and confused, tea spilling, empty speech bubbles only, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon narrow pipe from a home router jammed with hundreds of bulky holiday photos of beaches and selfies, one tiny sweating voice-wave character stuck at the back of the queue checking a wristwatch, no text or logos"
+          },
+          {
+            "start": "Before interviews, check",
+            "label": "",
+            "image_prompt": "Cartoon young Indian student in a formal shirt and pajama shorts dragging a chair right next to a wifi router while plugging a long yellow cable into a laptop, triumphant face, family members peeking from the door, no text or logos"
+          },
+          {
+            "start": "Developers: fifty API",
+            "label": "",
+            "image_prompt": "Cartoon exhausted little app mascot shaped like a phone running back and forth fifty times between a house and a distant server tower through jammed Indian city traffic with autos and buses, carrying one tiny envelope each trip, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon tired Indian software engineer with dark circles holding a chai mug, pointing at the viewer, beside a laptop where an HR person is frozen mid head-shake with a silly face, cozy messy desk at night, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "shit",
+          "crap",
+          "Fucking",
+          "ass",
+          "hell",
+          "freeze"
+        ],
+        "hot_words": [
+          "Mbps",
+          "latency",
+          "Jitter",
+          "backup",
+          "upload",
+          "cable",
+          "router",
+          "trips",
+          "packet"
+        ],
+        "description": "Fast internet but your video call still freezes? Mbps is mainly capacity, while latency, jitter and packet loss decide how smoothly the call arrives. Zoom's developer docs suggest round-trip latency of 150 ms or less, jitter of 40 ms or less and packet loss of 2% or less as a handy benchmark.",
+        "hashtags": [
+          "#shorts",
+          "#internet",
+          "#techexplained",
+          "#interviewtips",
+          "#developers",
+          "#NeuralPulse"
+        ],
+        "caption": "200 Mbps and still frozen mid-interview? Check latency, jitter and packet loss before HR thinks you're a statue. 🗿\n#reels #techexplained #interviewtips #developers #NeuralPulse",
+        "sources": [
+          {
+            "title": "Zoom Developer Docs: Latency targets for RTMS",
+            "url": "https://developers.zoom.us/docs/rtms/latency-targets/"
+          },
+          {
+            "title": "Google Meet Help: Troubleshoot video and audio quality",
+            "url": "https://support.google.com/meet/answer/10620583?hl=en"
+          },
+          {
+            "title": "APNIC Blog: Unbloating the buffers",
+            "url": "https://blog.apnic.net/2024/02/12/unbloating-the-buffers/"
+          },
+          {
+            "title": "Wikipedia: Bufferbloat",
+            "url": "https://en.wikipedia.org/wiki/Bufferbloat"
+          },
+          {
+            "title": "High Performance Browser Networking: Primer on Web Performance",
+            "url": "https://hpbn.co/primer-on-web-performance/"
+          },
+          {
+            "title": "Auvik: Jitter vs latency",
+            "url": "https://www.auvik.com/franklyit/blog/jitter-vs-latency"
+          },
+          {
+            "title": "Michigan State University: Tips for connecting to Zoom with slower internet",
+            "url": "https://www.canr.msu.edu/od/educational-technology/tips-zoom-slow-connection"
+          }
+        ],
+        "fact_check": [
+          "Mbps measures data capacity per second, not delay -> HPBN primer; Agora and Auvik explainers found in search",
+          "Latency is delay; jitter is the variation in that delay -> Auvik: Jitter vs latency",
+          "A large upload such as a cloud backup can queue call packets and add delay (bufferbloat) -> APNIC Blog; Wikipedia: Bufferbloat",
+          "Pause large uploads and other heavy transfers during calls -> university Zoom guides found in search, including Michigan State",
+          "Use wired Ethernet to improve call quality -> Google Meet Help",
+          "Moving closer to the router can help -> university Zoom connection guides found in search",
+          "Benchmarks of 150 ms latency, 40 ms jitter and 2% packet loss (description only) -> Zoom Developer Docs; written for Zoom's real-time media streams and offered as guidance, not a guarantee",
+          "Sequential API calls each cost at least one network round trip, and latency often limits loading more than bandwidth -> HPBN: Primer on Web Performance. The fifty-call case is an illustration that assumes the calls run one after another"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 701,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
