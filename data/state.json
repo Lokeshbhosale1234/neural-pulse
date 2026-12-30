@@ -86924,7 +86924,7 @@
     {
       "id": "89480c0b",
       "created_at": "2026-12-30T01:32:48+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "72% of Indian techies say they'd switch careers: check this before you jump",
         "category": "jobs_careers",
@@ -87054,7 +87054,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 692,
-      "publish_after": null,
+      "publish_after": "2027-01-05T18:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
