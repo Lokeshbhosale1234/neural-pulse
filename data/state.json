@@ -87689,7 +87689,7 @@
     {
       "id": "ec07aa32",
       "created_at": "2026-12-30T08:20:42+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "India's tech workforce additions fell 13.5% to 257,000 in 2026: where can freshers still get in?",
         "category": "jobs_careers",
@@ -87805,11 +87805,11 @@
       "choices": {
         "hook_type": "question",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "12:30",
         "category": "jobs_careers"
       },
       "telegram_message_id": 699,
-      "publish_after": null,
+      "publish_after": "2027-01-05T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
