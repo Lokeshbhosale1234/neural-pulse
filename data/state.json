@@ -90932,6 +90932,145 @@
         ]
       ],
       "youtube_manual": true
+    },
+    {
+      "id": "c64e0c8b",
+      "created_at": "2026-12-31T01:33:38+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "AI may displace up to 20 lakh tech jobs by 2031 and create 40 lakh: why that isn't a free swap",
+        "category": "jobs_careers",
+        "angle": "New roles won't automatically go to people whose tasks get automated. List the tasks in your target role, mark which ones AI already does well (boilerplate code, basic testing, routine support), then pick one growth skill next to that role and build a small project that proves it. Present both figures as projections, not guarantees.",
+        "why_now": "Multiple outlets are reporting a government projection of 15-20 lakh tech jobs displaced and up to 40 lakh new roles by 2031. It directly affects what students should learn during their degree and first job.",
+        "evergreen": false,
+        "search_queries": [
+          "government report AI displace 15-20 lakh tech jobs create 40 lakh by 2031",
+          "PIB AI impact on IT sector jobs 2031 new roles skills December 2026",
+          "AI 2031 tech jobs report India which roles at risk and which new roles"
+        ],
+        "source_titles": [
+          "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - ANI News",
+          "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt - BW Businessworld",
+          "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 - The Times of India"
+        ],
+        "source_links": [
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb2RoV3A3NWlqdnIwc0ZKNUpUU2ZLYkV2TTZNa1IyUjhnbkhQS3E3Vl9TT01TaXQwTUtYcjRucU1EOHNnUzdGVmktai11VGNHY3lBOXl1YWhrWEVWYVZlYnY5SHFtV01UeTRFakwtclRKOC1rN1d0Y1NkQkwwMkhkV0NITEFTM2xOVEJlNkZXU3g4ZElLc3pFTU5mWERJTHg3SVJqWWNqc0JDZXlwem9WQ0lteFdCT1R6WTNGZU1VTm5TMlQwcmRfYmpmVkFKbktqLUxXRjNDcw?oc=5",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGNfclRKNWRZbURfU3hHR2ZiVDNHX0hXVzhEODBUNWhqWE1QNTFKYnAwRzZBVDYtVExzdGNEbnlxN0FLVTdReVVjbWZraEN6a21vcU1BQTdmcWxiNFc3dnItc1E5ZzNkZ2Mzc1ZqTl9JX2lvb3NwdVg0WS0zQ1ZXSC0tTXMzWGpSeUxlUk1uNmhSWTF4RVZVckZ0TmplNWVlNGUzeVF6aXRfNXNlOXU4TDBFU1luNmp6WVUwa3BBQW0tdk9i?oc=5",
+          "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbVpqWlZHeVpmT3hKSU1oN1JfVWd5SFE5MVEyNDV4a3AtbVk0dHRqVzRndmJwbGpwcHlKVEpfZm5rOUN4VVNYR2xjMWkxVUpzRW9wMk1Jem40bnNnZUlnQm0wbDRrelBESFR0YVhHYU1ERWNTa1RRYXVLbWlwUGUzN1ljcjZVRzZRTVdrYVkwNmJHOG1RUmpjS1ZiaHBlMWhBb3ZPODMyemdtSEFHSmRkN0JFT1J6VWIzN2RqcU9xWEliV29EdzJzYjRiVnBJRFp2RXItcmZ5WmNjZWFQeE9xUmpQWC1vdnpLdmxxTmlUZ3E5RnUzODVIOG1wcjgtR0ZZSVhkWTJXbDRQQdIBjwJBVV95cUxOR1I3UHhQZkVVNEZpVXhDQ0JtVHpQb1N3SzJzbkNkN3Z5Q202b3ltUjB2Y05oSFZoQmhsd3ZlWVNraTBTMU1JS2ZzMGxQd0F5ZmxSeTVKeVNjQkNUaXpnSWNrcHBjRmhZUUNjbTlfZ0tiYlVwTlpEUm12MTRPS2pmMkFXMVVqN2lkZ29KTEpNaWd0aTg2YXdhbmlhcWtNWERrVWY2bXNlVUF0RWczbTVqT3BvRDQ0UklQcWwwWDBva0ZIRXYtVm5yWkVja1YyMzN4NUNHaWtkSmd1YlZ2aWJ0WW1uTF9UdC1Mb3pZMGJaUFFJX1VtekRSbVh0S1U3RE0tVUFwUXpEckpRdGN5NTY0?oc=5"
+        ]
+      },
+      "script": {
+        "title": "AI's new job isn't yours",
+        "hook_type": "question",
+        "script": "AI might take your job. The new one isn't reserved for your ass. Top three reasons it's no free swap. Number three: by twenty thirty-one, AI could displace up to twenty lakh tech jobs and create up to forty lakh. Projections, not damn promises. Number two: junior testers and level-one support are exposed. Only skill is \"please restart\"? You're fucked. And number one: new jobs need new skills. List your target role's tasks. Mark what AI does well, like boilerplate or basic tests. Pick one nearby growth skill. Prove it with a small project, not certificate crap. Follow Neural Pulse, before a chatbot steals your shitty chair.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "AI's NEW JOBS AREN'T",
+          "big": "A FREE SWAP"
+        },
+        "beats": [
+          {
+            "start": "AI might take",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer with dark eye circles clings to an office chair while a smug little robot tugs it away. Across the room, a shiny new chair sits behind a velvet rope. Messy office, bright colors."
+          },
+          {
+            "start": "Number three: by",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a sleepy fortune teller in an office cubicle stares into a foggy crystal ball showing a small pile of empty chairs and a bigger pile of new chairs, while a suspicious engineer with a chai cup squints at it."
+          },
+          {
+            "start": "Number two: junior",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a nervous junior software tester and a headset-wearing support agent stand inside a giant red target painted on the office floor, while a cheerful robot juggles bug icons and phone handsets behind them."
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a young developer stands at the bottom of a staircase leading to a glowing door, holding an empty toolbox, with new shiny tools floating on the higher steps."
+          },
+          {
+            "start": "List your target",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a determined college student at a hostel desk ticks items on a giant checklist made of simple icons, while a small robot grabs the boring ones and the student builds a glowing mini machine with their own hands."
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a mischievous little chatbot robot sprinting out of an office with a wobbly, broken swivel chair, while a tired engineer chases it waving a chai cup."
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "forty",
+          "damn",
+          "exposed",
+          "fucked",
+          "crap",
+          "shitty"
+        ],
+        "hot_words": [
+          "swap",
+          "twenty",
+          "forty",
+          "Projections",
+          "exposed",
+          "tasks",
+          "skill",
+          "project"
+        ],
+        "description": "AI could displace up to 20 lakh Indian tech jobs by 2031 and create up to 40 lakh, but those are projections, and the new roles don't come with your name on them. List the tasks in your target role, see what AI already handles well, then build a small project that proves a nearby growth skill.",
+        "hashtags": [
+          "#shorts",
+          "#AIJobs",
+          "#TechCareers",
+          "#Freshers",
+          "#SoftwareEngineer",
+          "#NeuralPulse"
+        ],
+        "caption": "40 lakh new AI-era jobs could be coming. None of them are pre-booked for you. 💀 List your tasks, pick a skill, ship proof.\n#AIJobs #TechCareers #Freshers #CollegeStudents #NeuralPulse",
+        "sources": [
+          {
+            "title": "BW Businessworld: AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
+            "url": "https://www.businessworld.in/article/ai-could-displace-20-lakh-tech-jobs-in-india-by-2031-create-40-lakh-new-roles-govt-640684"
+          },
+          {
+            "title": "ANI: AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+            "url": "https://www.aninews.in/news/business/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government20261230171531/"
+          },
+          {
+            "title": "MIT Technology Review: AI coding and developers",
+            "url": "https://www.technologyreview.com/2025/12/15/1128352/rise-of-ai-coding-developers-2026/amp/"
+          }
+        ],
+        "fact_check": [
+          "AI could displace 15-20 lakh tech jobs by 2031 (the script says 'up to twenty lakh', the top of the range) -> BW Businessworld, 30 Dec 2026, reporting a written Lok Sabha reply by MoS Jitin Prasada",
+          "Up to 40 lakh new jobs could be created -> same reply, citing NITI Aayog's October 2025 'Roadmap for Job Creation in the AI Economy'; ANI headline matches (seen in search results, page itself was blocked)",
+          "Both figures are projections, not guarantees -> they are 'could' estimates from the NITI Aayog roadmap",
+          "Junior QA engineers and Level-1 customer support agents are particularly exposed -> BW Businessworld",
+          "AI is good at boilerplate code and writing tests -> MIT Technology Review, developer consensus (checked via search summary only); quality still needs human review",
+          "'New roles aren't automatically yours' and the task-list-plus-project advice -> channel's opinion and advice, not a government claim",
+          "The NITI Aayog PDF could not be opened (403), so its figures rest on press coverage of the government reply"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "short",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 738,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
