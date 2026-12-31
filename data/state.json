@@ -92375,6 +92375,152 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "c004b9c7",
+      "created_at": "2026-12-31T08:23:42+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your USB-C cable charges your phone but crawls on file transfers or shows nothing on a monitor",
+        "category": "gadgets",
+        "angle": "The same connector shape can hide very different capabilities. Check three things separately before buying a cable for your phone or laptop: data speed, power rating and video output support. Also check what the device's own port supports, because a better cable can't add a missing feature. Quick test: copy a large file and compare the speed with what the cable and both devices claim.",
+        "why_now": "Evergreen problem for students buying cheap cables, docks and monitors. A Hacker News discussion on USB-C is drawing interest (414 points). This is distinct from the earlier fast-charging wattage topic because it focuses on data and video.",
+        "evergreen": true,
+        "search_queries": [
+          "USB-IF USB Type-C cable data speed and power rating labels",
+          "USB-C DisplayPort Alt Mode cable and port requirements for external monitor",
+          "USB 2.0 only USB-C charging cables 480 Mbps"
+        ],
+        "source_titles": [
+          "Down the USB-C rabbit hole"
+        ],
+        "source_links": [
+          "https://chuck.is/usb-c/"
+        ]
+      },
+      "script": {
+        "title": "Your USB-C cable is lying",
+        "hook_type": "contrarian",
+        "script": "Your USB-C cable charges fine, then moves files like it's serving notice period. Check three things before buying another damn cable. Number three: power. Certified cables can show sixty watt or two hundred forty watt ratings. But watts aren't speed. All biceps, no brain. Dumb ass cable. Number two: data speed. USB two tops out at four hundred eighty megabits per second. Copy a big file. Compare the speed with what your cable and both devices claim. Even the regular iPhone seventeen's port is USB two. Fancy cable, same slow shit. And number one: video. USB two cables lack wires that DisplayPort video needs. Your laptop's port and monitor must support video too. Otherwise, black screen, five minutes before your demo. You're fucked. Follow Neural Pulse, before your cable gets promoted for doing one damn job.",
+        "card": {
+          "top": "TOP 3 CHECKS",
+          "mid": "BEFORE YOU BUY A",
+          "big": "USB-C CABLE"
+        },
+        "beats": [
+          {
+            "start": "Your USB-C cable",
+            "label": "",
+            "image_prompt": "Cartoon of a tired Indian software engineer at a messy desk at night, glaring at a lazy USB cable character lounging in a deck chair while a huge pile of file folders waits to be moved, vivid colors, no text, no logos"
+          },
+          {
+            "start": "Number three: power.",
+            "label": "#3",
+            "image_prompt": "Cartoon USB cable with enormous bodybuilder arms flexing in a gym, sparks of electricity around it, a tiny confused head with swirly eyes, vivid colors, no text, no logos"
+          },
+          {
+            "start": "Number two: data",
+            "label": "#2",
+            "image_prompt": "Cartoon snail dragging a giant file folder through a thin transparent cable, an engineer beside it holding a stopwatch, cobwebs and a cold cup of chai, no text, no logos"
+          },
+          {
+            "start": "Even the regular",
+            "label": "#2",
+            "image_prompt": "Cartoon of a shiny generic smartphone sipping data through a tiny straw while a huge golden premium cable stands beside it looking useless, no text, no logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer frantically plugging a cable between a laptop and a big monitor that stays completely black, loose wires and question marks, dramatic lighting, no text, no logos"
+          },
+          {
+            "start": "Otherwise, black screen,",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer sweating buckets in a meeting room in front of a giant black screen, impatient boss tapping a wristwatch, wall clock, comic panic, no text, no logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon USB cable wearing a tie in a corner office, receiving a trophy and applause, while an exhausted engineer stares from a tiny cubicle, no text, no logos"
+          }
+        ],
+        "shock_words": [
+          "damn",
+          "ass",
+          "shit",
+          "video",
+          "black",
+          "fucked"
+        ],
+        "hot_words": [
+          "USB-C",
+          "power",
+          "watts",
+          "speed",
+          "eighty",
+          "video",
+          "DisplayPort",
+          "black"
+        ],
+        "description": "Same USB-C plug, very different abilities: check power rating, data speed and video support on the cable AND on your devices. To test speed, copy a large file and compare (eight megabits make one megabyte; real speeds run below the rated maximum, and a slow drive can also be the bottleneck). A better cable can't add a feature your port doesn't have.",
+        "hashtags": [
+          "#shorts",
+          "#usbc",
+          "#techtips",
+          "#developers",
+          "#engineeringstudents",
+          "#neuralpulse"
+        ],
+        "caption": "Same plug. Very different cable. Check power, speed and video before you pay 🔌\n#usbc #techtips #developers #engineeringstudents #neuralpulse",
+        "sources": [
+          {
+            "title": "Benson Leung: How many kinds of USB-C to USB-C cables are there?",
+            "url": "https://people.kernel.org/bleung/how-many-kinds-of-usb-c-to-usb-c-cables-are-there"
+          },
+          {
+            "title": "Tom's Hardware: New USB logos show charging capabilities up to 240W",
+            "url": "https://www.tomshardware.com/news/usb-if-reveals-new-usb-type-c-power-rating-logos"
+          },
+          {
+            "title": "Apple: iPhone 17 technical specifications",
+            "url": "https://www.apple.com/iphone-17/specs/"
+          },
+          {
+            "title": "Dell: Guide to DisplayPort over USB-C",
+            "url": "https://www.dell.com/support/kbdoc/000141328/displayport-over-usb-type-c"
+          },
+          {
+            "title": "BenQ: What is USB-C DisplayPort Alt Mode",
+            "url": "https://www.benq.com/en-in/knowledge-center/knowledge/usb-c-introduction-what-is-dp-alt-mode.html"
+          }
+        ],
+        "fact_check": [
+          "Certified USB-C cables can carry 60W or 240W power labels -> Tom's Hardware / USB-IF logo announcement",
+          "Power rating and data speed are separate: USB 2.0 cables come in 3A and 5A versions, both limited to 480 Mbps -> Benson Leung",
+          "USB 2.0 tops out at 480 megabits per second -> Benson Leung",
+          "Regular iPhone 17 port is USB 2, up to 480Mb/s (it still supports DisplayPort output; Pro models differ) -> Apple specs",
+          "USB 2.0 cables lack wires that DisplayPort Alt Mode needs -> Benson Leung",
+          "The computer's port and the monitor must support video over USB-C -> Dell, BenQ"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "gadgets"
+      },
+      "telegram_message_id": 750,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
