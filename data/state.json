@@ -91071,6 +91071,137 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "82b9d14a",
+      "created_at": "2026-12-31T01:42:44+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your code passes the sample tests but shows 'Time Limit Exceeded' in placement coding rounds",
+        "category": "coding_skills",
+        "angle": "Read the input limits before writing code. With n = 1 lakh, a nested loop can mean about 1,000 crore steps, far too slow for a typical time limit, while sorting or a hash map often brings it within range. Show one example, such as finding a pair with a given sum, solved both ways.",
+        "why_now": "Evergreen: online coding tests are a common first filter for freshers, and this mistake can sink a solution whose logic is correct.",
+        "evergreen": true,
+        "search_queries": [
+          "competitive programming time complexity input constraints 10^8 operations per second rule",
+          "Time Limit Exceeded nested loop vs hash map two sum complexity",
+          "online coding assessment time limits by language Python vs C++"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your loop is too slow",
+        "hook_type": "news_flash",
+        "script": "Your code passed the sample tests. The judge still slapped you with Time Limit Exceeded. Top three things to check before your ass gets rejected. Number three: input limits. Samples are tiny. Hidden tests can throw one lakh numbers at you. Sneaky shit. Number two: your nested loop. Finding two numbers with a target sum? Checking every pair means about five hundred crore checks. A rough rule is ten crore steps a second. HackerRank gives C plus plus two seconds. You need around fifty. Your loop is fucked. And number one: use a hash map. For each number, ask, \"Have I seen target minus this?\" One pass, about one lakh lookups. Sorting plus two pointers works too. Read the damn limits first. Follow Neural Pulse, before your crap loop finishes running.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR CODE SHOWS",
+          "big": "TIME LIMIT EXCEEDED"
+        },
+        "beats": [
+          {
+            "start": "Your code passed",
+            "label": "",
+            "image_prompt": "Cartoon style, a sweaty college student in a computer lab staring in horror at a monitor glowing angry red with a giant clock symbol, a tired Indian software engineer with chai facepalming behind them, no text or logos"
+          },
+          {
+            "start": "Number three: input",
+            "label": "#3",
+            "image_prompt": "Cartoon style, a student proudly holding a tiny basket with five marbles while a colossal dump truck pours an avalanche of marbles over their desk, no text or logos"
+          },
+          {
+            "start": "Number two: your",
+            "label": "#2",
+            "image_prompt": "Cartoon style, an exhausted programmer trapped inside a giant hamster wheel inside another bigger hamster wheel, papers flying everywhere, no text or logos"
+          },
+          {
+            "start": "A rough rule",
+            "label": "#2",
+            "image_prompt": "Cartoon style, a stern robot judge holding a huge stopwatch and slamming a gavel while a skeleton covered in cobwebs still waits at a laptop, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style, a smug programmer in sunglasses opening a magical filing cabinet where the exact matching puzzle piece jumps straight into their hand, golden glow, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style, a tired Indian software engineer sipping chai beside an ancient dusty computer still loading, a long white beard grown down to the floor, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "slapped",
+          "ass",
+          "shit",
+          "crore",
+          "fucked",
+          "damn",
+          "crap"
+        ],
+        "hot_words": [
+          "Exceeded",
+          "limits",
+          "lakh",
+          "nested",
+          "crore",
+          "seconds",
+          "hash",
+          "pointers"
+        ],
+        "description": "Passed the sample tests but got Time Limit Exceeded? Read the input limits first: at one lakh numbers, checking every pair is far too slow, while a hash map or sorting with two pointers gets the job done. Speed figures are rough rules of thumb and time limits vary by platform and question.",
+        "hashtags": [
+          "#shorts",
+          "#coding",
+          "#placements",
+          "#dsa",
+          "#timecomplexity",
+          "#programming"
+        ],
+        "caption": "Sample tests passed. Placement dreams: Time Limit Exceeded. 💀 Read the damn constraints first.\n#coding #placements #dsa #leetcode #engineeringstudents",
+        "sources": [
+          {
+            "title": "HackerRank Knowledge Base: Execution Environment",
+            "url": "https://hackerrank-knowledge-base.help.usepylon.com/articles/6693750503"
+          },
+          {
+            "title": "HonestCode: Rule of 100 Million, Estimating Big-O Runtime Expectations",
+            "url": "https://alxwen711.github.io/HonestCode/posts/2026/rule-of-100-million"
+          },
+          {
+            "title": "Exponent: Two Sum",
+            "url": "https://www.tryexponent.com/courses/swe-practice/two-sum"
+          }
+        ],
+        "fact_check": [
+          "HackerRank default limits are 2 seconds for C++ (Java 4, Python 10) -> HackerRank Knowledge Base, Execution Environment. Individual tests or other platforms may differ.",
+          "About 10 crore (10^8) basic operations per second is a planning rule of thumb, not a guarantee -> HonestCode, Rule of 100 Million",
+          "n = 1 lakh: checking each unique pair is n(n-1)/2, about 500 crore checks in the worst case. A full n by n nested loop is 1,000 crore steps -> arithmetic",
+          "500 crore checks at 10 crore per second is about 50 seconds -> arithmetic based on the rule of thumb",
+          "A hash map solves the pair-sum problem in one pass, O(n) on average -> Exponent, Two Sum",
+          "Sorting plus two pointers solves it in O(n log n) -> Exponent, Two Sum and standard algorithm analysis",
+          "Hidden tests can be much larger than samples, up to the stated input limits -> standard online judge practice; check each question's constraints"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 740,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
