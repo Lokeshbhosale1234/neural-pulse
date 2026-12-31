@@ -90936,7 +90936,7 @@
     {
       "id": "c64e0c8b",
       "created_at": "2026-12-31T01:33:38+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "AI may displace up to 20 lakh tech jobs by 2031 and create 40 lakh: why that isn't a free swap",
         "category": "jobs_careers",
@@ -91062,7 +91062,7 @@
         "category": "jobs_careers"
       },
       "telegram_message_id": 738,
-      "publish_after": null,
+      "publish_after": "2027-01-06T12:30+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
