@@ -95325,6 +95325,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1e3a27c0",
+      "created_at": "2027-01-01T08:55:57+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why AI coding tools invent packages that don't exist, and how attackers can exploit it",
+        "category": "ai_tools",
+        "angle": "Language models predict plausible-looking names, so they can suggest a library that was never published. An attacker can register that name with malicious code, a tactic known as slopsquatting. Before running pip install or npm install on an AI suggestion: confirm the package in the official docs, check its registry page, source repository, publish date and maintainers, pin versions with a lockfile, and test unfamiliar code in an isolated environment. Note that download counts alone don't prove a package is safe.",
+        "why_now": "Evergreen: students increasingly copy install commands from AI assistants into college and internship projects, and this habit check stays useful whichever model they use.",
+        "evergreen": true,
+        "search_queries": [
+          "package hallucination study code generating LLMs USENIX Security",
+          "slopsquatting AI hallucinated package names attack",
+          "npm PyPI verify package before install security guidance"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your AI invents fake libraries",
+        "hook_type": "question",
+        "script": "Your AI just told you to install a library that doesn't exist. Top three reasons that's a damn problem. Number three: it guesses. Language models predict plausible names. One study of sixteen models found about one in five suggested packages were fake. Confident as hell, like your manager. Number two: slopsquatting. Attackers can register a fake name and stuff it with malware. In reruns, forty-three percent of fake names returned all ten times. Easy targets. Your laptop's fucked. And number one: verify that shit. Check official docs, the registry page, source code, publish date and maintainers. Downloads alone prove nothing. A harmless test package got over thirty thousand. Crap. Pin versions with a lockfile. Test unfamiliar code in an isolated sandbox, not your poor ass laptop. Follow Neural Pulse, before your chatbot invents another damn dependency.",
+        "card": {
+          "top": "TOP 3 REASONS",
+          "mid": "YOUR AI'S PIP INSTALL IS",
+          "big": "A TRAP"
+        },
+        "beats": [
+          {
+            "start": "Your AI just",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer with dark eye bags, holding chai in a messy hostel room, staring in disbelief as a cheerful robot proudly hands them an empty gift box, no text or logos"
+          },
+          {
+            "start": "Number three: it",
+            "label": "#3",
+            "image_prompt": "Cartoon style: an overconfident robot in a manager's blazer pointing proudly at a huge library shelf that is completely empty except for imaginary books drawn as dotted outlines, a confused developer beside it, no text or logos"
+          },
+          {
+            "start": "Number two: slopsquatting.",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a sneaky hooded cartoon burglar slipping a ticking cartoon bomb into a shiny cardboard parcel and placing it on an empty warehouse shelf, while a delivery robot waits to carry it off, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a developer dressed as a detective with a giant magnifying glass inspecting a suspicious parcel, checking a calendar and an ID card with a face sketch, dim desk lamp, no text or logos"
+          },
+          {
+            "start": "Pin versions with",
+            "label": "",
+            "image_prompt": "Cartoon style: a developer in a hazmat suit poking a glowing parcel inside a sealed glass box, with a big padlock on a chain of neatly stacked boxes nearby, an old battered laptop hiding safely behind a sofa, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer slumped at a desk waving lazily at the viewer while a hyperactive robot behind them keeps pulling empty mystery boxes out of a magician's hat, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "exist",
+          "damn",
+          "hell",
+          "malware",
+          "fucked",
+          "shit",
+          "Crap",
+          "ass"
+        ],
+        "hot_words": [
+          "exist",
+          "guesses",
+          "fake",
+          "slopsquatting",
+          "malware",
+          "verify",
+          "Downloads",
+          "lockfile",
+          "sandbox"
+        ],
+        "description": "AI coding tools can suggest packages that were never published, and attackers can register those names with malware. This is slopsquatting. Here's why it happens and what to check before you run pip install or npm install.",
+        "hashtags": [
+          "#shorts",
+          "#slopsquatting",
+          "#coding",
+          "#cybersecurity",
+          "#AI",
+          "#developers"
+        ],
+        "caption": "Your AI says \"just install it.\" Install WHAT, exactly? Verify before you pip or npm install. 💀 #slopsquatting #coding #cybersecurity #developers #AI #techindia",
+        "sources": [
+          {
+            "title": "We Have a Package for You! Package Hallucinations by Code Generating LLMs (USENIX Security 2025)",
+            "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen"
+          },
+          {
+            "title": "Full paper on arXiv (2406.10279)",
+            "url": "https://arxiv.org/html/2406.10279v3"
+          },
+          {
+            "title": "Aikido: Slopsquatting, AI package hallucination attacks",
+            "url": "https://aikido.dev/blog/slopsquatting-ai-package-hallucination-attacks"
+          },
+          {
+            "title": "npm Docs: package-lock.json",
+            "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json"
+          }
+        ],
+        "fact_check": [
+          "The study used 16 code-generating LLMs and 576,000 Python and JavaScript code samples -> USENIX Security 2025 paper",
+          "19.7% of generated packages were hallucinated, said as 'about one in five'. This is an average for the models tested, not a rate for current tools; commercial models averaged at least 5.2% and open-source 21.7% -> arXiv 2406.10279",
+          "43% of hallucinated packages recurred in all 10 reruns of the prompts that had produced them -> arXiv 2406.10279",
+          "Models generate package names probabilistically and can name packages that don't exist -> arXiv 2406.10279",
+          "Slopsquatting means registering AI-invented package names so developers install the attacker's code -> Aikido",
+          "huggingface-cli, a harmless test package uploaded by a researcher, got over 30,000 downloads in three months -> Aikido",
+          "Download count is not a reliable safety signal; check who published the package and when -> Aikido",
+          "A lockfile records the exact dependency tree so later installs match. It does not vet a newly added package -> npm Docs",
+          "Checking official docs and the source repository and testing in isolation are recommended precautions, not a guarantee of safety -> editorial advice from the brief"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "question",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 773,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
