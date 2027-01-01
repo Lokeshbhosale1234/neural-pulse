@@ -94401,7 +94401,7 @@
     {
       "id": "1fcc914c",
       "created_at": "2027-01-01T01:33:29+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "ChatGPT Desktop reportedly uploads local code even with training turned off: check this before opening your project",
         "category": "ai_tools",
@@ -94547,7 +94547,7 @@
         "category": "ai_tools"
       },
       "telegram_message_id": 764,
-      "publish_after": null,
+      "publish_after": "2027-01-07T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
