@@ -95329,7 +95329,7 @@
     {
       "id": "1e3a27c0",
       "created_at": "2027-01-01T08:55:57+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Why AI coding tools invent packages that don't exist, and how attackers can exploit it",
         "category": "ai_tools",
@@ -95451,11 +95451,11 @@
       "choices": {
         "hook_type": "question",
         "length": "medium",
-        "slot": "18:30",
+        "slot": "15:41",
         "category": "ai_tools"
       },
       "telegram_message_id": 773,
-      "publish_after": null,
+      "publish_after": "2027-01-01T15:41+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
