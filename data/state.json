@@ -94556,6 +94556,145 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "96c9a6f5",
+      "created_at": "2027-01-01T01:44:03+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your weekend side project might legally belong to your employer: read the IP clause before you sign",
+        "category": "jobs_careers",
+        "angle": "Some offer letters claim rights over what you create during employment, potentially including work done on your own time, and may also restrict freelancing or moonlighting. Before joining: read the IP assignment, moonlighting and confidentiality clauses, list your existing projects in writing as excluded, ask HR for written approval for side work or open-source contributions, and keep personal projects off company laptops and accounts. Make clear that enforceability depends on the contract wording and the law, so this is not legal advice.",
+        "why_now": "Evergreen: relevant to any fresher signing an offer who has a GitHub portfolio, freelance gig or startup idea on the side.",
+        "evergreen": true,
+        "search_queries": [
+          "India Copyright Act section 17 employer first owner of work created in course of employment software",
+          "IP assignment clause Indian employment contract side projects personal time",
+          "moonlighting clause India IT employment contract enforceability"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Who owns your side project?",
+        "hook_type": "contrarian",
+        "script": "Your weekend side project? Your employer might own that shit. Top five moves before you sign. Number five: read the IP clause. Midnight coding may not save your ass. Number four: check moonlighting and confidentiality clauses. Freelancing may be banned. Damn. Number three: list old projects in writing as excluded, including that crappy to-do app. Number two: get HR's written okay for side gigs and open source. \"Chill bro\" is bullshit evidence. And number one: keep personal projects off company laptops and accounts, or proving ownership gets fucking messy. Wording and law decide; this isn't legal advice. Follow Neural Pulse, before HR owns your jokes too.",
+        "card": {
+          "top": "TOP 5 MOVES",
+          "mid": "BEFORE YOUR BOSS OWNS YOUR",
+          "big": "SIDE PROJECT"
+        },
+        "beats": [
+          {
+            "start": "Your weekend side",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer in pajamas clutching a glowing laptop at night, while a giant grinning boss in a suit reaches through the bedroom window to grab it, no text or logos"
+          },
+          {
+            "start": "Number five:",
+            "label": "#5",
+            "image_prompt": "Cartoon engineer at midnight using a huge magnifying glass on an enormously long contract that spills across the room, a wall clock showing twelve, cold chai on the desk, no text or logos"
+          },
+          {
+            "start": "Number four:",
+            "label": "#4",
+            "image_prompt": "Cartoon office worker trying to sneak out wearing a fake moustache and carrying a second laptop bag, caught in a spotlight by a stern HR manager, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon engineer protectively putting small wobbly homemade robots and a broken little app-shaped gadget into a locked treasure chest while a company vacuum cleaner tries to suck them up, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon engineer holding out a blank permission paper and a pen to an HR person who is trying to escape with only a casual thumbs up, office cubicles behind, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon engineer frantically untangling a giant knot of cables joining a plain office laptop and a colourful sticker-covered personal laptop, two lawyers tugging from opposite sides, no text or logos"
+          },
+          {
+            "start": "Follow",
+            "label": "",
+            "image_prompt": "Cartoon tired engineer hugging a personal laptop and winking at the viewer while a suited boss sneaks up behind with a butterfly net to catch a floating speech bubble that is empty, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "shit",
+          "ass",
+          "banned",
+          "Damn",
+          "crappy",
+          "bullshit",
+          "fucking"
+        ],
+        "hot_words": [
+          "employer",
+          "IP",
+          "moonlighting",
+          "confidentiality",
+          "excluded",
+          "written",
+          "laptops",
+          "ownership"
+        ],
+        "description": "Built something on the weekend? Your employment contract may have opinions about who owns it. Check these five things before you sign; enforceability depends on the wording and the law, so this is general information, not legal advice.",
+        "hashtags": [
+          "#shorts",
+          "#techcareers",
+          "#sideproject",
+          "#softwareengineer",
+          "#placements",
+          "#india"
+        ],
+        "caption": "Read the IP clause before your weekend app gets a new daddy. Not legal advice. #sideproject #techcareers #softwareengineer #placements #reels",
+        "sources": [
+          {
+            "title": "Moonlighting in India: IP Ownership, Confidentiality and Employment Restrictions (Chambers)",
+            "url": "https://chambers.com/articles/moonlighting-in-india-ip-ownership-confidentiality-employment-restrictions"
+          },
+          {
+            "title": "Copyright Act, 1957, Section 17 (Lawgist reproduction)",
+            "url": "https://lawgist.in/copyright-act/17"
+          },
+          {
+            "title": "Drafting IP Assignment Clauses in India (K&S Partners)",
+            "url": "https://ksandk.com/intellectual-property-rights/ip-assignment-clauses-india/"
+          },
+          {
+            "title": "Legal effect of Moonlighting clause in Employment Agreement (iPleaders)",
+            "url": "https://blog.ipleaders.in/legal-working-in-two-companies-india-moonlighting-clause/"
+          }
+        ],
+        "fact_check": [
+          "Under Section 17(c), the employer is by default the first copyright owner of work made in the course of employment, unless agreed otherwise -> Lawgist reproduction of the Act (the official copyright.gov.in page failed to load)",
+          "Working outside office hours does not by itself decide ownership; use of company equipment and resources is a relevant factor -> Chambers",
+          "Employment contracts often have broad IP assignment clauses and may require prior approval for outside work -> Chambers",
+          "Restrictions on moonlighting during employment are generally treated differently from post-exit non-competes, but it depends on the facts and wording -> iPleaders and related search results",
+          "Listing pre-existing IP in a schedule or annexure is a recommended drafting practice -> search results on Indian IP assignment clauses (law-firm commentary)",
+          "Written HR approval and keeping projects off company devices and accounts are precautionary advice, not a guarantee of ownership -> Chambers factors"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "short",
+        "slot": "21:00",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 766,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
