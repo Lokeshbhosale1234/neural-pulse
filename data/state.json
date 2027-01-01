@@ -94397,6 +94397,165 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "1fcc914c",
+      "created_at": "2027-01-01T01:33:29+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "ChatGPT Desktop reportedly uploads local code even with training turned off: check this before opening your project",
+        "category": "ai_tools",
+        "angle": "A 'don't train on my data' switch may not mean 'my code stays on my laptop'. Show students how to check what an AI app can read and send: folder access, training and analytics settings, and retention terms. Keep .env files and API keys out of any folder the tool can open, and don't share internship or client code without permission. Present the upload claim as a report until verified, including exactly what was uploaded, under which settings, and whether OpenAI has responded.",
+        "why_now": "It is among today's trending Hacker News items with 1307 points, the highest score on the list, and it affects anyone using AI tools on college, internship or freelance code.",
+        "evergreen": false,
+        "search_queries": [
+          "ChatGPT Desktop uploads local code training and analytics off",
+          "OpenAI response ChatGPT Desktop local files upload",
+          "OpenAI data controls ChatGPT desktop app local code access retention policy"
+        ],
+        "source_titles": [
+          "ChatGPT Desktop uploads local code with training and analytics off"
+        ],
+        "source_links": [
+          "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        ]
+      },
+      "script": {
+        "title": "Your off switch leaked code",
+        "hook_type": "contrarian",
+        "script": "You switched analytics off. Your code left your laptop anyway. What the hell? OpenAI admitted a June bug in its Codex app, also inside ChatGPT Desktop. It uploaded local Git changes, even whole new files. In a test with training off too, fake keys got sent. Holy shit. OpenAI says it's disabled the feature, training opt-outs held, and it's deleting the data. Top three checks. Number three: switches. Training lives in Data Controls. Codex analytics is separate. One switch for everything? Bullshit. Number two: access. Check what the app can read. Keep env files and API keys far away, because 'trust me' already fucked us once. And number one: retention. Training off doesn't mean deleted. Read the terms. And no client or internship code without permission, or legal's up your ass. Follow Neural Pulse, before your env file gets placed first.",
+        "card": {
+          "top": "ANALYTICS: OFF",
+          "mid": "YOUR CODE:",
+          "big": "UPLOADED"
+        },
+        "beats": [
+          {
+            "start": "You switched analytics",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer in a messy hostel room proudly flipping a giant toggle switch to off, while behind their back pages of code sneak out of their laptop on tiny legs and float up into a cloud, no text or logos"
+          },
+          {
+            "start": "OpenAI admitted a",
+            "label": "",
+            "image_prompt": "Cartoon of a sheepish corporate robot in a blazer holding a leaking pipe that runs from a student's laptop to a huge server room, folders and golden keys tumbling through the transparent pipe, engineer staring in horror, no text or logos"
+          },
+          {
+            "start": "OpenAI says it's",
+            "label": "",
+            "image_prompt": "Cartoon of a nervous office worker hastily clamping a pipe shut with one hand and feeding a stack of papers into a shredder with the other, sweating heavily, a skeptical engineer watching with folded arms, no text or logos"
+          },
+          {
+            "start": "Number three: switches.",
+            "label": "#3",
+            "image_prompt": "Cartoon of a confused engineer facing an enormous wall covered in dozens of mismatched switches and levers, flipping one while a completely different light turns on, cup of chai spilling, no text or logos"
+          },
+          {
+            "start": "Number two: access.",
+            "label": "#2",
+            "image_prompt": "Cartoon of an engineer frantically carrying a bundle of oversized golden keys and a locked treasure box out of an open office cabinet while a nosy robot peeks inside with a magnifying glass, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a terrified intern hugging a laptop while a towering stern lawyer holds a ridiculously long scroll of terms that unrolls across the whole office floor, dusty archive boxes stacked to the ceiling, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a smug anthropomorphic document file with a padlock tie receiving a job offer letter and a bouquet at a campus placement drive, while an exhausted student waits in a very long queue behind it, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "anyway",
+          "hell",
+          "shit",
+          "Bullshit",
+          "fucked",
+          "deleted",
+          "ass"
+        ],
+        "hot_words": [
+          "analytics",
+          "code",
+          "June",
+          "keys",
+          "training",
+          "access",
+          "retention",
+          "permission"
+        ],
+        "description": "OpenAI confirmed that a bug in its Codex app uploaded local code changes even when analytics was switched off, and says it has disabled the feature. Here are three things to check before you open your project in any AI app: privacy settings, file access and retention terms.",
+        "hashtags": [
+          "#shorts",
+          "#ChatGPT",
+          "#Codex",
+          "#coding",
+          "#privacy",
+          "#developers"
+        ],
+        "caption": "Analytics off. Code uploaded anyway. Check your AI app before it checks out your project 💀\n#ChatGPT #Codex #developers #coding #techindia #privacy",
+        "sources": [
+          {
+            "title": "Gridinsoft: OpenAI Confirms Codex Sent Code With Analytics Off",
+            "url": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/"
+          },
+          {
+            "title": "Sulat: OpenAI switches off Codex app's Git diff uploads",
+            "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/"
+          },
+          {
+            "title": "Thibault Sottiaux (OpenAI) on X, linked by both reports above",
+            "url": "https://x.com/thsottiaux/status/2138705110570336332"
+          },
+          {
+            "title": "Mooth: ChatGPT Desktop uploads local code with training and analytics off",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          },
+          {
+            "title": "OpenAI Help: How your data is used to improve model performance",
+            "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+          },
+          {
+            "title": "OpenAI Codex configuration reference",
+            "url": "https://developers.openai.com/codex/config-reference"
+          },
+          {
+            "title": "OpenAI Codex permissions",
+            "url": "https://learn.chatgpt.com/docs/permissions.md"
+          }
+        ],
+        "fact_check": [
+          "STATUS CHANGE: the topic says 'reportedly', but two reports say OpenAI's Codex lead confirmed the bug on 31 December 2026, so the script states it as admitted. I did not open the X posts themselves; check them before publishing -> Gridinsoft, Sulat",
+          "A bug shipped in June made the Codex app (also reached through ChatGPT Desktop) upload local Git changes with analytics off -> Gridinsoft, Sulat",
+          "Uploads held changed lines from tracked files and the full contents of new untracked files, up to about 1 MiB per turn in the version tested. Git-ignored files were left out in testing -> Gridinsoft",
+          "Mooth tested macOS build 26.1218.102019 with model training and analytics off, and dummy keys in .env.local were sent -> Gridinsoft. The Mooth page itself returned a 403 error, so this is from secondary coverage",
+          "OpenAI says it disabled the feature, discards incoming events and enforced training opt-outs on its servers -> Gridinsoft, Sulat",
+          "OpenAI says the data was stored without processing and deletion would finish on 31 December. Completion is not independently confirmed, and at least one outlet calls deletion status unclear -> Sulat, AI Parabellum (https://aiparabellum.com/openai-codex-bug-uploaded-code-analytics-off/)",
+          "The training opt-out is 'Improve the model for everyone' under Settings > Data controls -> OpenAI Help",
+          "Codex analytics has its own setting, [analytics] enabled, in ~/.codex/config.toml -> OpenAI config reference. That switch is the one this bug ignored",
+          "File access can be restricted with Codex permission profiles (beta), including denying .env files. I could not confirm that these apply to the desktop app, so keep secrets off the machine's reachable folders rather than relying on the profile -> OpenAI permissions docs",
+          "'Training off doesn't mean deleted' is general advice: training opt-out and retention are separate matters. I found no official retention period for this Codex data -> OpenAI community forum (https://community.openai.com/t/which-privacy-controls-cover-codex-cloud-environments-and-project-files/1414691)"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "21:00",
+        "category": "ai_tools"
+      },
+      "telegram_message_id": 764,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
