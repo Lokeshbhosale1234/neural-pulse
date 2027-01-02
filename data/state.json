@@ -98564,6 +98564,151 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "0dc46278",
+      "created_at": "2027-01-02T01:42:08+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why 'probation period' in your offer letter matters: what to check before your first job",
+        "category": "jobs_careers",
+        "angle": "Give freshers a checklist to read before signing: how long probation lasts, whether it can be extended, the notice period during and after probation, whether confirmation is automatic or needs written approval, which benefits or leave are restricted, and any bond or recovery clause. Ask HR to clarify unclear terms in writing and save the confirmation letter. Rules can differ by contract, employer type and state, so avoid presenting one rule as universal.",
+        "why_now": "Evergreen: every fresher reading an offer letter faces this, and it stays useful through each placement and joining season.",
+        "evergreen": true,
+        "search_queries": [
+          "probation period India employment law private sector notice period confirmation",
+          "India labour codes probation fixed-term employee rules official",
+          "deemed confirmation after probation India court ruling"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Your offer letter has traps",
+        "hook_type": "news_flash",
+        "script": "Your offer letter has a trapdoor. You're signing that shit blind. Top five checks. Number five: how long is probation, and can they extend it? Your three months can quietly become six. Bullshit. Number four: notice period, during probation and after. Quitting may get slower later. Damn. Number three: is confirmation automatic, or only in writing? Some letters keep you on probation until HR confirms. HR. Still \"checking\" your reimbursement. Hell. Number two: which leaves and benefits are restricted? Your immune system didn't get that fucking memo. And number one: bonds and recovery clauses. In twenty twenty-five, the Supreme Court upheld a public bank's two lakh exit bond. Don't call yours decorative crap. Rules vary by contract and state. Ask HR in writing, and save the confirmation letter to cover your ass. Follow Neural Pulse, before your probation gets extended again.",
+        "card": {
+          "top": "TOP 5 CHECKS",
+          "mid": "BEFORE YOU SIGN THAT",
+          "big": "OFFER LETTER"
+        },
+        "beats": [
+          {
+            "start": "Your offer letter",
+            "label": "",
+            "image_prompt": "Cartoon of an excited fresh graduate signing a giant offer letter while standing on an open trapdoor hidden under an office welcome mat, a tired software engineer with dark eye bags watching in horror, bright flat colors, no text or logos"
+          },
+          {
+            "start": "Number five: how",
+            "label": "#5",
+            "image_prompt": "Cartoon of a young employee running toward an office finish line while a grinning manager drags the finish line further away with a rope, calendar pages with blank faces flying around, no text or logos"
+          },
+          {
+            "start": "Number four: notice",
+            "label": "#4",
+            "image_prompt": "Cartoon of an employee trying to leave through an office door, stretched back by a giant elastic band tied to their desk, a huge hourglass beside the door, no text or logos"
+          },
+          {
+            "start": "Number three: is",
+            "label": "#3",
+            "image_prompt": "Cartoon of a skeleton in office clothes still waiting at a desk, covered in cobwebs, while a relaxed HR person sips coffee next to a dusty unused rubber stamp, no text or logos"
+          },
+          {
+            "start": "Number two: which",
+            "label": "#2",
+            "image_prompt": "Cartoon of a feverish young employee wrapped in a blanket with a thermometer, typing at an office desk, while a locked glass case holds a pillow and a medicine kit, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon of a young employee chained by the ankle to a giant money bag shaped like a ball and chain, a judge's gavel looming large in the background, office setting, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon of a tired software engineer with a long grey beard still wearing a trainee lanyard, holding a coffee mug and pointing at the viewer, office cubicle with cobwebs, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "trapdoor",
+          "shit",
+          "Bullshit",
+          "Damn",
+          "Hell",
+          "fucking",
+          "crap",
+          "ass"
+        ],
+        "hot_words": [
+          "trapdoor",
+          "probation",
+          "extend",
+          "notice",
+          "confirmation",
+          "writing",
+          "restricted",
+          "bonds",
+          "lakh"
+        ],
+        "description": "Check these five things in your offer letter before your first job: probation length and extension, notice period, confirmation, leave and benefits, and bond or recovery clauses. Rules differ by contract, employer type and state, so get unclear terms clarified in writing. This is general information, not legal advice.",
+        "hashtags": [
+          "#shorts",
+          "#freshers",
+          "#offerletter",
+          "#probation",
+          "#firstjob",
+          "#techcareers"
+        ],
+        "caption": "Read the offer letter BEFORE your signature becomes a life choice. Save this for joining day. 👀\n#freshers #offerletter #probationperiod #firstjob #techcareers #NeuralPulse",
+        "sources": [
+          {
+            "title": "LiveLaw: Supreme Court upholds Rs 2 lakh penalty for premature resignation (Vijaya Bank v. Prashant B. Narnaware, 2025)",
+            "url": "https://www.livelaw.in/amp/supreme-court/employment-bond-valid-doesnt-violate-s27-contract-act-supreme-court-upholds-rs-2-lakh-penalty-premature-resignation-292226"
+          },
+          {
+            "title": "Indian Kanoon: judgment where a letter requiring written confirmation was relied on to reject deemed confirmation",
+            "url": "https://future.indiankanoon.org/doc/156738264/"
+          },
+          {
+            "title": "Supreme Court of India judgment, 21 Aug 2019, on deemed confirmation",
+            "url": "https://api.sci.gov.in/supremecourt/2018/40804/40804_2018_12_1505_16240_Judgement_21-Aug-2019.pdf"
+          },
+          {
+            "title": "eChai: Can I extend or cut short an employee's probation period in India",
+            "url": "https://echai.ventures/startingup/employment-law/can-i-extend-or-cut-short-an-employee-s-probation-period-in-india"
+          },
+          {
+            "title": "Masai School: Probation period in India, rules, notice and confirmation",
+            "url": "https://www.masaischool.com/blog/probation-period-in-india-rules-notice-and-confirmation/"
+          }
+        ],
+        "fact_check": [
+          "Probation can be extended, depending on the letter and applicable rules (the 'three months can become six' line is an illustration, not a universal rule) -> eChai",
+          "Notice is commonly shorter during probation than after confirmation, so quitting 'may' get slower -> Masai School and other HR guides; market practice, not a legal rule",
+          "Some letters keep an employee on probation until confirmed in writing; in other cases courts have found deemed confirmation, so it depends on wording and rules -> Indian Kanoon doc 156738264; Supreme Court 2019 judgment (both checked via search summaries, not full text)",
+          "Leave and benefit restrictions are framed as something to check, with no claim that any particular restriction applies -> no factual rule asserted",
+          "In 2025 the Supreme Court upheld a public sector bank's Rs 2 lakh bond for leaving before three years; this does not make every bond enforceable -> LiveLaw",
+          "Rules vary by contract, employer type and state -> HR and legal guides, including Masai School and eChai"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "news_flash",
+        "length": "medium",
+        "slot": "18:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 812,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
