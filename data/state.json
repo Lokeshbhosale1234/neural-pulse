@@ -99919,6 +99919,141 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "ce611c5f",
+      "created_at": "2027-01-02T08:11:06+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Opening a file in Vim could run commands on your machine: check your version",
+        "category": "coding_skills",
+        "angle": "A text file from a stranger isn't automatically safe to open. Check your Vim version, install the patched release from your OS or package manager, and open untrusted repos in a container or VM. Before publishing, confirm the affected versions, the trigger conditions, whether Neovim is affected and which release fixes it.",
+        "why_now": "The flaw is trending on Hacker News (228 points) and affects Linux and macOS, which many students use for coding. The list gives no disclosure date, so confirm it is from the last 48 hours and not an older Vim bug resurfacing.",
+        "evergreen": false,
+        "search_queries": [
+          "Vim vulnerability command execution opening file 2027 advisory",
+          "Vim GitHub security advisory patched version arbitrary command execution",
+          "Neovim affected Vim file open flaw CVE"
+        ],
+        "source_titles": [
+          "Vim flaw allows Linux, macOS command execution when opening files"
+        ],
+        "source_links": [
+          "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+        ]
+      },
+      "script": {
+        "title": "Your Vim can betray you",
+        "hook_type": "shock_stat",
+        "script": "Opening a text file in Vim could run a stranger's commands. Top three ways to save your ass. Number three: terminal Vim on Linux or Mac, older than nine point two, patch sixteen oh eight, with modelines on. Just opening can trigger it. What the hell. Number two: get nine point two, patch sixteen eleven or newer. Distro still late? Avoid unknown files. Neovim? The advisory doesn't name it. Just disabling modelines is half-assed. And number one: open sketchy repos in a VM or container, without your secrets. Let the fucking malware rob an empty house. Follow Neural Pulse, before a README steals your damn job.",
+        "card": {
+          "top": "TOP 3 WAYS",
+          "mid": "TO STOP A TEXT FILE",
+          "big": "HACKING YOU"
+        },
+        "beats": [
+          {
+            "start": "Opening a text",
+            "label": "",
+            "image_prompt": "Cartoon of a tired young Indian software engineer at a messy night desk, opening a plain paper document on a laptop as a sneaky shadow hand reaches out of the screen toward the keyboard, coffee mugs everywhere, no text or logos"
+          },
+          {
+            "start": "Number three: terminal",
+            "label": "#3",
+            "image_prompt": "Cartoon of an innocent-looking sheet of paper with a mischievous grin secretly pressing buttons on a retro black terminal computer while the shocked developer watches with hands on head, no text or logos"
+          },
+          {
+            "start": "Number two: get",
+            "label": "#2",
+            "image_prompt": "Cartoon developer frantically bolting a giant shiny patch onto a cracked computer with a huge wrench, while a sleepy delivery snail slowly carries a software box toward the desk, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon burglar with a sack standing confused inside a completely empty room sealed in a giant glass box, while a relaxed developer outside sips chai and holds the only key, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon paper document wearing a tie and an office lanyard, smugly sitting in a developer's office chair while the developer stands behind holding a cardboard box of belongings, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "commands",
+          "ass",
+          "hell",
+          "half-assed",
+          "fucking",
+          "damn"
+        ],
+        "hot_words": [
+          "Vim",
+          "commands",
+          "terminal",
+          "modelines",
+          "eleven",
+          "Neovim",
+          "container",
+          "secrets",
+          "malware"
+        ],
+        "description": "A crafted file can make terminal Vim on Linux or Mac run commands (CVE-2026-160591, fixed in 9.2.1608; get 9.2.1611 or later for the rest of the batch). Run vim --version and check your distro's security notice, since fixes may be backported under older numbers and some packages were still unpatched at the time of research; turning modelines off doesn't block the tags-file route. The Vim advisory doesn't mention Neovim, and we found no Neovim advisory for this flaw, which is not proof it's safe.",
+        "hashtags": [
+          "#shorts",
+          "#vim",
+          "#cybersecurity",
+          "#linux",
+          "#developers",
+          "#coding"
+        ],
+        "caption": "That \"harmless\" text file may have plans. Update Vim, and open sketchy repos in a VM or container. 💀\n#vim #cybersecurity #linux #developers #coding #techindia",
+        "sources": [
+          {
+            "title": "Vim advisory GHSA-f7c2-f595-5frh: Arbitrary Command Execution via Key Codes Set from a Modeline",
+            "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+          },
+          {
+            "title": "The Hacker News: Vim Flaw Can Run Commands When Users Open a Text File",
+            "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+          },
+          {
+            "title": "Debian Security Tracker: CVE-2026-160591",
+            "url": "https://security-tracker.debian.org/tracker/CVE-2026-160591"
+          },
+          {
+            "title": "Neovim security advisories",
+            "url": "https://github.com/neovim/neovim/security/advisories"
+          }
+        ],
+        "fact_check": [
+          "Vim versions before 9.2.1608 are affected and 9.2.1608 fixes the flaw (CVE-2026-160591, High, published 27 Dec 2026) -> Vim advisory",
+          "Trigger: opening an untrusted file in Vim on a Unix-like system, in a terminal that answers the cursor position request, with 'modeline' on (default for non-root users); GUI Vim is not affected -> Vim advisory. The script leaves out the terminal-reply condition and says 'can trigger it'",
+          "9.2.1611 or later includes all six fixes in the batch -> The Hacker News",
+          "Disabling modelines is not a complete defence because crafted tags files can still run commands -> The Hacker News; the Vim advisory also notes the tags-file route",
+          "Debian listed vim as unfixed when checked on 2 Jan 2027, so recheck before publishing -> Debian Security Tracker",
+          "Neovim: the Vim advisory does not mention it, and no matching advisory turned up on Neovim's advisory pages. Neovim has not been confirmed unaffected -> Vim advisory, Neovim security advisories",
+          "Using a VM or container without secrets is precautionary advice that limits what a malicious file can reach; it is not a fix from the advisory",
+          "No public reports of attacks had appeared as of 28 Dec 2026, so the video does not claim any -> The Hacker News"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "short",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 821,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
