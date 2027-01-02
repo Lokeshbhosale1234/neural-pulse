@@ -99923,7 +99923,7 @@
     {
       "id": "ce611c5f",
       "created_at": "2027-01-02T08:11:06+00:00",
-      "status": "pending",
+      "status": "approved",
       "topic": {
         "headline": "Opening a file in Vim could run commands on your machine: check your version",
         "category": "coding_skills",
@@ -100041,11 +100041,11 @@
       "choices": {
         "hook_type": "shock_stat",
         "length": "short",
-        "slot": "12:30",
+        "slot": "21:00",
         "category": "coding_skills"
       },
       "telegram_message_id": 821,
-      "publish_after": null,
+      "publish_after": "2027-01-08T21:00+05:30",
       "youtube_id": null,
       "instagram_id": null,
       "published_at": null,
