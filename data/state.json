@@ -100054,6 +100054,139 @@
       "score": null,
       "scored": false,
       "notes": []
+    },
+    {
+      "id": "91f0bf95",
+      "created_at": "2027-01-02T08:17:36+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Why your final-year project falls apart in interviews, and how to defend it",
+        "category": "jobs_careers",
+        "angle": "Interviewers can use follow-up questions to test whether you really built it. Prepare five answers: the problem it solves, your own contribution, why you chose that database or framework, the hardest bug you fixed, and what breaks with 10,000 users. If AI wrote parts of it, be able to explain those lines too.",
+        "why_now": "Useful all year for placements and off-campus interviews, and more relevant as AI tools make a working demo easier to produce.",
+        "evergreen": true,
+        "search_queries": [
+          "how interviewers evaluate fresher projects technical interview India",
+          "common project-based interview questions software engineer freshers",
+          "recruiters AI-generated student projects interview follow-up questions"
+        ],
+        "source_titles": [],
+        "source_links": []
+      },
+      "script": {
+        "title": "Can you defend your project?",
+        "hook_type": "shock_stat",
+        "script": "One follow-up question could wreck your final-year project, and your ass. Top five answers to prepare. Number five: what problem does it solve? \"I needed marks\" is honest, but damn. Number four: what did YOU build? If your answer is \"we,\" your teammate did that shit. Number three: why that database? \"The tutorial used it\" isn't architecture. It's bullshit. Number two: hardest bug you fixed? Say \"no bugs\" and they'll know you're fucking lying. And number one: what breaks at ten thousand users? You tested with three. One was your mom. Hell. Bonus: AI wrote some of it? Explain those lines. HelloEngineers, which reviews student projects, says interviewers now open the file and ask. Your copy-pasted crap has witnesses. Follow Neural Pulse, before your own code testifies against you.",
+        "card": {
+          "top": "TOP 5 ANSWERS",
+          "mid": "BEFORE THEY GRILL YOUR",
+          "big": "PROJECT"
+        },
+        "beats": [
+          {
+            "start": "One follow-up question",
+            "label": "",
+            "image_prompt": "Cartoon style: a terrified college student in an oversized formal shirt sits in an interview room while a cardboard-and-tape model of a software app collapses on the table, a deadpan interviewer raising one eyebrow"
+          },
+          {
+            "start": "Number five: what",
+            "label": "#5",
+            "image_prompt": "Cartoon style: a sleepy student proudly presenting a shiny app to a room, the app solving absolutely nothing, a single confused pigeon as the only user, a giant report card floating behind"
+          },
+          {
+            "start": "Number four: what",
+            "label": "#4",
+            "image_prompt": "Cartoon style: four students on a group project, one typing furiously with dark eye circles while the other three nap, eat snacks and take selfies"
+          },
+          {
+            "start": "Number three: why",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a student tied up like a hostage to a giant database cylinder by video tutorial film strips, an interviewer holding a magnifying glass and looking unimpressed"
+          },
+          {
+            "start": "Number two: hardest",
+            "label": "#2",
+            "image_prompt": "Cartoon style: a student smiling innocently while enormous cartoon bugs crawl out of the laptop behind them and one bug taps the interviewer on the shoulder"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a tiny server on fire being trampled by a huge stampede of cartoon users, a proud mother at the front waving, the student hiding under a desk"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a courtroom where a laptop sits in the witness box pointing an accusing cable at a sweating student, a tired software engineer sipping chai in the gallery"
+          }
+        ],
+        "shock_words": [
+          "ass",
+          "damn",
+          "shit",
+          "bullshit",
+          "fucking",
+          "Hell",
+          "crap",
+          "witnesses"
+        ],
+        "hot_words": [
+          "wreck",
+          "problem",
+          "YOU",
+          "database",
+          "bug",
+          "ten",
+          "thousand",
+          "AI",
+          "file"
+        ],
+        "description": "Your final-year project can run perfectly and you can still get stuck on the follow-ups. Here are five answers to prepare before your interview, plus what to do if AI wrote some of your code.",
+        "hashtags": [
+          "#shorts",
+          "#finalyearproject",
+          "#techinterview",
+          "#placements",
+          "#freshers",
+          "#coding"
+        ],
+        "caption": "\"The tutorial used it\" is not an answer. Save this before your interview. 💀\n#finalyearproject #techinterview #placements #freshers #coding #NeuralPulse",
+        "sources": [
+          {
+            "title": "HelloEngineers: AI Replacing Engineers in India? 2026 Data + 30-Day Checklist",
+            "url": "https://helloengineers.in/blog/ai-replacing-engineers-india"
+          },
+          {
+            "title": "PlacementPreparation.io: How to Explain a Project in an Interview",
+            "url": "https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/"
+          }
+        ],
+        "fact_check": [
+          "Interviewers now open the file and ask (attributed in the script to HelloEngineers) -> helloengineers.in. This is the site's own 2026 observation, not an independent survey.",
+          "HelloEngineers reviews student projects -> helloengineers.in, as the site describes itself.",
+          "Prepare for why this stack, what broke, what changes at 10x scale, and where AI helped -> helloengineers.in five-question checklist.",
+          "Be ready to state your contribution and explain technology choices and a real challenge -> placementpreparation.io.",
+          "The 'what problem does it solve' question, the database wording, 'hardest bug' and 'ten thousand users' are preparation advice from the brief, not reported quotes or statistics.",
+          "The 'needed marks', teammate, tutorial and mom lines are jokes, not factual claims."
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "shock_stat",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "jobs_careers"
+      },
+      "telegram_message_id": 823,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
