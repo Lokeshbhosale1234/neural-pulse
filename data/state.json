@@ -98426,6 +98426,144 @@
         ]
       ],
       "youtube_manual": true
+    },
+    {
+      "id": "44fac5b7",
+      "created_at": "2027-01-02T01:33:05+00:00",
+      "status": "pending",
+      "topic": {
+        "headline": "Travis CI is reportedly shutting down by July 2027: check your projects' build pipelines now",
+        "category": "coding_skills",
+        "angle": "Explain CI/CD simply: code is pushed, then built and tested automatically. Students should search their repos for a .travis.yml file, move the build and test steps to an alternative such as GitHub Actions, re-create secrets safely, run a test build and update old README badges. The career takeaway is that a working pipeline on a portfolio project is a practical skill you can show in interviews.",
+        "why_now": "A Hacker News post with 317 points reports that Travis CI will shut down by July 2027. The trending list shows only a community post, so confirm the notice and exact date with an official Travis CI or owner announcement before publishing.",
+        "evergreen": false,
+        "search_queries": [
+          "Travis CI shutdown 2027 official announcement",
+          "Travis CI end of life date customer notice",
+          "GitHub Actions migrating from Travis CI documentation"
+        ],
+        "source_titles": [
+          "Tell HN: Travis CI shutting down by July 2027"
+        ],
+        "source_links": [
+          ""
+        ]
+      },
+      "script": {
+        "title": "Your builds may stop soon",
+        "hook_type": "contrarian",
+        "script": "Your project's build robot may have an expiry date. Top five fixes, before it ghosts your ass. A notice shared on Hacker News says Travis CI's online platform ends after June thirtieth, twenty twenty-seven. CI/CD means you push code, and a machine builds and tests it. Automatically. Unlike your teammate. Number five: search your repos for .travis.yml. Congrats, archaeologist, you found old shit. Number four: move build and test steps to GitHub Actions. No lazy copy-paste. Bullshit, right? Number three: re-create your secrets in GitHub settings. Passwords in code? Hackers send a damn thank-you card. Number two: run a test build, fix your README badge. Dead badges look sad as hell. And number one: show that working pipeline in interviews. Beats \"it works on my fucking laptop.\" Follow Neural Pulse, before your green tick retires.",
+        "card": {
+          "top": "TOP 5 FIXES",
+          "mid": "TRAVIS CI REPORTEDLY",
+          "big": "SHUTTING DOWN"
+        },
+        "beats": [
+          {
+            "start": "Your project's build",
+            "label": "",
+            "image_prompt": "Cartoon style: a tired young Indian software engineer in a messy hostel room at night, staring in horror at a clunky factory robot on the desk that has a blank expiry tag hanging from its neck and is slowly powering down, coffee cups everywhere, no text or logos"
+          },
+          {
+            "start": "Number five:",
+            "label": "#5",
+            "image_prompt": "Cartoon style: a software engineer dressed as an archaeologist with a pith helmet, brushing dust off an ancient glowing scroll inside a tomb made of stacked old computer folders, cobwebs and a skeleton holding a keyboard, no text or logos"
+          },
+          {
+            "start": "Number four:",
+            "label": "#4",
+            "image_prompt": "Cartoon style: a sweaty engineer moving house, carrying giant gears and conveyor belt parts from a crumbling old factory to a shiny new one, one gear clearly not fitting its slot, no text or logos"
+          },
+          {
+            "start": "Number three:",
+            "label": "#3",
+            "image_prompt": "Cartoon style: a grinning hooded hacker happily writing a thank-you card while holding a huge golden key, and behind them a panicking student frantically locking keys into a heavy steel vault, no text or logos"
+          },
+          {
+            "start": "Number two:",
+            "label": "#2",
+            "image_prompt": "Cartoon style: an engineer nervously pressing a big red button while a test machine spits out a giant green check mark, next to a cracked, sad, drooping medal with a crying face pinned on a notice board, no text or logos"
+          },
+          {
+            "start": "And number one:",
+            "label": "#1",
+            "image_prompt": "Cartoon style: a confident young graduate in an interview room proudly showing a smoothly running miniature conveyor belt machine to an impressed interview panel, while a smoking broken laptop lies in a dustbin in the corner, no text or logos"
+          },
+          {
+            "start": "Follow Neural Pulse,",
+            "label": "",
+            "image_prompt": "Cartoon style: a giant green check mark character with a walking stick and sunglasses relaxing in a beach chair at its retirement party, a tired engineer running after it holding a laptop, no text or logos"
+          }
+        ],
+        "shock_words": [
+          "expiry",
+          "ass",
+          "shit",
+          "Bullshit",
+          "damn",
+          "hell",
+          "fucking"
+        ],
+        "hot_words": [
+          "expiry",
+          "Travis",
+          "June",
+          "CI/CD",
+          ".travis.yml",
+          "Actions",
+          "secrets",
+          "README",
+          "pipeline",
+          "interviews"
+        ],
+        "description": "A Travis CI customer notice shared on Hacker News says its online CI/CD platform will no longer be available after June 30, 2027. We couldn't find a public first-party announcement, so check with Travis CI for confirmation. Here's CI/CD in plain English and how to move your project to GitHub Actions without leaking your secrets.",
+        "hashtags": [
+          "#shorts",
+          "#TravisCI",
+          "#GitHubActions",
+          "#DevOps",
+          "#CodingLife",
+          "#TechCareers"
+        ],
+        "caption": "Travis CI is reportedly shutting down after June 30, 2027. Go check your repos for .travis.yml 👀\n#TravisCI #GitHubActions #DevOps #CodingLife #TechCareers #NeuralPulse",
+        "sources": [
+          {
+            "title": "Tell HN: Travis CI shutting down by July 2027",
+            "url": "https://news.ycombinator.com/item?id=51150413"
+          },
+          {
+            "title": "GitHub Docs: Migrate from Travis CI to GitHub Actions",
+            "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-travis-ci"
+          }
+        ],
+        "fact_check": [
+          "The Travis CI online platform will no longer be available after June 30, 2027 -> customer notice posted on Hacker News (https://news.ycombinator.com/item?id=51150413)",
+          "CAVEAT: no first-party public announcement was found, and travis-ci.com could not be read (verification screen). The script therefore attributes the date to the shared notice. Recheck before publishing.",
+          "CI/CD automatically builds and tests pushed code -> standard definition; the script simplifies it and leaves out the deployment side",
+          "Travis CI config lives in .travis.yml -> standard Travis CI convention",
+          "GitHub Actions is a migration option with different workflow syntax, and supports secrets and status badges -> GitHub Docs migration guide",
+          "Secrets should be re-created in GitHub settings and kept out of code -> GitHub Docs covers storing secrets; keeping them out of code is standard security practice",
+          "Showing a working pipeline in interviews -> career advice and opinion, not a verified hiring statistic"
+        ],
+        "style": "pickle",
+        "scenes": []
+      },
+      "choices": {
+        "hook_type": "contrarian",
+        "length": "medium",
+        "slot": "12:30",
+        "category": "coding_skills"
+      },
+      "telegram_message_id": 810,
+      "publish_after": null,
+      "youtube_id": null,
+      "instagram_id": null,
+      "published_at": null,
+      "metrics": {},
+      "metrics_history": [],
+      "score": null,
+      "scored": false,
+      "notes": []
     }
   ],
   "requests": []
